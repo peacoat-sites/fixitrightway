@@ -27,5 +27,20 @@
       "material"
     ],
     "desc": "Calculate exactly how much material your project will need."
+  },
+  {
+    "label": "Maintenance Checklist",
+    "url": "/home-maintenance-checklist/",
+    "icon": "✅",
+    "match": [
+      "maintenance",
+      "leak",
+      "gutter",
+      "caulk",
+      "filter",
+      "water damage",
+      "winter"
+    ],
+    "desc": "Monthly and seasonal upkeep that prevents costly repairs, with a free PDF."
   }
 ]
