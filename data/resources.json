@@ -1,0 +1,145 @@
+{
+ "title": "Official tools and next steps",
+ "intro": "Free official sites where you can check your own situation:",
+ "items": [
+  {
+   "name": "Lead-safe renovation (EPA Renovate Right)",
+   "url": "https://www.epa.gov/lead/renovate-right",
+   "note": "Read before sanding or scraping paint in a home built before 1978.",
+   "match": [
+    "paint",
+    "painting",
+    "peeling",
+    "sanding",
+    "scrap",
+    "trim",
+    "molding",
+    "window",
+    "old home",
+    "lead",
+    "drywall"
+   ]
+  },
+  {
+   "name": "Mold, moisture and your home (EPA)",
+   "url": "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home",
+   "note": "How to find moisture problems and clean up mold safely.",
+   "match": [
+    "mold",
+    "moisture",
+    "leak",
+    "water damage",
+    "bathroom",
+    "ceiling",
+    "stain",
+    "basement",
+    "shower"
+   ]
+  },
+  {
+   "name": "Fix leaks (EPA WaterSense)",
+   "url": "https://www.epa.gov/watersense/fix-leak-week",
+   "note": "Find and fix leaking toilets, faucets and showerheads.",
+   "match": [
+    "plumbing",
+    "leak",
+    "toilet",
+    "faucet",
+    "shower",
+    "drip",
+    "water bill"
+   ]
+  },
+  {
+   "name": "Electrical safety at home (ESFI)",
+   "url": "https://www.esfi.org/",
+   "note": "Nonprofit guides to outlets, GFCIs, cords and DIY electrical risks.",
+   "match": [
+    "electrical",
+    "outlet",
+    "gfci",
+    "wiring",
+    "breaker",
+    "switch",
+    "light fixture",
+    "circuit"
+   ]
+  },
+  {
+   "name": "Seal and insulate (ENERGY STAR)",
+   "url": "https://www.energystar.gov/saveathome/seal_insulate",
+   "note": "Find drafts, seal them, and add insulation to the right R-value.",
+   "match": [
+    "draft",
+    "window",
+    "door",
+    "caulk",
+    "seal",
+    "weatherstrip",
+    "energy",
+    "insulation",
+    "attic",
+    "cold room",
+    "heating"
+   ],
+   "default": true
+  },
+  {
+   "name": "Call 811 before you dig",
+   "url": "https://811beforeyoudig.com/",
+   "note": "Free utility line marking before any digging project.",
+   "match": [
+    "concrete",
+    "dig",
+    "fence",
+    "post",
+    "yard",
+    "patio",
+    "landscap",
+    "deck"
+   ]
+  },
+  {
+   "name": "Asbestos in the home (EPA)",
+   "url": "https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos",
+   "note": "Which older materials may contain asbestos and when to leave them alone.",
+   "match": [
+    "popcorn",
+    "ceiling",
+    "flooring",
+    "tile",
+    "insulation",
+    "demolition",
+    "remov",
+    "old home"
+   ]
+  },
+  {
+   "name": "Product recalls (CPSC)",
+   "url": "https://www.cpsc.gov/Recalls",
+   "note": "Check tools, appliances and home products for safety recalls.",
+   "match": [
+    "tool",
+    "appliance",
+    "product",
+    "heater",
+    "ladder",
+    "safety"
+   ],
+   "default": true
+  },
+  {
+   "name": "Home energy checklist (DOE)",
+   "url": "https://www.energy.gov/cmei/femp/home-energy-checklist",
+   "note": "A room-by-room checklist of energy and maintenance fixes.",
+   "match": [
+    "maintenance",
+    "seasonal",
+    "checklist",
+    "home",
+    "repair"
+   ],
+   "default": true
+  }
+ ]
+}
