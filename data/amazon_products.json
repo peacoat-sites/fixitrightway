@@ -1,1 +1,902 @@
-{"products":[{"asin":"B07KK7MS2W","title":"CRAFTSMAN Stud Finder with AC Detection","desc":"1.5-inch stud finder with AC wire detection alerts to locate studs and hidden wiring behind drywall.","tags":["stud finder","drywall","diy repair","wall anchoring"]},{"asin":"B01LYUDBB7","title":"AideTek Non-Contact AC Voltage Tester Pen","desc":"Non-contact voltage detector with LED and audible alarm for safely checking live wires before DIY work.","tags":["voltage tester","electrical safety","diy electrical","non-contact tester"]},{"asin":"B0GXVCN5DK","title":"KAIWEETS 2-in-1 Voltage Tester Screwdriver","desc":"Dual-function screwdriver with contact and non-contact voltage testing, LCD display, and wire finder.","tags":["voltage tester","electrical testing","diy tools","screwdriver"]},{"asin":"B00002ND64","title":"Kidde Multi-Purpose Fire Extinguisher","desc":"1A:10-B:C wall-mount residential fire extinguisher,  essential safety gear for any DIY workshop.","tags":["fire safety","workshop safety","diy safety","fire extinguisher"]},{"asin":"B0C5J8MVDD","title":"300-Piece First Aid Kit for Home and Workshop","desc":"Comprehensive first aid kit to treat cuts, scrapes, and minor injuries during home repair projects.","tags":["first aid","diy safety","workshop safety","tool kit"]},{"asin":"B08D4MT4WQ","title":"Amazon Basics Heavy Duty Packing Tape 6-Pack","desc":"Strong packing tape with included dispenser for sealing repair materials, vapor barriers, and project packaging.","tags":["repair tape","diy supplies","sealing","home repair"]}]}
+{
+  "products": [
+    {
+      "asin": "B07KK7MS2W",
+      "title": "CRAFTSMAN Stud Finder with AC Detection",
+      "desc": "1.5-inch stud finder with AC wire detection alerts to locate studs and hidden wiring behind drywall.",
+      "tags": [
+        "stud finder",
+        "drywall",
+        "diy repair",
+        "wall anchoring"
+      ]
+    },
+    {
+      "asin": "B01LYUDBB7",
+      "title": "AideTek Non-Contact AC Voltage Tester Pen",
+      "desc": "Non-contact voltage detector with LED and audible alarm for safely checking live wires before DIY work.",
+      "tags": [
+        "voltage tester",
+        "electrical safety",
+        "diy electrical",
+        "non-contact tester"
+      ]
+    },
+    {
+      "asin": "B0GXVCN5DK",
+      "title": "KAIWEETS 2-in-1 Voltage Tester Screwdriver",
+      "desc": "Dual-function screwdriver with contact and non-contact voltage testing, LCD display, and wire finder.",
+      "tags": [
+        "voltage tester",
+        "electrical testing",
+        "diy tools",
+        "screwdriver"
+      ]
+    },
+    {
+      "asin": "B00002ND64",
+      "title": "Kidde Multi-Purpose Fire Extinguisher",
+      "desc": "1A:10-B:C wall-mount residential fire extinguisher,  essential safety gear for any DIY workshop.",
+      "tags": [
+        "fire safety",
+        "workshop safety",
+        "diy safety",
+        "fire extinguisher"
+      ]
+    },
+    {
+      "asin": "B0C5J8MVDD",
+      "title": "300-Piece First Aid Kit for Home and Workshop",
+      "desc": "Comprehensive first aid kit to treat cuts, scrapes, and minor injuries during home repair projects.",
+      "tags": [
+        "first aid",
+        "diy safety",
+        "workshop safety",
+        "tool kit"
+      ]
+    },
+    {
+      "asin": "B08D4MT4WQ",
+      "title": "Amazon Basics Heavy Duty Packing Tape 6-Pack",
+      "desc": "Strong packing tape with included dispenser for sealing repair materials, vapor barriers, and project packaging.",
+      "tags": [
+        "repair tape",
+        "diy supplies",
+        "sealing",
+        "home repair"
+      ]
+    },
+    {
+      "query": "drywall repair patch kit",
+      "title": "Drywall Repair Patch Kit",
+      "desc": "Self-adhesive patches and spackle for filling small to medium drywall holes.",
+      "tags": [
+        "drywall",
+        "repair",
+        "hole"
+      ]
+    },
+    {
+      "query": "joint compound drywall mud",
+      "title": "Joint Compound Drywall Mud",
+      "desc": "Ready-mixed compound for finishing drywall seams and patches.",
+      "tags": [
+        "drywall",
+        "repair",
+        "fill"
+      ]
+    },
+    {
+      "query": "drywall tape mesh roll",
+      "title": "Drywall Mesh Tape Roll",
+      "desc": "Self-adhesive fiberglass mesh for reinforcing drywall seams.",
+      "tags": [
+        "drywall",
+        "repair",
+        "patch"
+      ]
+    },
+    {
+      "query": "putty knife drywall taping",
+      "title": "Putty Knife Set",
+      "desc": "Various sized blades for applying and smoothing joint compound.",
+      "tags": [
+        "drywall",
+        "repair"
+      ]
+    },
+    {
+      "query": "paint roller frame brushes",
+      "title": "Paint Roller and Brush Set",
+      "desc": "Rollers and brushes for interior wall and ceiling painting.",
+      "tags": [
+        "paint",
+        "wall",
+        "ceiling"
+      ]
+    },
+    {
+      "query": "interior latex paint gallon",
+      "title": "Interior Latex Paint Gallon",
+      "desc": "Water-based paint for indoor walls and trim.",
+      "tags": [
+        "paint",
+        "wall",
+        "interior"
+      ]
+    },
+    {
+      "query": "paint primer sealer gallon",
+      "title": "Paint Primer and Sealer",
+      "desc": "Primer for preparing surfaces before painting.",
+      "tags": [
+        "paint",
+        "seal",
+        "wall"
+      ]
+    },
+    {
+      "query": "painter's tape masking tape",
+      "title": "Painter's Tape Roll",
+      "desc": "Removable tape for protecting edges during painting.",
+      "tags": [
+        "paint",
+        "wall",
+        "trim"
+      ]
+    },
+    {
+      "query": "paint tray liner plastic",
+      "title": "Paint Tray Liners",
+      "desc": "Disposable liners for paint trays for easy cleanup.",
+      "tags": [
+        "paint",
+        "yourself"
+      ]
+    },
+    {
+      "query": "caulk sealant silicone tube",
+      "title": "Silicone Caulk Sealant",
+      "desc": "Waterproof sealant for bathrooms, kitchens, and shower areas.",
+      "tags": [
+        "seal",
+        "bathroom",
+        "shower"
+      ]
+    },
+    {
+      "query": "paintable caulk acrylic tube",
+      "title": "Paintable Acrylic Caulk",
+      "desc": "Paintable caulk for sealing gaps before painting.",
+      "tags": [
+        "seal",
+        "paint",
+        "fill"
+      ]
+    },
+    {
+      "query": "caulking gun tool applicator",
+      "title": "Caulking Gun Tool",
+      "desc": "Manual applicator for dispensing caulk and sealant tubes.",
+      "tags": [
+        "seal",
+        "yourself"
+      ]
+    },
+    {
+      "query": "kitchen faucet sink replacement",
+      "title": "Kitchen Sink Faucet",
+      "desc": "Single-handle faucet for kitchen sink installation.",
+      "tags": [
+        "kitchen",
+        "faucet",
+        "replace"
+      ]
+    },
+    {
+      "query": "bathroom faucet sink chrome",
+      "title": "Bathroom Sink Faucet",
+      "desc": "Chrome faucet for bathroom vanity sinks.",
+      "tags": [
+        "bathroom",
+        "faucet",
+        "replace"
+      ]
+    },
+    {
+      "query": "shower head replacement spray",
+      "title": "Shower Head Replacement",
+      "desc": "Wall-mounted shower head with adjustable spray patterns.",
+      "tags": [
+        "shower",
+        "replace",
+        "bathroom"
+      ]
+    },
+    {
+      "query": "toilet replacement seat cover",
+      "title": "Toilet Seat Replacement",
+      "desc": "Durable toilet seat with hinges for quick replacement.",
+      "tags": [
+        "toilet",
+        "replace",
+        "bathroom"
+      ]
+    },
+    {
+      "query": "toilet wax ring seal",
+      "title": "Toilet Wax Ring Seal",
+      "desc": "Wax seal for creating waterproof connection between toilet and flange.",
+      "tags": [
+        "toilet",
+        "seal",
+        "repair"
+      ]
+    },
+    {
+      "query": "toilet fill valve replacement kit",
+      "title": "Toilet Fill Valve Kit",
+      "desc": "Universal replacement fill valve for toilet tanks.",
+      "tags": [
+        "toilet",
+        "replace",
+        "valve"
+      ]
+    },
+    {
+      "query": "toilet flapper replacement kit",
+      "title": "Toilet Flapper Kit",
+      "desc": "Replacement flapper valve for fixing running toilets.",
+      "tags": [
+        "toilet",
+        "repair",
+        "valve"
+      ]
+    },
+    {
+      "query": "sink strainer drain basket",
+      "title": "Sink Strainer and Basket",
+      "desc": "Removable strainer for catching debris in sink drains.",
+      "tags": [
+        "sink",
+        "drain",
+        "bathroom"
+      ]
+    },
+    {
+      "query": "sink stopper pop-up plug",
+      "title": "Sink Pop-Up Stopper",
+      "desc": "Replacement pop-up drain stopper for sinks.",
+      "tags": [
+        "sink",
+        "replace",
+        "bathroom"
+      ]
+    },
+    {
+      "query": "drain snake auger tool",
+      "title": "Drain Snake Auger",
+      "desc": "Hand-cranked tool for unclogging drains and removing debris.",
+      "tags": [
+        "drain",
+        "unclog"
+      ]
+    },
+    {
+      "query": "drain cleaner chemical liquid",
+      "title": "Drain Cleaner Chemical",
+      "desc": "Liquid drain cleaner for dissolving clogs.",
+      "tags": [
+        "drain",
+        "chemicals",
+        "unclog"
+      ]
+    },
+    {
+      "query": "garbage disposal replacement unit",
+      "title": "Garbage Disposal Unit",
+      "desc": "Under-sink garbage disposal for food waste grinding.",
+      "tags": [
+        "disposal",
+        "replace",
+        "kitchen"
+      ]
+    },
+    {
+      "query": "water shut-off valve main",
+      "title": "Water Main Shut-Off Valve",
+      "desc": "Ball valve for shutting off main water supply.",
+      "tags": [
+        "water",
+        "valve",
+        "stop"
+      ]
+    },
+    {
+      "query": "stop valve faucet aerator",
+      "title": "Faucet Stop Valve",
+      "desc": "Shut-off valve for isolating individual faucets.",
+      "tags": [
+        "stop",
+        "valve",
+        "faucet"
+      ]
+    },
+    {
+      "query": "water pressure regulator valve",
+      "title": "Water Pressure Regulator",
+      "desc": "Reduces water pressure to safe levels in plumbing system.",
+      "tags": [
+        "water",
+        "valve",
+        "repair"
+      ]
+    },
+    {
+      "query": "bathtub drain stopper plug",
+      "title": "Bathtub Drain Stopper",
+      "desc": "Replacement plug for sealing bathtub drains.",
+      "tags": [
+        "bathtub",
+        "seal",
+        "bathroom"
+      ]
+    },
+    {
+      "query": "shower drain strainer trap",
+      "title": "Shower Drain Strainer",
+      "desc": "Removable strainer for shower drains to catch hair.",
+      "tags": [
+        "shower",
+        "drain",
+        "repair"
+      ]
+    },
+    {
+      "query": "weatherstripping door seal",
+      "title": "Weatherstripping Door Seal",
+      "desc": "Adhesive foam strip for sealing gaps around doors.",
+      "tags": [
+        "weatherstripping",
+        "door",
+        "seal"
+      ]
+    },
+    {
+      "query": "door weatherstripping bottom sweep",
+      "title": "Door Bottom Sweep Seal",
+      "desc": "Adjustable sweep for sealing gap at bottom of door.",
+      "tags": [
+        "weatherstripping",
+        "door",
+        "energy"
+      ]
+    },
+    {
+      "query": "door sweep weatherstrip replacement",
+      "title": "Door Sweep Replacement",
+      "desc": "Removable sweep strip for weatherproofing exterior doors.",
+      "tags": [
+        "door",
+        "weatherstripping",
+        "replace"
+      ]
+    },
+    {
+      "query": "door hinges replacement hardware",
+      "title": "Door Hinges Hardware",
+      "desc": "Metal hinges for hanging and replacing doors.",
+      "tags": [
+        "door",
+        "replace"
+      ]
+    },
+    {
+      "query": "door lockset knob deadbolt",
+      "title": "Door Lockset and Deadbolt",
+      "desc": "Entry lock set with knob and deadbolt mechanism.",
+      "tags": [
+        "door",
+        "replace"
+      ]
+    },
+    {
+      "query": "door frame trim molding",
+      "title": "Door Frame Trim Molding",
+      "desc": "Decorative trim for finishing door frame edges.",
+      "tags": [
+        "door",
+        "trim",
+        "molding"
+      ]
+    },
+    {
+      "query": "baseboard trim molding foot",
+      "title": "Baseboard Trim Molding",
+      "desc": "Wooden or composite trim for base of walls.",
+      "tags": [
+        "baseboard",
+        "trim",
+        "molding"
+      ]
+    },
+    {
+      "query": "baseboard installation adhesive nails",
+      "title": "Baseboard Installation Kit",
+      "desc": "Nails and adhesive for installing baseboard trim.",
+      "tags": [
+        "baseboard",
+        "install",
+        "trim"
+      ]
+    },
+    {
+      "query": "corner bead trim drywall",
+      "title": "Corner Bead Trim",
+      "desc": "Metal or plastic trim for finishing drywall corners.",
+      "tags": [
+        "corners",
+        "drywall",
+        "trim"
+      ]
+    },
+    {
+      "query": "crown molding trim installation",
+      "title": "Crown Molding Trim",
+      "desc": "Decorative trim for where walls meet ceiling.",
+      "tags": [
+        "molding",
+        "trim",
+        "ceiling"
+      ]
+    },
+    {
+      "query": "electrical outlet wall replacement",
+      "title": "Electrical Wall Outlet",
+      "desc": "Standard 15-amp outlet for wall installation.",
+      "tags": [
+        "outlet",
+        "replace",
+        "electrical"
+      ]
+    },
+    {
+      "query": "light switch outlet replacement",
+      "title": "Light Switch Replacement",
+      "desc": "Standard toggle switch for wall installation.",
+      "tags": [
+        "switch",
+        "outlet",
+        "electrical"
+      ]
+    },
+    {
+      "query": "outlet cover plate white",
+      "title": "Outlet Cover Plate",
+      "desc": "Protective faceplate for electrical outlets and switches.",
+      "tags": [
+        "outlet",
+        "switch"
+      ]
+    },
+    {
+      "query": "ceiling light fixture pendant",
+      "title": "Ceiling Light Fixture",
+      "desc": "Hanging fixture for overhead room lighting.",
+      "tags": [
+        "ceiling",
+        "light",
+        "install"
+      ]
+    },
+    {
+      "query": "light dimmer switch control",
+      "title": "Light Dimmer Switch",
+      "desc": "Variable switch for adjusting light brightness.",
+      "tags": [
+        "light",
+        "switch",
+        "electrical"
+      ]
+    },
+    {
+      "query": "circuit breaker panel replacement",
+      "title": "Circuit Breaker Replacement",
+      "desc": "Individual breaker for electrical panel installation.",
+      "tags": [
+        "breaker",
+        "electrical",
+        "replace"
+      ]
+    },
+    {
+      "query": "GFCI outlet ground fault",
+      "title": "GFCI Outlet Ground Fault",
+      "desc": "Safety outlet for bathrooms and kitchen areas.",
+      "tags": [
+        "outlet",
+        "bathroom",
+        "electrical"
+      ]
+    },
+    {
+      "query": "hardwood floor stain polyurethane",
+      "title": "Hardwood Floor Stain",
+      "desc": "Wood stain for finishing hardwood floors.",
+      "tags": [
+        "hardwood",
+        "floor",
+        "stain"
+      ]
+    },
+    {
+      "query": "hardwood floor finish sealer",
+      "title": "Hardwood Floor Finish",
+      "desc": "Protective polyurethane coating for hardwood floors.",
+      "tags": [
+        "hardwood",
+        "floor",
+        "seal"
+      ]
+    },
+    {
+      "query": "laminate floor planks installation",
+      "title": "Laminate Floor Planks",
+      "desc": "Pre-finished planks for floating floor installation.",
+      "tags": [
+        "laminate",
+        "plank",
+        "floor"
+      ]
+    },
+    {
+      "query": "vinyl plank flooring waterproof",
+      "title": "Vinyl Plank Flooring",
+      "desc": "Waterproof planks for kitchens and bathrooms.",
+      "tags": [
+        "floor",
+        "plank",
+        "bathroom"
+      ]
+    },
+    {
+      "query": "tile grout sealer grout color",
+      "title": "Tile Grout and Sealer",
+      "desc": "Grout for tile gaps with sealer protection.",
+      "tags": [
+        "tile",
+        "seal"
+      ]
+    },
+    {
+      "query": "concrete sealer epoxy coating",
+      "title": "Concrete Sealer Epoxy",
+      "desc": "Protective coating for concrete floors and surfaces.",
+      "tags": [
+        "concrete",
+        "seal"
+      ]
+    },
+    {
+      "query": "concrete repair patch compound",
+      "title": "Concrete Repair Patch",
+      "desc": "Quick-setting compound for filling concrete cracks.",
+      "tags": [
+        "concrete",
+        "repair",
+        "cracks"
+      ]
+    },
+    {
+      "query": "concrete crack filler sealant",
+      "title": "Concrete Crack Filler",
+      "desc": "Flexible filler for sealing concrete cracks.",
+      "tags": [
+        "concrete",
+        "cracks",
+        "seal"
+      ]
+    },
+    {
+      "query": "driveway concrete resurfacer",
+      "title": "Concrete Resurfacer",
+      "desc": "Overlay compound for repairing damaged concrete surfaces.",
+      "tags": [
+        "concrete",
+        "driveway",
+        "repair"
+      ]
+    },
+    {
+      "query": "brick mortar joint repair",
+      "title": "Brick Mortar Repair",
+      "desc": "Mortar for repointing and repairing brick joints.",
+      "tags": [
+        "brick",
+        "repair",
+        "concrete"
+      ]
+    },
+    {
+      "query": "drywall saw cutting tool",
+      "title": "Drywall Cutting Saw",
+      "desc": "Saw for making precise cuts in drywall.",
+      "tags": [
+        "drywall"
+      ]
+    },
+    {
+      "query": "stud finder wall scanner",
+      "title": "Wall Stud Finder Scanner",
+      "desc": "Electronic detector for locating studs behind walls.",
+      "tags": [
+        "wall",
+        "find"
+      ]
+    },
+    {
+      "query": "level torpedo bubble tool",
+      "title": "Torpedo Bubble Level",
+      "desc": "Hand-held level for checking surfaces are plumb.",
+      "tags": [
+        "yourself",
+        "install"
+      ]
+    },
+    {
+      "query": "tape measure ruler retractable",
+      "title": "Retractable Tape Measure",
+      "desc": "Measuring tool for home repair projects.",
+      "tags": [
+        "yourself"
+      ]
+    },
+    {
+      "query": "hammer nail pulling claw",
+      "title": "Claw Hammer Tool",
+      "desc": "Multi-purpose hammer for nailing and pulling.",
+      "tags": [
+        "yourself"
+      ]
+    },
+    {
+      "query": "screwdriver set bits multi",
+      "title": "Screwdriver Set",
+      "desc": "Multiple screwdriver heads and bits for various screws.",
+      "tags": [
+        "yourself",
+        "repair"
+      ]
+    },
+    {
+      "query": "power drill driver bits",
+      "title": "Power Drill with Bits",
+      "desc": "Cordless drill with assorted bits for fastening.",
+      "tags": [
+        "install",
+        "yourself"
+      ]
+    },
+    {
+      "query": "socket wrench set sockets",
+      "title": "Socket Wrench Set",
+      "desc": "Ratchet and socket set for nuts and bolts.",
+      "tags": [
+        "yourself",
+        "repair"
+      ]
+    },
+    {
+      "query": "adjustable wrench crescent tool",
+      "title": "Adjustable Wrench",
+      "desc": "Adjustable wrench for various fastener sizes.",
+      "tags": [
+        "yourself"
+      ]
+    },
+    {
+      "query": "flashlight LED rechargeable",
+      "title": "LED Rechargeable Flashlight",
+      "desc": "Bright flashlight for working in dim spaces.",
+      "tags": [
+        "yourself"
+      ]
+    },
+    {
+      "query": "work gloves safety protection",
+      "title": "Work Gloves",
+      "desc": "Protective gloves for handling rough materials.",
+      "tags": [
+        "yourself"
+      ]
+    },
+    {
+      "query": "safety glasses eye protection",
+      "title": "Safety Glasses",
+      "desc": "Eye protection for home repair work.",
+      "tags": [
+        "yourself"
+      ]
+    },
+    {
+      "query": "dust mask respirator filter",
+      "title": "Dust Mask Respirator",
+      "desc": "Protective mask for filtering dust and particles.",
+      "tags": [
+        "yourself"
+      ]
+    },
+    {
+      "query": "kitchen cabinet hinges hardware",
+      "title": "Kitchen Cabinet Hinges",
+      "desc": "Replacement hinges for cabinet doors.",
+      "tags": [
+        "cabinet",
+        "kitchen"
+      ]
+    },
+    {
+      "query": "cabinet door pulls knobs",
+      "title": "Cabinet Door Pulls",
+      "desc": "Handles and knobs for cabinet doors.",
+      "tags": [
+        "cabinet",
+        "kitchen",
+        "replace"
+      ]
+    },
+    {
+      "query": "cabinet shelf liner paper",
+      "title": "Cabinet Shelf Liner",
+      "desc": "Protective liner for cabinet shelves.",
+      "tags": [
+        "cabinet",
+        "kitchen"
+      ]
+    },
+    {
+      "query": "bathroom vanity cabinet base",
+      "title": "Bathroom Vanity Cabinet",
+      "desc": "Under-sink cabinet unit for bathroom storage.",
+      "tags": [
+        "cabinet",
+        "bathroom",
+        "install"
+      ]
+    },
+    {
+      "query": "squeaky floor fix shim",
+      "title": "Floor Squeak Fix Shims",
+      "desc": "Shims for stabilizing and quieting squeaky floors.",
+      "tags": [
+        "squeaky",
+        "floor",
+        "repair"
+      ]
+    },
+    {
+      "query": "flooring underlayment pad roll",
+      "title": "Flooring Underlayment",
+      "desc": "Cushioning layer under flooring for sound control.",
+      "tags": [
+        "floor",
+        "under",
+        "install"
+      ]
+    },
+    {
+      "query": "garage door opener remote",
+      "title": "Garage Door Opener Remote",
+      "desc": "Remote control for automatic garage door opener.",
+      "tags": [
+        "garage",
+        "door"
+      ]
+    },
+    {
+      "query": "garage door weatherstripping seal",
+      "title": "Garage Door Weatherstrip",
+      "desc": "Foam strip for sealing garage door gaps.",
+      "tags": [
+        "garage",
+        "weatherstripping",
+        "seal"
+      ]
+    },
+    {
+      "query": "insulation foam board panels",
+      "title": "Foam Board Insulation",
+      "desc": "Rigid foam panels for insulating spaces.",
+      "tags": [
+        "insulate",
+        "home",
+        "energy"
+      ]
+    },
+    {
+      "query": "fiberglass insulation batts rolls",
+      "title": "Fiberglass Insulation Batts",
+      "desc": "Batts of fiberglass for wall and attic insulation.",
+      "tags": [
+        "insulate",
+        "home",
+        "walls"
+      ]
+    },
+    {
+      "query": "bathroom tile grout sealer",
+      "title": "Tile Grout Sealer",
+      "desc": "Protective sealer for grout lines in tile.",
+      "tags": [
+        "tile",
+        "bathroom",
+        "seal"
+      ]
+    },
+    {
+      "query": "bathtub reglazing refinishing kit",
+      "title": "Bathtub Refinishing Kit",
+      "desc": "DIY kit for reglazed worn bathtub surfaces.",
+      "tags": [
+        "bathtub",
+        "bathroom"
+      ]
+    },
+    {
+      "query": "shower glass door cleaner spray",
+      "title": "Shower Glass Cleaner",
+      "desc": "Cleaner spray for shower glass and doors.",
+      "tags": [
+        "shower",
+        "bathroom"
+      ]
+    },
+    {
+      "query": "water heater thermostat replacement",
+      "title": "Water Heater Thermostat",
+      "desc": "Replacement thermostat for controlling water temperature.",
+      "tags": [
+        "water",
+        "replace",
+        "home"
+      ]
+    },
+    {
+      "query": "pipe insulation foam wrap",
+      "title": "Pipe Insulation Foam",
+      "desc": "Foam wrap for insulating pipes.",
+      "tags": [
+        "insulate",
+        "water",
+        "energy"
+      ]
+    },
+    {
+      "query": "plumbing pipe wrench tool",
+      "title": "Pipe Wrench Tool",
+      "desc": "Adjustable wrench designed for gripping pipes.",
+      "tags": [
+        "yourself"
+      ]
+    },
+    {
+      "query": "plumbing sealant tape thread",
+      "title": "Plumbing Thread Seal Tape",
+      "desc": "Tape for sealing threaded plumbing connections.",
+      "tags": [
+        "seal",
+        "water"
+      ]
+    },
+    {
+      "query": "shutoff valve water stop",
+      "title": "Water Shutoff Valve",
+      "desc": "Quick-access valve for emergency water shutoff.",
+      "tags": [
+        "stop",
+        "water",
+        "valve"
+      ]
+    }
+  ]
+}
