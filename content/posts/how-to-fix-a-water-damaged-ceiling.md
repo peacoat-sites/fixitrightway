@@ -2,7 +2,7 @@
 title: "Water Damaged Ceiling? Here's How to Fix It"
 date: 2026-05-24T14:05:46.590722+00:00
 draft: false
-description: "Learn how to complete a water damaged ceiling repair yourself with this step-by-step guide covering leak fixes, drywall replacement, taping, priming, and pai"
+description: "Ceiling water damage repair in five steps: fix the leak, cut out wet drywall, install a patch, then tape, mud, sand, prime and paint to match."
 image: "/img/heroes/10252682.jpg"
 categories: ["Drywall & Walls"]
 slug: "how-to-fix-a-water-damaged-ceiling"

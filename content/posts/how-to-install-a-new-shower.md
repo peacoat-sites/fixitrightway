@@ -2,7 +2,7 @@
 title: "Install a New Shower: A Step-by-Step Guide"
 date: 2026-05-19T10:50:58.139635+00:00
 draft: false
-description: "Learn how to install a shower with this complete step-by-step guide for homeowners. Covers tools, removal, base installation, plumbing, sealing, and accessib"
+description: "Shower installation from start to finish: removing the old unit, setting the base, hanging wall panels, connecting the valve, then sealing and adding a door."
 image: "/img/heroes/9376103.jpg"
 categories: ["Bathroom"]
 slug: "how-to-install-a-new-shower"
