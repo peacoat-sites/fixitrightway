@@ -26,7 +26,7 @@ faqs:
     a: "This is genuinely debated. Some codes require it; some plumbers hate it. My position: leave the back half of the base uncaulked so water from a future leak weeps out where you can see it rather than rotting the subfloor silently for months before you notice. A fully caulked base looks clean but hides problems."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Most plumbers charge $150 to $300 to replace a wax ring. The ring itself costs $8. That gap tells you almost everything you need to know about this repair.
+Most plumbers charge $150 to $300 to replace a [wax ring](https://www.amazon.com/s?k=toilet+wax+ring&tag=contentportfo-20). The ring itself costs $8. That gap tells you almost everything you need to know about this repair.
 
 I'll be honest: the first time I replaced a wax ring myself, I expected it to be messy and complicated. It was a little messy. It was not complicated. Two hours, including a 20-minute trip to the hardware store because I stripped a bolt and needed replacements. If you're reasonably handy and not squeamish about handling a toilet, this is one of the best value DIY repairs in your house.
 
@@ -36,7 +36,7 @@ That said, there are a few ways to turn a $25 repair into a $600 one. Most of th
 
 Before you pull the toilet, make sure you've diagnosed this correctly. Wax ring failures show up in a handful of ways: water pooling at the base of the toilet (especially after flushing), a sewer gas smell in the bathroom, or a toilet that rocks when you sit on it. Staining on the floor around the base is also common after a long-term slow leak.
 
-What surprises a lot of homeowners is that a toilet rocking on the floor doesn't always mean the wax ring is gone. Sometimes it just means the flange bolts (the two bolts sticking up from the floor) have worked loose or the plastic stabilizer caps at the base have deteriorated. Check those first. Tighten the nuts on the flange bolts gently, a quarter turn at a time, and see if the rocking stops. Don't overtighten, because cracking the porcelain base is a real thing and it will ruin your afternoon.
+What surprises a lot of homeowners is that a toilet rocking on the floor doesn't always mean the wax ring is gone. Sometimes it just means the [flange bolts](https://www.amazon.com/s?k=toilet+flange+bolts&tag=contentportfo-20) (the two bolts sticking up from the floor) have worked loose or the plastic stabilizer caps at the base have deteriorated. Check those first. Tighten the nuts on the flange bolts gently, a quarter turn at a time, and see if the rocking stops. Don't overtighten, because cracking the porcelain base is a real thing and it will ruin your afternoon.
 
 If water is actually weeping out from under the toilet after a flush, that's a compromised wax ring. Replace it.
 
@@ -58,7 +58,7 @@ If water is actually weeping out from under the toilet after a flush, that's a c
 
 Buy the standard wax ring for most situations, not the "extra thick" or "double wax" versions. The jumbo rings are designed for floors where the flange sits below the finished floor level. If your flange is at or above the floor surface, a thick ring can actually prevent you from getting a proper seal because you're compressing the wax unevenly. Measure your flange depth and match accordingly.
 
-One exception: if you have a significantly recessed flange (more than a half-inch below the finished floor), look at the Fluidmaster 7500 waxless toilet seal or the Fernco toilet seal instead. Waxless rings are more forgiving on depth, easier to reposition if you don't set the toilet perfectly straight the first time, and they've gotten genuinely reliable over the last decade. They run $10-15.
+One exception: if you have a significantly recessed flange (more than a half-inch below the finished floor), look at the [Fluidmaster 7500 waxless toilet seal](https://www.amazon.com/s?k=fluidmaster+7500+waxless+toilet+seal&tag=contentportfo-20) or the Fernco toilet seal instead. Waxless rings are more forgiving on depth, easier to reposition if you don't set the toilet perfectly straight the first time, and they've gotten genuinely reliable over the last decade. They run $10-15.
 
 ## The Actual Replacement, Step by Step
 

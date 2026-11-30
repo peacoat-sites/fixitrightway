@@ -56,10 +56,10 @@ Measure your door panels, not just the overall door. Most raised-panel doors hav
 
 For a foam board install you'll need:
 
-- Rigid foam (polyiso or EPS, at least 1.5 inches thick)
-- A utility knife with fresh blades (foam dulls them fast)
+- [Rigid foam](https://www.amazon.com/s?k=rigid+foam+insulation+board&tag=contentportfo-20) (polyiso or EPS, at least 1.5 inches thick)
+- A [utility knife with fresh blades](https://www.amazon.com/s?k=utility+knife+fresh+blades&tag=contentportfo-20) (foam dulls them fast)
 - A long straightedge or T-square
-- Construction adhesive or foam board adhesive (Loctite PL300 works well, about $7 a tube)
+- [Construction adhesive](https://www.amazon.com/s?k=construction+adhesive+foam+board&tag=contentportfo-20) or foam board adhesive (Loctite PL300 works well, about $7 a tube)
 - Garage door insulation clips if you prefer mechanical fastening (sold in packs of 10 for around $8)
 - A tape measure
 - Work gloves (foil-faced polyiso has sharp edges)

@@ -43,7 +43,7 @@ Not every dimmer works with every light fixture. This is the mistake I see most 
 
 Check the dimmer's wattage rating too. It'll be printed right on the box. If you've got six recessed lights on a circuit, each pulling 10 watts, you're fine. If you've got eight 65-watt BR30 halogens, you need to actually do that math before buying a $12 dimmer rated for 150 watts.
 
-Tools you'll need: a flathead and Phillips screwdriver, a [non-contact voltage tester](/how-to-replace-a-light-switch-safely-yourself/) (Klein makes a reliable one for about $20, don't skip this), needle-nose pliers, and wire strippers. A flashlight or headlamp is genuinely useful because wall boxes are dark and the wire color codes matter a lot here.
+Tools you'll need: a flathead and Phillips screwdriver, a [non-contact voltage tester](/how-to-replace-a-light-switch-safely-yourself/) (Klein makes a reliable one for about $20, don't skip this), [needle-nose pliers](https://www.amazon.com/s?k=needle-nose+pliers&tag=contentportfo-20), and [wire strippers](https://www.amazon.com/s?k=wire+strippers&tag=contentportfo-20). A flashlight or headlamp is genuinely useful because wall boxes are dark and the wire color codes matter a lot here.
 
 ## The Part Nobody Explains Well: Understanding What's in Your Wall Box
 
@@ -59,7 +59,7 @@ One more thing to look for: a neutral wire. Older wiring sometimes has what's ca
 
 Go to your breaker panel and flip the breaker for the circuit. Label them as you find them if yours aren't already marked, because vague labels like "upstairs lights" are useless and you'll thank yourself later.
 
-Now here's where I want you to slow down. Don't trust the breaker alone. Flip the switch you're working on, then hold your non-contact voltage tester near the wires in the box before you touch anything. If it beeps or lights up, the power is not off. Go back to the panel. Sometimes circuits share breakers in ways you'd never expect, especially in older homes that got wiring work done over decades by multiple electricians who all made slightly different decisions.
+Now here's where I want you to slow down. Don't trust the breaker alone. Flip the switch you're working on, then hold your [non-contact voltage tester](https://www.amazon.com/s?k=non-contact+voltage+tester&tag=contentportfo-20) near the wires in the box before you touch anything. If it beeps or lights up, the power is not off. Go back to the panel. Sometimes circuits share breakers in ways you'd never expect, especially in older homes that got wiring work done over decades by multiple electricians who all made slightly different decisions.
 
 I've opened boxes where someone tapped into a circuit from an adjacent room and the wires I was looking at were actually on a completely different breaker than the switch controlled. Test every wire. Every single one.
 

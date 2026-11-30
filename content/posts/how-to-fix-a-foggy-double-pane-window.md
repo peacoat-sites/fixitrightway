@@ -56,7 +56,7 @@ The catch: you need a window where the frame and the IGU are separate components
 
 ## How to Replace an IGU Yourself
 
-This is the kind of job that sounds harder than it is. You need a utility knife, a putty knife or stiff plastic scraper, a rubber mallet, and basic glazing supplies. Some windows use glazing beads (the removable plastic or vinyl strips); others use a compression fit. Check yours before ordering glass.
+This is the kind of job that sounds harder than it is. You need a [utility knife](https://www.amazon.com/s?k=utility+knife&tag=contentportfo-20), a [putty knife](https://www.amazon.com/s?k=putty+knife&tag=contentportfo-20) or stiff plastic scraper, a [rubber mallet](https://www.amazon.com/s?k=rubber+mallet&tag=contentportfo-20), and basic glazing supplies. Some windows use glazing beads (the removable plastic or vinyl strips); others use a compression fit. Check yours before ordering glass.
 
 Start by measuring the IGU, not the frame opening. Measure the actual glass unit: height, width, and thickness. The thickness on a standard double pane is usually 5/8" or 3/4". If you're not sure, a glass shop can measure it. Order from a local glass shop, not online. Local shops can cut to exact dimensions, will call you if something looks off, and you can return it if the measurement is wrong. Getting glass shipped is a whole thing.
 

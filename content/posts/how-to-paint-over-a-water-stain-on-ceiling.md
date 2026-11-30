@@ -43,7 +43,7 @@ Primer. Not just any primer. Shellac-based or oil-based [stain-blocking primer](
 
 Water stains bleed. The minerals, tannins, and organic material left behind after a leak push right through water-based coatings no matter how many coats you slap on. Shellac-based primer creates a true barrier. Latex doesn't.
 
-Two reliable primer options are Zinsser BIN (shellac-based, white, dries in 45 minutes) and Kilz Original (oil-based, slower dry, stronger smell). BIN is effective for ceilings: it dries fast, sands beautifully, and sticks to everything. A quart costs about $20-25 and covers way more ceiling than any single stain you're dealing with.
+Two reliable primer options are [Zinsser BIN](https://www.amazon.com/s?k=zinsser+bin+shellac+primer&tag=contentportfo-20) (shellac-based, white, dries in 45 minutes) and [Kilz Original](https://www.amazon.com/s?k=kilz+original+oil-based+primer&tag=contentportfo-20) (oil-based, slower dry, stronger smell). BIN is effective for ceilings: it dries fast, sands beautifully, and sticks to everything. A quart costs about $20-25 and covers way more ceiling than any single stain you're dealing with.
 
 Kilz Max is their water-based formula. It handles light surface stains but is not reliable for serious stains with high tannin content, such as stains from an old roof leak.
 
@@ -57,7 +57,7 @@ Roof leak? Get on the roof or hire someone before you do anything cosmetic. Upst
 
 Stains often reappear after repair when the underlying moisture source remains active, such as a slow drip from a toilet supply line. Check for active leaks before priming and painting.
 
-Dry time matters. A soaked drywall ceiling needs at least 48-72 hours with decent airflow before you prime. Humid climate or winter with the house sealed up? Give it a week. A moisture meter (Ryobi makes a decent one for around $25) removes the guesswork.
+Dry time matters. A soaked drywall ceiling needs at least 48-72 hours with decent airflow before you prime. Humid climate or winter with the house sealed up? Give it a week. A [moisture meter](https://www.amazon.com/s?k=ryobi+moisture+meter&tag=contentportfo-20) (Ryobi makes a decent one for around $25) removes the guesswork.
 
 ## The Actual Process, Step by Step
 

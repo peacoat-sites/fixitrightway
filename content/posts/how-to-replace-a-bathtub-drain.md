@@ -37,15 +37,15 @@ Grab everything before you start. It's tedious to hunt for a flathead screwdrive
 
 Here's what you need:
 
-  * **New bathtub drain kit** (available at any hardware store, check your drain size first, typically 1.5 inches)
+  * **[New bathtub drain kit](https://www.amazon.com/s?k=bathtub+drain+kit+replacement&tag=contentportfo-20)** (available at any hardware store, check your drain size first, typically 1.5 inches)
   * **Drain removal tool or needle-nose pliers**
   * **Flathead screwdriver**
-  * **Plumber's putty or silicone caulk**
+  * **[Plumber's putty or silicone caulk](https://www.amazon.com/s?k=plumber%27s+putty&tag=contentportfo-20)**
   * **Adjustable wrench or channel-lock pliers**
   * **Flashlight or headlamp**
   * **Old towels or rags**
   * **Bucket**
-  * **Plumber's tape (Teflon tape)**
+  * **[Plumber's tape (Teflon tape)](https://www.amazon.com/s?k=plumber%27s+tape+teflon&tag=contentportfo-20)**
   * **Rubber gloves**
 
 Most drain kits run $10 to $40 at Home Depot or Lowe's. Take a photo of your old drain with you and show it to someone working there, they'll point you to the exact replacement. (I learned this the hard way by grabbing the wrong one the first time.)

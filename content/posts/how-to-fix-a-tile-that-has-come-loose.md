@@ -20,7 +20,7 @@ author_title: "Plumbing"
 author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-07-07
 ---
-You hear it before you see it, that hollow clunk underfoot as you walk across your kitchen or bathroom floor. A loose tile is annoying enough in the moment, but ignore it and you're looking at cracking, shifting, and eventually a tripping hazard. The good news? **Loose floor tile repair** is genuinely satisfying to tackle yourself, even if you've never held a grout saw. With the right tools, some patience, and a clear process, you can have your floor solid again in a weekend.
+You hear it before you see it, that hollow clunk underfoot as you walk across your kitchen or bathroom floor. A loose tile is annoying enough in the moment, but ignore it and you're looking at cracking, shifting, and eventually a tripping hazard. The good news? **Loose floor tile repair** is genuinely satisfying to tackle yourself, even if you've never held a [grout saw](https://www.amazon.com/s?k=grout+saw+tool&tag=contentportfo-20). With the right tools, some patience, and a clear process, you can have your floor solid again in a weekend.
 
 ## Why Tiles Come Loose in the First Place
 
@@ -42,7 +42,7 @@ Grab everything before you start. This saves time and kills those mid-project ha
 
 **Tools:**
 
-* Grout saw or oscillating multi-tool with grout blade
+* Grout saw or [oscillating multi-tool with grout blade](https://www.amazon.com/s?k=oscillating+multi-tool+grout+blade&tag=contentportfo-20)
 * Putty knife or floor scraper
 * Rubber mallet
 * Notched trowel (V-notch works fine)
@@ -114,7 +114,7 @@ Use a grout float at 45 degrees to press grout firmly into the joints, working d
 
 After 20 to 30 minutes, use a damp sponge (not dripping) to wipe excess grout off the tile. Rinse the sponge often and work in circles. A light haze will remain, buff it away with a clean, dry cloth once the grout sets another 30 minutes or so.
 
-When the grout cures fully (usually 48 to 72 hours), apply grout sealer to protect against moisture and stains. This one small step adds years to your repair.
+When the grout cures fully (usually 48 to 72 hours), apply [grout sealer](https://www.amazon.com/s?k=grout+sealer&tag=contentportfo-20) to protect against moisture and stains. This one small step adds years to your repair.
 
 ## When to Call a Professional Instead
 

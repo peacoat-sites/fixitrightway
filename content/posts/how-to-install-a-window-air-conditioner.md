@@ -35,12 +35,12 @@ A tight install? Your room cools faster. Your bill goes down. You don't wake up 
 
 Grab these before you start:
 
-  * Window air conditioner unit (sized for your room's square footage)
-  * Measuring tape
+  * [Window air conditioner unit](https://www.amazon.com/s?k=window+air+conditioner+unit&tag=contentportfo-20) (sized for your room's square footage)
+  * [Measuring tape](https://www.amazon.com/s?k=measuring+tape&tag=contentportfo-20)
   * Screwdriver (flathead and Phillips)
   * Drill with bits
   * Level
-  * Foam weatherstripping or insulation strips
+  * [Foam weatherstripping](https://www.amazon.com/s?k=foam+weatherstripping&tag=contentportfo-20) or insulation strips
   * L-brackets or window AC support bracket (recommended)
   * Screws (usually included with the unit)
   * Utility knife

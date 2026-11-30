@@ -59,7 +59,7 @@ Dry everything under the sink with a towel, run the faucet for a minute, then ge
 
 You won't need much, but having the right stuff before you shut off the water matters because once the supply valves are closed, you don't want to be making a hardware store run.
 
-At minimum: an adjustable wrench, a basin wrench (non-negotiable for reaching the mounting nuts under the sink), pliers, a utility knife, plumber's grease (silicone-based, not petroleum-based, which destroys rubber), and replacement O-rings.
+At minimum: an adjustable wrench, a [basin wrench](https://www.amazon.com/s?k=basin+wrench+plumbing&tag=contentportfo-20) (non-negotiable for reaching the mounting nuts under the sink), pliers, a [utility knife](https://www.amazon.com/s?k=utility+knife&tag=contentportfo-20), [plumber's grease](https://www.amazon.com/s?k=silicone+plumber%27s+grease&tag=contentportfo-20) (silicone-based, not petroleum-based, which destroys rubber), and replacement O-rings.
 
 This is where people get tripped up on parts. Do not buy a generic "faucet O-ring kit" at the hardware store and hope something fits. Generic rings often fail in weeks because they're not the right size or durometer for your specific faucet. Go to the manufacturer's website, find your model number (usually on the handle escutcheon or on the original paperwork), and order the actual OEM O-ring repair kit. Moen's equivalent is part 100427, Kohler has the GP857990 spout O-ring kit for their single-handle designs, Delta sells specific kits by faucet series. These run $8 to $20, and they're the right size and durometer for your specific faucet.
 

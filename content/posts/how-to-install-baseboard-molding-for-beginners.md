@@ -34,11 +34,11 @@ I'll be honest: my first baseboard job looked like something installed during an
 
 ## The Tools That Actually Matter
 
-Skip the advice that says you need a miter saw to do this. You don't, technically. What you need is *accurate* cuts, and a quality miter saw makes accurate cuts easier. A 10-inch compound miter saw (the Ryobi TSSC10J1 runs about $249 at Home Depot as of July 2026) will handle every cut in baseboard installation. A sliding compound miter saw gives you a wider crosscut capacity but isn't necessary for baseboard narrower than 6 inches.
+Skip the advice that says you need a miter saw to do this. You don't, technically. What you need is *accurate* cuts, and a quality miter saw makes accurate cuts easier. A [10-inch compound miter saw](https://www.amazon.com/s?k=10+inch+compound+miter+saw&tag=contentportfo-20) (the Ryobi TSSC10J1 runs about $249 at Home Depot as of July 2026) will handle every cut in baseboard installation. A sliding compound miter saw gives you a wider crosscut capacity but isn't necessary for baseboard narrower than 6 inches.
 
-What beginners consistently skip, and regret, is a decent stud finder. The Zircon MetalliScanner i520 ($35) has saved me more times than I can count. You're nailing into studs and the bottom wall plate, and guessing wrong means a nail that hits nothing and a hole you have to patch. Speaking from experience: drywall anchors are not an acceptable substitute for hitting a stud with finish trim.
+What beginners consistently skip, and regret, is a decent [stud finder](https://www.amazon.com/s?k=stud+finder&tag=contentportfo-20). The Zircon MetalliScanner i520 ($35) has saved me more times than I can count. You're nailing into studs and the bottom wall plate, and guessing wrong means a nail that hits nothing and a hole you have to patch. Speaking from experience: drywall anchors are not an acceptable substitute for hitting a stud with finish trim.
 
-The other thing worth mentioning: buy a 15-gauge or 16-gauge finish nailer if you're doing more than one room. A brad nailer (18-gauge) technically works but leaves small-diameter nails that don't hold well in MDF, which is what most modern baseboard is made of. Hand-nailing with a hammer is absolutely possible, but you'll need a nail set, patience, and a willingness to occasionally put a dent in the wood when you miss.
+The other thing worth mentioning: buy a [15-gauge or 16-gauge finish nailer](https://www.amazon.com/s?k=finish+nailer+15+gauge&tag=contentportfo-20) if you're doing more than one room. A brad nailer (18-gauge) technically works but leaves small-diameter nails that don't hold well in MDF, which is what most modern baseboard is made of. Hand-nailing with a hammer is absolutely possible, but you'll need a nail set, patience, and a willingness to occasionally put a dent in the wood when you miss.
 
 ## Understanding Your Material Options Before You Buy Anything
 

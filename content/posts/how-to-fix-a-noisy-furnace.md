@@ -43,7 +43,7 @@ Ignore a strange sound and it'll get worse. A small rattle today becomes a mecha
 
 Grab these before you start. You'll spend maybe $20 to $30 total, and most of it you'll use again on future projects.
 
-Screwdrivers (flathead and Phillips), an adjustable wrench, a replacement furnace filter, HVAC duct tape or foil tape, non-detergent motor oil or 3-in-1 oil, a replacement blower belt if needed, a flashlight, a vacuum with a hose, and some zip ties or metal screws for securing panels. Hardware stores stock all of it.
+Screwdrivers (flathead and Phillips), an adjustable wrench, a [replacement furnace filter](https://www.amazon.com/s?k=furnace+air+filter+replacement&tag=contentportfo-20), HVAC duct tape or foil tape, non-detergent motor oil or 3-in-1 oil, a [replacement blower belt](https://www.amazon.com/s?k=furnace+blower+belt+replacement&tag=contentportfo-20) if needed, a flashlight, a vacuum with a hose, and some zip ties or metal screws for securing panels. Hardware stores stock all of it.
 
 **⚠️ Safety:** Kill the power at the breaker before you touch anything inside the furnace. If you smell gas, leave and call your gas company from outside. Never work on a running unit.
 

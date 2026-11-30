@@ -20,7 +20,7 @@ author_title: "Interior Projects"
 author_bio: "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 
 ---
-You've got a beautiful tile project ahead of you, maybe a kitchen backsplash, a bathroom floor, or a new patio, but there's one problem: cutting tile without cracking it or turning your workspace into a dust cloud. Learning **how to use a tile saw** can feel intimidating at first, especially if you've never touched one before. But with decent guidance and a little patience, even a complete beginner can pull off clean, professional cuts consistently.
+You've got a beautiful tile project ahead of you, maybe a kitchen backsplash, a bathroom floor, or a new patio, but there's one problem: cutting tile without cracking it or turning your workspace into a dust cloud. Learning **how to use a [tile saw](https://www.amazon.com/s?k=wet+tile+saw&tag=contentportfo-20)** can feel intimidating at first, especially if you've never touched one before. But with decent guidance and a little patience, even a complete beginner can pull off clean, professional cuts consistently.
 
 ## What Is a Tile Saw and Why Does It Matter?
 
@@ -33,8 +33,8 @@ That water does two things: it keeps the blade cool so it doesn't overheat and r
 Get everything together before you start. It makes the whole process smoother and safer.
 
 * Tile saw (wet saw) with a diamond-tipped blade
-* Safety glasses or goggles
-* Waterproof gloves
+* [Safety glasses or goggles](https://www.amazon.com/s?k=safety+glasses+goggles&tag=contentportfo-20)
+* [Waterproof gloves](https://www.amazon.com/s?k=waterproof+gloves&tag=contentportfo-20)
 * Ear protection
 * Measuring tape
 * Pencil or tile marker

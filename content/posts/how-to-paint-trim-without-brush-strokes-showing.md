@@ -47,9 +47,9 @@ Oil-based paint used to be the only answer because it levels beautifully. It sta
 
 Most painting tutorials spend two paragraphs on prep and ten on technique. It's backwards. Prep is where you win or lose.
 
-If your existing trim is glossy, you have to dull it. Paint doesn't bond well to gloss, and even if it sticks, you'll see imperfections amplified through the new coat. A light scuff with 120-grit sandpaper or liquid deglosser like Wilbond takes minutes. Don't skip this.
+If your existing trim is glossy, you have to dull it. Paint doesn't bond well to gloss, and even if it sticks, you'll see imperfections amplified through the new coat. A light scuff with [120-grit sandpaper](https://www.amazon.com/s?k=120+grit+sandpaper&tag=contentportfo-20) or liquid deglosser like Wilbond takes minutes. Don't skip this.
 
-Fill nail holes, dents, and gouges with lightweight spackling compound or painter's putty. Let it dry completely, sand it flush with 150-grit, and prime just those spots. If you use shellac-based primer like Zinsser BIN, you'll prevent the repair from flashing (showing through as a dull patch in your final coat). It's a small step that matters more on semi-gloss and gloss finishes.
+Fill nail holes, dents, and gouges with [lightweight spackling compound](https://www.amazon.com/s?k=lightweight+spackling+compound&tag=contentportfo-20) or painter's putty. Let it dry completely, sand it flush with 150-grit, and prime just those spots. If you use shellac-based primer like Zinsser BIN, you'll prevent the repair from flashing (showing through as a dull patch in your final coat). It's a small step that matters more on semi-gloss and gloss finishes.
 
 Clean the trim. Grease, dust, and cleaning product residue will cause your paint to crawl or bead. A wipe-down with TSP substitute or even plain dish soap and water, rinsed and dried, is all you need.
 
@@ -59,7 +59,7 @@ Finally, sand between coats. Once your first coat is fully dry, hit it lightly w
 
 A $4 chip brush will leave brush strokes in latex paint no matter how good you are. The bristles are too stiff and they don't hold enough paint to lay down a smooth, consistent film.
 
-For water-based paint, get a high-quality synthetic brush with nylon/polyester bristles. Purdy XL Glide, Purdy Nylox, and Wooster Pro/Doo-Z are the brands I keep in my truck. A 2.5-inch angled sash brush works for most baseboards and door casings. For wider flat surfaces like door rails or stair treads, a 3-inch flat brush gives you more coverage without overloading.
+For water-based paint, get a high-quality synthetic brush with nylon/polyester bristles. Purdy XL Glide, Purdy Nylox, and Wooster Pro/Doo-Z are the brands I keep in my truck. A [2.5-inch angled sash brush](https://www.amazon.com/s?k=2.5+inch+angled+sash+brush&tag=contentportfo-20) works for most baseboards and door casings. For wider flat surfaces like door rails or stair treads, a 3-inch flat brush gives you more coverage without overloading.
 
 The angle on an angled sash brush does more than let you cut into corners. It lets you apply more even pressure across the width of the bristles, which distributes paint more uniformly and reduces ridging on the edges of your stroke.
 

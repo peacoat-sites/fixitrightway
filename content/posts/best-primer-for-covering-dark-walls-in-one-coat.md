@@ -46,9 +46,9 @@ High-hide primers designed specifically for color change use two strategies: den
 
 This is where the conversation gets real.
 
-**Shellac-based primer** is the gold standard for blocking. Zinsser BIN is the product most professionals reach for when a client has a truly dark or problem wall. It bonds to almost anything, dries in 45 minutes, and blocks stains and pigments at a level nothing water-based can match. If your wall is a deep red, forest green, or black, this is your safest one-coat bet. The downsides are substantial though: it smells intense (you need ventilation and a respirator, not just a dust mask), it requires denatured alcohol for cleanup, and it's not cheap, typically $50 to $70 for a gallon.
+**Shellac-based primer** is the gold standard for blocking. [Zinsser BIN](https://www.amazon.com/s?k=zinsser+bin+shellac+primer&tag=contentportfo-20) is the product most professionals reach for when a client has a truly dark or problem wall. It bonds to almost anything, dries in 45 minutes, and blocks stains and pigments at a level nothing water-based can match. If your wall is a deep red, forest green, or black, this is your safest one-coat bet. The downsides are substantial though: it smells intense (you need ventilation and a respirator, not just a dust mask), it requires denatured alcohol for cleanup, and it's not cheap, typically $50 to $70 for a gallon.
 
-**Oil-based primer** sits in the middle. Products like Zinsser Cover Stain or Kilz Original offer strong blocking with better smell manageability than shellac, though you still need mineral spirits for cleanup. Oil-based primers are particularly good at blocking water stains alongside dark pigments, so if your dark walls also have any ceiling or humidity damage, oil-based does double duty. Dry time is longer, usually 2 to 4 hours before recoating. Cost runs $35 to $55 per gallon.
+**Oil-based primer** sits in the middle. Products like Zinsser Cover Stain or [Kilz Original](https://www.amazon.com/s?k=kilz+original+oil+based+primer&tag=contentportfo-20) offer strong blocking with better smell manageability than shellac, though you still need mineral spirits for cleanup. Oil-based primers are particularly good at blocking water stains alongside dark pigments, so if your dark walls also have any ceiling or humidity damage, oil-based does double duty. Dry time is longer, usually 2 to 4 hours before recoating. Cost runs $35 to $55 per gallon.
 
 **Water-based high-hide primer** has improved dramatically. Kilz 2 All-Purpose, Zinsser Bulls Eye 1-2-3, and the newer Behr Premium Plus Primer+Paint combinations aren't the weak cousins they used to be. For walls that are dark but not extreme (think navy blue or charcoal gray rather than fire-engine red or eggplant), a quality water-based primer in a tinted version can absolutely handle the job in one coat. Cleanup is easy, the smell is mild, and dry time is fast. Where they fall short is with highly saturated warm colors. Reds and oranges are notoriously hard to block with water-based products.
 
@@ -74,7 +74,7 @@ The product is only part of the equation. Application matters more than most DIY
 **What you'll need:**
 - Your primer of choice
 - 9-inch roller with a 3/8-inch nap cover (smooth walls) or 1/2-inch nap (textured walls)
-- Quality synthetic brush for cutting in (avoid cheap brushes with shellac; they destroy them)
+- [Quality synthetic brush](https://www.amazon.com/s?k=synthetic+paint+brush+for+primer&tag=contentportfo-20) for cutting in (avoid cheap brushes with shellac; they destroy them)
 - Paint tray with liner
 - Painter's tape along trim
 - Good ventilation if using shellac or oil-based

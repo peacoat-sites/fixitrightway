@@ -88,11 +88,11 @@ This is where most tutorials fail you, because they show you the clean version. 
 
 **Step 1: Remove the grout first, not last.**
 
-Use an oscillating tool with a carbide grout blade and remove grout from all four sides of the cracked tile to a depth of about 1/4 inch. Don't skip this. If you try to pry out the tile without clearing the grout, you'll pop adjacent tiles and create a bigger problem. The oscillating tool vibrates at a frequency that will also rattle the loose tile piece, it's loud and the dust is fine, so wear a P100 respirator, not just a dust mask.
+Use an [oscillating tool](https://www.amazon.com/s?k=oscillating+multi-tool&tag=contentportfo-20) with a carbide grout blade and remove grout from all four sides of the cracked tile to a depth of about 1/4 inch. Don't skip this. If you try to pry out the tile without clearing the grout, you'll pop adjacent tiles and create a bigger problem. The oscillating tool vibrates at a frequency that will also rattle the loose tile piece, it's loud and the dust is fine, so wear a P100 respirator, not just a dust mask.
 
 **Step 2: Score and break the tile.**
 
-Set your angle grinder with the diamond blade and make two diagonal cuts across the tile from corner to corner, forming an X. Cut through the tile but try not to grind aggressively into the thinset below. Then use a cold chisel (a 1-inch chisel works well) and a hammer to break the tile in sections, working from the center out. The first time I did this repair, I tried to pry the whole tile up intact. It took 40 minutes and I still damaged the adjacent tile. Scoring and breaking takes 8 minutes.
+Set your angle grinder with the [diamond blade](https://www.amazon.com/s?k=diamond+blade+angle+grinder&tag=contentportfo-20) and make two diagonal cuts across the tile from corner to corner, forming an X. Cut through the tile but try not to grind aggressively into the thinset below. Then use a cold chisel (a 1-inch chisel works well) and a hammer to break the tile in sections, working from the center out. The first time I did this repair, I tried to pry the whole tile up intact. It took 40 minutes and I still damaged the adjacent tile. Scoring and breaking takes 8 minutes.
 
 **Step 3: Remove the old thinset.**
 

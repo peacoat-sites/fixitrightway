@@ -27,7 +27,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Your cabinet door is sitting crooked, won't stay shut, or swings open and slams against the wall every single time. You've lived with it for six months because it felt like a bigger fix than it probably is. I get it. But here's the thing: adjusting soft-close hinges is genuinely one of the fastest wins in home repair. We're talking five minutes, a single Phillips head screwdriver, and no trips to the hardware store.
+Your cabinet door is sitting crooked, won't stay shut, or swings open and slams against the wall every single time. You've lived with it for six months because it felt like a bigger fix than it probably is. I get it. But here's the thing: adjusting soft-close hinges is genuinely one of the fastest wins in home repair. We're talking five minutes, a single [Phillips head screwdriver](https://www.amazon.com/s?k=phillips+head+screwdriver&tag=contentportfo-20), and no trips to the hardware store.
 
 Let me walk you through it properly, because the internet is full of vague advice that doesn't account for the fact that not all hinges are the same.
 
@@ -64,7 +64,7 @@ If the door is slamming instead of closing gently, there are really only two pos
 
 Some Blum hinges have a small adjustment wheel on the damper itself, usually a white or gray plastic disc with ridges around the edge. Rotating it changes the resistance of the damper. More resistance means the door slows earlier and closes more gently. This is worth trying before you buy anything new. Turn it a click or two in one direction, test the door, adjust from there.
 
-If the damper is physically broken or worn out, you have two options. On Blum Clip top hinges, Blumotion dampers are sold separately and clip onto the hinge arm without any tools. They run about $3-5 each at Rockler or online, and swapping one takes about fifteen seconds. This is the cleanest solution. The other option is replacing the whole hinge, which costs more but makes sense if the hinge itself is also bent or corroded.
+If the damper is physically broken or worn out, you have two options. On [Blum Clip top hinges](https://www.amazon.com/s?k=blum+clip+top+cabinet+hinges&tag=contentportfo-20), [Blumotion dampers](https://www.amazon.com/s?k=blum+blumotion+damper+clip&tag=contentportfo-20) are sold separately and clip onto the hinge arm without any tools. They run about $3-5 each at Rockler or online, and swapping one takes about fifteen seconds. This is the cleanest solution. The other option is replacing the whole hinge, which costs more but makes sense if the hinge itself is also bent or corroded.
 
 I'll be honest with you: if you have cheap non-Blum hinges that are slamming, I'd just replace them with real Blum Clip top hinges and be done with it. The cost difference over the life of the cabinet is trivial.
 

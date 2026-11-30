@@ -41,11 +41,11 @@ Gather everything before you start so you're not running back and forth to the h
 
 Here's what you need:
 
-* **Measuring tape**, for accurate measurements
+* **[Measuring tape](https://www.amazon.com/s?k=measuring+tape&tag=contentportfo-20)**, for accurate measurements
 * **Miter saw or miter box with hand saw**, for angled cuts
 * **Nail gun or hammer and finish nails**, 2-inch finish nails work well
 * **Pry bar**, to remove old trim if needed
-* **Wood putty or spackling compound**, to fill nail holes
+* **[Wood putty or spackling compound](https://www.amazon.com/s?k=wood+putty&tag=contentportfo-20)**, to fill nail holes
 * **Sandpaper (fine grit)**, to smooth filled areas
 * **Caulk and caulk gun**, to seal gaps
 * **Pencil**, for marking cut lines

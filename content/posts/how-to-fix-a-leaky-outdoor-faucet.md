@@ -47,10 +47,10 @@ Gather everything before you start. Most hardware stores stock these items, and 
 * Adjustable wrench or pliers
 * Flathead and Phillips screwdrivers
 * Replacement washers and O-rings (bring the old ones to match sizes)
-* Plumber's grease (silicone grease)
-* Plumber's tape (Teflon tape)
+* [Plumber's grease](https://www.amazon.com/s?k=silicone+grease+plumbing&tag=contentportfo-20) (silicone grease)
+* [Plumber's tape](https://www.amazon.com/s?k=teflon+tape+plumbing&tag=contentportfo-20) (Teflon tape)
 * Small bucket or towel
-* Penetrating oil like WD-40 for stubborn parts
+* [Penetrating oil like WD-40](https://www.amazon.com/s?k=wd-40+penetrating+oil&tag=contentportfo-20) for stubborn parts
 * Replacement packing nut or stem assembly if needed
 
 Having everything in one place keeps you from hunting mid-repair and helps you stay focused.

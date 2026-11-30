@@ -44,7 +44,7 @@ Not all cracks are equal, and treating them the same is mistake number one.
 
 **Medium cracks** (1/16 to 1/4 inch wide) often signal that the bond between plaster coats is weakening, or that there's real structural movement behind the wall. Before you fill these, press gently around the edges. If the plaster flexes or feels soft, you've got bigger problems.
 
-**Wide cracks or step cracks** (anything wider than 1/4 inch, especially diagonal cracks running through plaster near corners or windows) can indicate foundation settlement or framing movement. I'll be honest: if you're seeing multiple diagonal cracks appearing together in different rooms, that's a conversation for a structural engineer before you pick up a putty knife.
+**Wide cracks or step cracks** (anything wider than 1/4 inch, especially diagonal cracks running through plaster near corners or windows) can indicate foundation settlement or framing movement. I'll be honest: if you're seeing multiple diagonal cracks appearing together in different rooms, that's a conversation for a structural engineer before you pick up a [putty knife](https://www.amazon.com/s?k=putty+knife+4+6+inch&tag=contentportfo-20).
 
 If a crack is 3/8 inch wide, running at a 45-degree angle from a window corner, and recurs within two years of filling, that's a red flag pattern worth investigating. Before repainting, have a structural engineer look at it. There may be minor (non-urgent) foundation movement on one corner of the house that's causing it. Once you know what you're dealing with, you can patch it accordingly, using a flexible repair that you can monitor over time.
 
@@ -69,13 +69,13 @@ What surprised me, after years of using standard vinyl spackling on old plaster 
 
 **Standard vinyl spackling** (like DAP Spackling or Red Devil One Time) works fine for tiny hairline cracks, but it shrinks as it dries. On anything wider than 1/16 inch, you'll get a slight depression that shows through paint.
 
-**Setting-type joint compound** (the powder you mix with water, like DAP Durabond 45 or Durabond 90) is what I reach for on medium to wide cracks. It doesn't shrink, it's hard as a rock when it cures, and it bonds well to old plaster. The number refers to working time in minutes, so Durabond 45 gives you about 45 minutes before it starts to harden. For repair work, I usually use the 90 for more control.
+**[Setting-type joint compound](https://www.amazon.com/s?k=durabond+setting+type+joint+compound&tag=contentportfo-20)** (the powder you mix with water, like DAP Durabond 45 or Durabond 90) is what I reach for on medium to wide cracks. It doesn't shrink, it's hard as a rock when it cures, and it bonds well to old plaster. The number refers to working time in minutes, so Durabond 45 gives you about 45 minutes before it starts to harden. For repair work, I usually use the 90 for more control.
 
 **Lightweight all-purpose joint compound** (pre-mixed, in the bucket) is great for feathering and final coats. Do not use it as your base fill, though. It shrinks too much.
 
 **Plaster of Paris** is fast and hard, but it's brittle and has almost no forgiveness for movement. I use it occasionally when I need to match a textured plaster surface or fill a deep void before finishing, but it's not my first choice for crack repair.
 
-For cracks that keep coming back, the product that genuinely changed my approach is fiberglass mesh tape combined with setting compound. Mesh tape bridges the crack and gives the repair material something to key into, which dramatically reduces re-cracking. I'll show you how to use it below.
+For cracks that keep coming back, the product that genuinely changed my approach is [fiberglass mesh tape](https://www.amazon.com/s?k=fiberglass+mesh+tape+2+inch&tag=contentportfo-20) combined with setting compound. Mesh tape bridges the crack and gives the repair material something to key into, which dramatically reduces re-cracking. I'll show you how to use it below.
 
 Current material costs (June 2026): a 4.5-lb box of Durabond 45 runs about $12-15 at Home Depot or Lowe's. A roll of 2-inch fiberglass mesh tape is around $5-8. Pre-mixed all-purpose compound in a one-gallon bucket is about $14-18. You don't need much for most crack repairs.
 

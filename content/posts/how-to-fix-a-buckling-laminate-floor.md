@@ -51,7 +51,7 @@ Press down on the buckled section. If it compresses at all, you're dealing with 
 
 Walk the perimeter of the room and look at the gap between the flooring and the wall, under the baseboards. If you've got quarter-round covering it, get a thin putty knife and gently pry it away from the baseboard (not from the floor) at the nearest point to the buckle. If the flooring is visibly touching the wall or the baseboard, you've found your problem.
 
-Check for moisture next. Pull up the closest floor register or pop out a plank near the buckle if you can access one. Look at the back of the plank and the underlayment below it. Moisture damage leaves white or grayish discoloration on the back of the plank, and the underlayment may feel damp or show dark spots. A $20 pin-type moisture meter will give you a reading in 30 seconds. Stick the pins into the subfloor through the register opening. Anything above 14% moisture content on a wood subfloor is a problem; on concrete, you want to use a calcium chloride test or a surface-mount digital meter for a more accurate read.
+Check for moisture next. Pull up the closest floor register or pop out a plank near the buckle if you can access one. Look at the back of the plank and the underlayment below it. Moisture damage leaves white or grayish discoloration on the back of the plank, and the underlayment may feel damp or show dark spots. A $20 [pin-type moisture meter](https://www.amazon.com/s?k=pin+type+moisture+meter&tag=contentportfo-20) will give you a reading in 30 seconds. Stick the pins into the subfloor through the register opening. Anything above 14% moisture content on a wood subfloor is a problem; on concrete, you want to use a calcium chloride test or a surface-mount digital meter for a more accurate read.
 
 ## The Fix, Ranked by What You're Actually Dealing With
 
@@ -59,7 +59,7 @@ Check for moisture next. Pull up the closest floor register or pop out a plank n
 
 This is the best-case scenario and it's straightforward. The work is at the perimeter.
 
-Remove the quarter-round or shoe molding (not the baseboard itself, which is usually nailed to the wall, not the floor). A pull bar or a thin pry bar against the wall works fine. Number the pieces with tape so you know where they go back. Now look at the gap along the wall at the buckle location. If the flooring is touching the wall, you need to create space.
+Remove the quarter-round or shoe molding (not the baseboard itself, which is usually nailed to the wall, not the floor). A [pull bar](https://www.amazon.com/s?k=laminate+flooring+pull+bar&tag=contentportfo-20) or a thin [pry bar](https://www.amazon.com/s?k=pry+bar+floor+removal&tag=contentportfo-20) against the wall works fine. Number the pieces with tape so you know where they go back. Now look at the gap along the wall at the buckle location. If the flooring is touching the wall, you need to create space.
 
 At a doorway or inconspicuous corner, remove one or two planks from the edge of the run to create room for the floor to relax. Leave the room for 24 to 48 hours at normal indoor temperature (65-75 degrees F). The buckle will often self-correct as the floor settles back down once the pressure releases. Don't try to force it flat or weight it down while it's still under tension; you'll crack planks.
 

@@ -38,10 +38,10 @@ Always check the manufacturer's specs before buying. Not every paint that calls 
 
 Hit the store once, not three times. Here's what to gather:
 
-* Exterior acrylic latex paint formulated for vinyl siding
+* [Exterior acrylic latex paint](https://www.amazon.com/s?k=exterior+acrylic+latex+paint+vinyl&tag=contentportfo-20) formulated for vinyl siding
 * Primer (vinyl-safe, if your paint brand requires it)
-* Pressure washer or garden hose with a scrub brush
-* Trisodium phosphate (TSP) cleaner or mild detergent
+* [Pressure washer](https://www.amazon.com/s?k=pressure+washer+electric&tag=contentportfo-20) or garden hose with a scrub brush
+* [Trisodium phosphate (TSP) cleaner](https://www.amazon.com/s?k=trisodium+phosphate+tsp+cleaner&tag=contentportfo-20) or mild detergent
 * Paint roller with a 3/8-inch nap sleeve
 * 2- to 3-inch angled paintbrush for edges and trim
 * Painter's tape and plastic sheeting

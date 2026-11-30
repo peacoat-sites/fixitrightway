@@ -40,11 +40,11 @@ The methods below handle most minor and moderate clogs without breaking a sweat.
 
 Grab these before you start. You've got most of them already.
 
-* Dish soap (liquid, any brand)
+* [Dish soap](https://www.amazon.com/s?k=liquid+dish+soap&tag=contentportfo-20) (liquid, any brand)
 * Hot water (not boiling, and we'll cover why)
-* Baking soda and white vinegar
+* [Baking soda and white vinegar](https://www.amazon.com/s?k=baking+soda+white+vinegar&tag=contentportfo-20)
 * A bucket or large pot
-* Rubber gloves (seriously recommended)
+* [Rubber gloves](https://www.amazon.com/s?k=rubber+gloves&tag=contentportfo-20) (seriously recommended)
 * Old towels or newspapers for the floor
 * A wire coat hanger (optional, for the stubborn ones)
 * Epsom salt or dish detergent pods (optional alternatives)

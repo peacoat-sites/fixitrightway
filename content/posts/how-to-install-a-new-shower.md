@@ -56,9 +56,9 @@ Gather everything before you start. Running back to the hardware store mid-proje
 
 * Shower kit or individual components (pan, walls, door)
 * Shower valve and trim kit
-* Plumber's putty and Teflon tape
-* Silicone caulk (100% waterproof)
-* Cement board or moisture-resistant backer board
+* Plumber's putty and [Teflon tape](https://www.amazon.com/s?k=teflon+tape+plumbing&tag=contentportfo-20)
+* [Silicone caulk](https://www.amazon.com/s?k=100%25+silicone+caulk+waterproof&tag=contentportfo-20) (100% waterproof)
+* [Cement board](https://www.amazon.com/s?k=cement+board+moisture+resistant&tag=contentportfo-20) or moisture-resistant backer board
 * Drain assembly
 * Screws, anchors, and wall clips included with your kit
 

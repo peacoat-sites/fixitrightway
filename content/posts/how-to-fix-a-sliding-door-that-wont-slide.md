@@ -42,12 +42,12 @@ Round up what you need before starting. Most of this is already in your home.
 
 * Flathead and Phillips-head screwdrivers
 * Pliers or adjustable wrench
-* Stiff-bristle brush or old toothbrush
+* [Stiff-bristle brush](https://www.amazon.com/s?k=stiff+bristle+brush&tag=contentportfo-20) or old toothbrush
 * Vacuum cleaner with a narrow attachment
 * Clean cloths or rags
 * Mild dish soap and warm water
-* Silicone-based lubricant spray (not WD-40)
-* Replacement rollers (if needed, available at hardware stores)
+* [Silicone-based lubricant spray](https://www.amazon.com/s?k=silicone+lubricant+spray&tag=contentportfo-20) (not WD-40)
+* [Replacement rollers](https://www.amazon.com/s?k=sliding+door+replacement+rollers&tag=contentportfo-20) (if needed, available at hardware stores)
 * Hammer and wooden block (for gentle tapping)
 * Needle-nose pliers
 * Safety gloves

@@ -30,9 +30,9 @@ Before you dig a single hole, gather everything you need. Having your supplies r
 
   * Mailbox post (wood, metal, or vinyl, your choice)
   * Mailbox (if replacing the old one)
-  * Post hole digger or clamshell digger
-  * Level (a standard 2-foot level works great)
-  * Quick-setting concrete mix (one or two 50 lb bags)
+  * [Post hole digger](https://www.amazon.com/s?k=post+hole+digger&tag=contentportfo-20) or clamshell digger
+  * [Level](https://www.amazon.com/s?k=2-foot+level&tag=contentportfo-20) (a standard 2-foot level works great)
+  * [Quick-setting concrete mix](https://www.amazon.com/s?k=quick-setting+concrete+mix&tag=contentportfo-20) (one or two 50 lb bags)
   * Bucket and water for mixing
   * Gravel (for drainage at the bottom of the hole)
   * Measuring tape

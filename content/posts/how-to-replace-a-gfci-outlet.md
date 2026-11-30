@@ -36,11 +36,11 @@ A broken GFCI protects nothing. Leaving it in place is worse than replacing it.
 
 Grab everything first so you're not hunting around mid-project.
 
-* New GFCI outlet (15-amp or 20-amp, matching your existing one)
+* [New GFCI outlet](https://www.amazon.com/s?k=gfci+outlet+replacement+15+amp+20+amp&tag=contentportfo-20) (15-amp or 20-amp, matching your existing one)
 * Flathead screwdriver
 * Phillips head screwdriver
-* Non-contact voltage tester (this is non-negotiable for safety)
-* Needle-nose pliers
+* [Non-contact voltage tester](https://www.amazon.com/s?k=non-contact+voltage+tester&tag=contentportfo-20) (this is non-negotiable for safety)
+* [Needle-nose pliers](https://www.amazon.com/s?k=needle-nose+pliers&tag=contentportfo-20)
 * Wire stripper (optional, just in case)
 * Electrical tape
 * Smartphone or camera for photos

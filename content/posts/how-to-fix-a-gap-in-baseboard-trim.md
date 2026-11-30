@@ -39,11 +39,11 @@ The good news: most baseboard gaps are a two-hour fix with $15 worth of material
 
 This is the question I ask before I open a single tube of anything. Baseboard gaps fall into three categories, and conflating them is how you end up redoing the job in eight months.
 
-**Gap between the baseboard and the wall.** This is the most common one. It's usually a thin line, anywhere from a hairline to maybe 3/8 of an inch, running along the top edge of the baseboard where it meets the drywall. This happens because walls aren't plumb, drywall isn't perfectly flat, and the baseboard installer (or the settling of the house) left a space. Fix: paintable latex caulk. Full stop.
+**Gap between the baseboard and the wall.** This is the most common one. It's usually a thin line, anywhere from a hairline to maybe 3/8 of an inch, running along the top edge of the baseboard where it meets the drywall. This happens because walls aren't plumb, drywall isn't perfectly flat, and the baseboard installer (or the settling of the house) left a space. Fix: [paintable latex caulk](https://www.amazon.com/s?k=paintable+latex+caulk&tag=contentportfo-20). Full stop.
 
 **Gap at a miter joint.** This is where two pieces of baseboard meet at a corner, and they've pulled apart. You'll see the raw wood faces of the cut. This is a structural gap, not a cosmetic one. Caulk alone won't hold it. You need wood glue, clamping pressure or a finishing nail, and then caulk over the top once it's dry. The first time I tried just caulking a miter joint on a rental property rehab, it looked fine for about three months, then the heat kicked on, the wood expanded and contracted, and the gap was back. Never again.
 
-**Gap between the baseboard and the floor.** This one gets complicated. A small gap (under 1/4 inch) where the base sits slightly proud of flooring is normal and usually gets caulked or covered with shoe molding. But a large gap, or one that's appeared suddenly, can mean the subfloor is moving. That's worth investigating before you slap a fix on it.
+**Gap between the baseboard and the floor.** This one gets complicated. A small gap (under 1/4 inch) where the base sits slightly proud of flooring is normal and usually gets caulked or covered with [shoe molding](https://www.amazon.com/s?k=baseboard+shoe+molding&tag=contentportfo-20). But a large gap, or one that's appeared suddenly, can mean the subfloor is moving. That's worth investigating before you slap a fix on it.
 
 ## The Right Materials for Each Situation
 

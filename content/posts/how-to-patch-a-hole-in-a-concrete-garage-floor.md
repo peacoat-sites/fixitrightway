@@ -45,9 +45,9 @@ First, scope check. A hole in a garage floor can mean different things. A small 
 
 Don't buy anything until you know what kind of damage you're dealing with. A common mistake is buying the wrong product without reading the label, which can waste money on something that won't work for your specific damage.
 
-For small holes, divots, and spalled areas up to an inch deep, grab a **vinyl concrete patcher**. Quikrete's Vinyl Concrete Patcher runs about $12 for 10 pounds, $22 for 25 pounds. It works. It's polymer-modified, bonds better than plain concrete, and applies in thin layers without crumbling out.
+For small holes, divots, and spalled areas up to an inch deep, grab a **[vinyl concrete patcher](https://www.amazon.com/s?k=vinyl+concrete+patcher&tag=contentportfo-20)**. Quikrete's Vinyl Concrete Patcher runs about $12 for 10 pounds, $22 for 25 pounds. It works. It's polymer-modified, bonds better than plain concrete, and applies in thin layers without crumbling out.
 
-For deeper holes or significant volume, use **hydraulic cement** as a base layer, or standard concrete for the bulk and vinyl patcher to finish. Hydraulic cement like Quikrete's Hydraulic Water-Stop ($8-$10 for 10 pounds) expands slightly as it sets, which grips the hole's sides better.
+For deeper holes or significant volume, use **[hydraulic cement](https://www.amazon.com/s?k=hydraulic+cement+concrete&tag=contentportfo-20)** as a base layer, or standard concrete for the bulk and vinyl patcher to finish. Hydraulic cement like Quikrete's Hydraulic Water-Stop ($8-$10 for 10 pounds) expands slightly as it sets, which grips the hole's sides better.
 
 **Cracks** need something else entirely. You want a self-leveling polyurethane or epoxy crack filler (Rust-Oleum EpoxyShield Crack Filler, around $14) that flows into the crack and cures flexible enough to move without re-cracking. Vinyl patcher packed into a crack just pops out in six months.
 
@@ -65,7 +65,7 @@ Once the loose stuff is gone, slightly undercut the edges with the chisel, angli
 
 Wire brush the entire interior aggressively. Vacuum. Brush again. No dust, no debris, no standing water. Any contamination between old and new concrete is a failure waiting to happen.
 
-If the sides look smooth and glazed (common in older floors), brush on a thin coat of concrete bonding adhesive and let it get tacky before patching. The difference between surfaces touching and surfaces gripping each other is real.
+If the sides look smooth and glazed (common in older floors), brush on a thin coat of [concrete bonding adhesive](https://www.amazon.com/s?k=concrete+bonding+adhesive&tag=contentportfo-20) and let it get tacky before patching. The difference between surfaces touching and surfaces gripping each other is real.
 
 ## Mixing and Applying the Patch
 

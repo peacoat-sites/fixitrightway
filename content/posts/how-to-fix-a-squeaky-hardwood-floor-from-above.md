@@ -61,9 +61,9 @@ This is where most articles go wrong. They list five methods without telling you
 
 Here's my honest ranking:
 
-**1. Squeeeeek No More screws.** These are purpose-built screws with a snap-off head. You drill through the hardwood, the screw pulls the finish floor down to the subfloor, and the head snaps off below the surface. Sold in kits (the O'Berry Enterprises Squeeeeek No More kit runs about $22-28 at Home Depot or online as of mid-2026). This is the most reliable above-floor fix for subfloor separation or loose fasteners. It works reliably in most cases.
+**1. [Squeeeeek No More screws](https://www.amazon.com/s?k=squeeeeek+no+more+screw+kit&tag=contentportfo-20).** These are purpose-built screws with a snap-off head. You drill through the hardwood, the screw pulls the finish floor down to the subfloor, and the head snaps off below the surface. Sold in kits (the O'Berry Enterprises Squeeeeek No More kit runs about $22-28 at Home Depot or online as of mid-2026). This is the most reliable above-floor fix for subfloor separation or loose fasteners. It works reliably in most cases.
 
-**2. Powdered graphite or construction adhesive injection.** For board-to-board seasonal friction, you can puff powdered graphite (like Supra brand, a few bucks) into the seam. It reduces friction, it doesn't damage anything, and it's a legitimate short-term solution. Don't let anyone sell you on it as a permanent fix. It typically provides relief for one to two seasons.
+**2. [Powdered graphite](https://www.amazon.com/s?k=powdered+graphite+lubricant&tag=contentportfo-20) or construction adhesive injection.** For board-to-board seasonal friction, you can puff powdered graphite (like Supra brand, a few bucks) into the seam. It reduces friction, it doesn't damage anything, and it's a legitimate short-term solution. Don't let anyone sell you on it as a permanent fix. It typically provides relief for one to two seasons.
 
 **3. The Staircase Fix Kit (FloorMate)** and similar joist-targeting tools. Some kits include a joist-finding bracket so you can angle the screw into the joist for maximum pull-down. Worth it if you're doing a whole room.
 
@@ -79,7 +79,7 @@ This is the method worth doing right, so I'll walk through it properly.
 
 You need: the Squeeeeek No More kit, a drill with the included bit, the depth-control tool included in the kit, and a putty knife or floor filler for touchup.
 
-**Step 1.** Find your joist. The kit comes with a locator, but honestly a stud finder on the floor works fine. Mark it with painter's tape.
+**Step 1.** Find your joist. The kit comes with a locator, but honestly a [stud finder](https://www.amazon.com/s?k=stud+finder+for+hardwood+floors&tag=contentportfo-20) on the floor works fine. Mark it with painter's tape.
 
 **Step 2.** Locate the squeak on or near a joist line. Directly over a joist is ideal. If the squeak is between joists, you can still use the screw to pull the finish floor to the subfloor, it just won't have joist holding power. It still helps.
 

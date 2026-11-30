@@ -40,7 +40,7 @@ Toolbox Repair takes the most structured approach. It uses photo and video analy
 
 ## The Diagnosis Problem These Tools Actually Solve
 
-Here's what most homeowners get wrong before they call anyone: they describe symptoms, not problems. "There's water under my sink" is a symptom. The problem might be a failed supply line compression fitting, a cracked drain basket, a deteriorated P-trap, or condensation from a cold pipe. Each one has a completely different repair path and cost. A plumber billing at $150 an hour who spends 20 minutes figuring out what you already could have figured out is $50 you didn't need to spend.
+Here's what most homeowners get wrong before they call anyone: they describe symptoms, not problems. "There's water under my sink" is a symptom. The problem might be a failed [supply line compression fitting](https://www.amazon.com/s?k=supply+line+compression+fitting&tag=contentportfo-20), a cracked drain basket, a deteriorated [P-trap](https://www.amazon.com/s?k=p-trap+plumbing&tag=contentportfo-20), or condensation from a cold pipe. Each one has a completely different repair path and cost. A plumber billing at $150 an hour who spends 20 minutes figuring out what you already could have figured out is $50 you didn't need to spend.
 
 Photo and video analysis helps because it moves the diagnosis from verbal description to visual evidence. A homeowner can articulate what they see better than what they understand. The AI tools are reading the image; you're just pointing the camera.
 
@@ -54,7 +54,7 @@ Red classifications are more reliable because the apps are conservative in the r
 
 ## When to Trust the App and When to Override It
 
-Use these tools to narrow the field, not to make the final call. A photo of a roof shingle can tell an AI that shingles are lifting. It cannot tell the AI whether the decking underneath is rotted, whether the flashing was ever installed correctly, or whether the issue is isolated to one course or runs across three. Visual diagnosis has a depth limit.
+Use these tools to narrow the field, not to make the final call. A photo of a [roof shingle](https://www.amazon.com/s?k=roof+shingles&tag=contentportfo-20) can tell an AI that shingles are lifting. It cannot tell the AI whether the decking underneath is rotted, whether the flashing was ever installed correctly, or whether the issue is isolated to one course or runs across three. Visual diagnosis has a depth limit.
 
 Where these apps earn their keep: distinguishing a repair from a replacement, identifying whether a problem is cosmetic or structural, generating the right vocabulary before you call a contractor so you're not paying for the education conversation, and building the materials list once you know what you're doing.
 

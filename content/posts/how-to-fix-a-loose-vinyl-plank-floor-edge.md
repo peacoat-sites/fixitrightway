@@ -47,7 +47,7 @@ There's a third scenario that catches people off guard: the subfloor underneath 
 
 This is the one most homeowners don't expect. Luxury vinyl plank is a floating floor, meaning it's not attached to the subfloor. The whole installation relies on leaving a 1/4-inch gap around every wall and fixed object so the floor can expand and contract with temperature changes. If that gap got closed off (common after baseboards are reset too tight, or furniture legs push a plank over time), the floor has nowhere to go and it buckles upward at the weakest point: the edges.
 
-Here's what you do. Remove the baseboard or quarter-round along the affected wall. A flat pry bar and a putty knife work fine. Take your time so you don't crack the baseboard. Once it's off, you'll likely see the plank is jammed right up against the drywall. Use a pull bar (a $12 tool from any hardware store) to gently tap the planks back toward the center of the room. You're working a few planks at a time, pulling them away from the wall.
+Here's what you do. Remove the baseboard or quarter-round along the affected wall. A [flat pry bar](https://www.amazon.com/s?k=flat+pry+bar&tag=contentportfo-20) and a putty knife work fine. Take your time so you don't crack the baseboard. Once it's off, you'll likely see the plank is jammed right up against the drywall. Use a [pull bar](https://www.amazon.com/s?k=vinyl+flooring+pull+bar+tool&tag=contentportfo-20) (a $12 tool from any hardware store) to gently tap the planks back toward the center of the room. You're working a few planks at a time, pulling them away from the wall.
 
 Once you've re-established that 1/4-inch gap, reinstall the baseboard without nailing it tight to the floor. Nail it to the wall only. The baseboard just hides the gap. It should never pin the floor.
 
@@ -67,7 +67,7 @@ For example, imagine a homeowner in a three-year-old townhouse with one edge pla
 
 Some vinyl plank installations, especially older ones and commercial-grade products, are fully adhered to the subfloor. If you've got a glue-down floor and an edge is lifting, the adhesive has released. This happens from moisture, age, or subfloor movement.
 
-The fix: get a flooring syringe (sold as "floor repair injectors" at most home centers, around $8-$14), fill it with flooring adhesive like Roberts 2057 or Henry 430, inject it under the lifted edge, press down, and weight it with books or a cinder block for 24 hours. The smell when you open flooring adhesive is genuinely strong. Do this with windows open. The adhesive is still working at about the four-hour mark but needs the full cure before you walk on it.
+The fix: get a [flooring syringe](https://www.amazon.com/s?k=floor+repair+injector+syringe&tag=contentportfo-20) (sold as "floor repair injectors" at most home centers, around $8-$14), fill it with flooring adhesive like Roberts 2057 or Henry 430, inject it under the lifted edge, press down, and weight it with books or a cinder block for 24 hours. The smell when you open flooring adhesive is genuinely strong. Do this with windows open. The adhesive is still working at about the four-hour mark but needs the full cure before you walk on it.
 
 Do NOT do this with a floating floor. If you have a click-lock floating floor and you glue down a loose edge, you have created a bigger problem. The floor can no longer move as a unit and you will get buckling elsewhere, usually within one seasonal cycle.
 

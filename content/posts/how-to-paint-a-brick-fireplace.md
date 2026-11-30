@@ -43,12 +43,12 @@ There's also a practical side. Paint seals aging mortar and protects brick that'
 
 Gather everything before you start. It's the only way to avoid the mid-project hardware store run.
 
- * Wire brush or stiff-bristle brush
+ * [Wire brush](https://www.amazon.com/s?k=wire+brush+stiff+bristle&tag=contentportfo-20) or stiff-bristle brush
  * Vacuum with brush attachment
  * Bucket, warm water, and trisodium phosphate (TSP) cleaner
  * Painter's tape and plastic sheeting
- * Latex masonry primer (specifically for brick)
- * Latex masonry paint or chalk paint in your chosen color
+ * [Latex masonry primer](https://www.amazon.com/s?k=latex+masonry+primer+brick&tag=contentportfo-20) (specifically for brick)
+ * [Latex masonry paint](https://www.amazon.com/s?k=latex+masonry+paint+brick&tag=contentportfo-20) or chalk paint in your chosen color
  * 2-inch angled paintbrush
  * 4-inch wide paintbrush or thick-nap roller (3/4-inch nap)
  * Drop cloth to protect your floors

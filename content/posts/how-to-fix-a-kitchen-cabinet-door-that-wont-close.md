@@ -60,7 +60,7 @@ A common mistake is tightening a loose hinge screw and stopping there. The door 
 
 The actual fix takes about eight minutes.
 
-Remove the screw. Stuff the hole with wooden toothpicks and a drop of wood glue (Elmer's Carpenter's Wood Glue or Titebond III both work well). Let it cure for a minimum of an hour, or overnight if possible. Snap off the toothpick flush with a utility knife or break it by hand. Drive the screw back in. You now have fresh wood for the screw threads to bite.
+Remove the screw. Stuff the hole with [wooden toothpicks](https://www.amazon.com/s?k=wooden+toothpicks&tag=contentportfo-20) and a drop of [wood glue](https://www.amazon.com/s?k=wood+glue&tag=contentportfo-20) (Elmer's Carpenter's Wood Glue or Titebond III both work well). Let it cure for a minimum of an hour, or overnight if possible. Snap off the toothpick flush with a [utility knife](https://www.amazon.com/s?k=utility+knife&tag=contentportfo-20) or break it by hand. Drive the screw back in. You now have fresh wood for the screw threads to bite.
 
 For really blown-out holes, go up one screw size. A #8 x 1-1/4 inch screw instead of the original #6 often gives you all the bite you need without any toothpick gymnastics.
 

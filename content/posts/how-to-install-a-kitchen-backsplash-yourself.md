@@ -45,10 +45,10 @@ Gather everything before you start. Having the right tools within reach saves ho
   * Tile of your choice (plus 10% extra for cuts and mistakes)
   * Tile adhesive or mastic (pre-mixed is easiest for beginners)
   * Grout (sanded or unsanded depending on tile gap size)
-  * Notched trowel (3/16-inch V-notch is standard for backsplash tiles)
-  * Tile spacers (1/8-inch is a common choice)
+  * [Notched trowel](https://www.amazon.com/s?k=notched+trowel+for+tile&tag=contentportfo-20) (3/16-inch V-notch is standard for backsplash tiles)
+  * [Tile spacers](https://www.amazon.com/s?k=tile+spacers+1%2F8+inch&tag=contentportfo-20) (1/8-inch is a common choice)
   * Tile cutter or wet saw
-  * Grout float
+  * [Grout float](https://www.amazon.com/s?k=grout+float+tool&tag=contentportfo-20)
   * Sponge and two buckets of clean water
   * Measuring tape and level
   * Pencil and painter's tape

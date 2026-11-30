@@ -40,9 +40,9 @@ If large sections are sinking more than two inches or you see extensive cracking
 
 Get your supplies before you start. Most of this stuff is at your local hardware or home improvement store.
 
-  * Concrete crack filler or polyurethane caulk (for small cracks)
-  * Vinyl concrete patch compound or hydraulic cement (for larger repairs)
-  * Concrete bonding adhesive or primer
+  * Concrete crack filler or [polyurethane caulk](https://www.amazon.com/s?k=polyurethane+caulk+concrete&tag=contentportfo-20) (for small cracks)
+  * [Vinyl concrete patch compound](https://www.amazon.com/s?k=vinyl+concrete+patch+compound&tag=contentportfo-20) or hydraulic cement (for larger repairs)
+  * [Concrete bonding adhesive](https://www.amazon.com/s?k=concrete+bonding+adhesive+primer&tag=contentportfo-20) or primer
   * Wire brush or angle grinder with a diamond blade
   * Cold chisel and hammer
   * Stiff-bristled broom or wire brush

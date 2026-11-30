@@ -49,11 +49,11 @@ Get a 10-inch piece of scrap from your baseboard stock. Start with this before y
 
 **Step 1: Make a 45-degree outside miter cut on the end you're coping.** Run the baseboard face-up on your miter saw, set to 45 degrees, and cut the end that will go into the corner. This reveals the profile of the molding as a crisp line. That line is your coping line.
 
-**Step 2: Cut along that profile with a coping saw.** Hold the coping saw at roughly a 15-degree back-bevel (blade angling away from the face). You want only the very front edge of the cope to make contact with piece one, not the whole thickness. If you cut straight through at 90 degrees, the joint will bind and gap. The back-bevel is what makes it close tight.
+**Step 2: Cut along that profile with a [coping saw](https://www.amazon.com/s?k=coping+saw+for+trim&tag=contentportfo-20).** Hold the coping saw at roughly a 15-degree back-bevel (blade angling away from the face). You want only the very front edge of the cope to make contact with piece one, not the whole thickness. If you cut straight through at 90 degrees, the joint will bind and gap. The back-bevel is what makes it close tight.
 
-Go slow around the curves. The coping saw wants to wander. Let the blade do the work; don't force it. On built-up or complex profiles, a Dremel or oscillating multi-tool with a fine wood blade (Bosch's AIZ 32 AB fine wood blade runs about $12) can handle the tight curves better than a coping saw.
+Go slow around the curves. The coping saw wants to wander. Let the blade do the work; don't force it. On built-up or complex profiles, a Dremel or [oscillating multi-tool](https://www.amazon.com/s?k=oscillating+multi-tool+wood+blade&tag=contentportfo-20) with a fine wood blade (Bosch's AIZ 32 AB fine wood blade runs about $12) can handle the tight curves better than a coping saw.
 
-**Step 3: Test fit before you nail anything.** Hold the coped piece up against piece one. Look at it from both sides. The face should close tight. Minor high spots? A half-round file or a coarse sanding block clears them in under a minute. I keep a Nicholson 6-inch half-round bastard file in my apron specifically for this.
+**Step 3: Test fit before you nail anything.** Hold the coped piece up against piece one. Look at it from both sides. The face should close tight. Minor high spots? A half-round file or a coarse sanding block clears them in under a minute. I keep a [Nicholson 6-inch half-round bastard file](https://www.amazon.com/s?k=nicholson+half-round+file&tag=contentportfo-20) in my apron specifically for this.
 
 **Step 4: Adjust for wall angle.** If the cope closes at the top but gaps at the bottom (or vice versa), your wall corner isn't 90 degrees. Shave the back of the cope slightly to open up the angle, or tilt the molding on your miter saw bed a degree or two when you make the 45-degree cut. This takes feel more than formula. You'll know when you have it.
 

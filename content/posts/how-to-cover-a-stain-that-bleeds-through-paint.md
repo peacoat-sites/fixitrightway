@@ -42,7 +42,7 @@ So when you roll on a second coat hoping to bury the stain, you're actually givi
 
 What stops bleed-through is a barrier, not more pigment.
 
-That barrier is shellac-based or oil-based primer. These products cure to a hard, non-porous film that physically seals the stain in place before you ever touch a paintbrush. The tannins, oils, or whatever is causing the problem have nowhere to go.
+That barrier is [shellac-based](https://www.amazon.com/s?k=shellac+based+primer&tag=contentportfo-20) or [oil-based primer](https://www.amazon.com/s?k=oil+based+primer&tag=contentportfo-20). These products cure to a hard, non-porous film that physically seals the stain in place before you ever touch a paintbrush. The tannins, oils, or whatever is causing the problem have nowhere to go.
 
 ---
 
@@ -58,7 +58,7 @@ That barrier is shellac-based or oil-based primer. These products cure to a hard
 
 This is where a lot of DIYers get confused by conflicting advice online.
 
-**Shellac-based primer (Zinsser BIN is the standard)** is the strongest stain blocker available to consumers, full stop. It stops almost everything: water stains, smoke, fire damage, grease, tannin bleed from cedar or redwood, crayon, permanent marker, even lipstick. It also dries in about 45 minutes. The downsides are real: it stinks (alcohol fumes, so serious ventilation required), it's finicky to clean up (you need denatured alcohol, not water), and on large areas it gets expensive fast. A quart of BIN runs around $22-$26 currently and covers roughly 100 square feet. For a spot repair, that's totally reasonable.
+**Shellac-based primer ([Zinsser BIN](https://www.amazon.com/s?k=zinsser+bin+primer&tag=contentportfo-20) is the standard)** is the strongest stain blocker available to consumers, full stop. It stops almost everything: water stains, smoke, fire damage, grease, tannin bleed from cedar or redwood, crayon, permanent marker, even lipstick. It also dries in about 45 minutes. The downsides are real: it stinks (alcohol fumes, so serious ventilation required), it's finicky to clean up (you need denatured alcohol, not water), and on large areas it gets expensive fast. A quart of BIN runs around $22-$26 currently and covers roughly 100 square feet. For a spot repair, that's totally reasonable.
 
 **Oil-based primer (Zinsser Bulls Eye 1-2-3, Kilz Original)** handles most everyday stains well: typical water stains, light smoke, general grime. Cleanup requires mineral spirits. Dry time is longer, usually 1-2 hours before recoating. Kilz Original is around $18-$22 per quart as of mid-2026, depending on your region.
 

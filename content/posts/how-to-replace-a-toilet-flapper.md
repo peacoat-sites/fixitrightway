@@ -34,10 +34,10 @@ A worn flapper can lose up to 200 gallons of water daily. That's real money. Rep
 
 Gather everything before you start so you're not hunting around mid-repair. Everything here costs just a few dollars and you'll find it at any hardware store.
 
-  * Replacement toilet flapper (universal fit or brand-specific, see tips below)
-  * A pair of rubber gloves
+  * [Replacement toilet flapper](https://www.amazon.com/s?k=replacement+toilet+flapper&tag=contentportfo-20) (universal fit or brand-specific, see tips below)
+  * A pair of [rubber gloves](https://www.amazon.com/s?k=rubber+gloves&tag=contentportfo-20)
   * A towel or small bucket
-  * White vinegar (optional, for cleaning)
+  * [White vinegar](https://www.amazon.com/s?k=white+vinegar&tag=contentportfo-20) (optional, for cleaning)
   * A sponge or paper towels
   * Your old flapper (to match at the store if needed)
 

@@ -50,7 +50,7 @@ And here's what most people don't realize: you don't have to file a claim for th
 
 Not all unpermitted work carries equal risk. Insurers and inspectors tend to concentrate their attention on three main categories.
 
-**Electrical panels and subpanels.** Any service upgrade, panel replacement, or subpanel addition requires a permit in virtually every jurisdiction. Full stop. This is also the work that's surging right now as homeowners add EV chargers and upgrade aging panels to support them.
+**Electrical panels and [subpanels](https://www.amazon.com/s?k=electrical+subpanel&tag=contentportfo-20).** Any service upgrade, panel replacement, or subpanel addition requires a permit in virtually every jurisdiction. Full stop. This is also the work that's surging right now as homeowners add [EV chargers](https://www.amazon.com/s?k=home+ev+charger+installation&tag=contentportfo-20) and upgrade aging panels to support them.
 
 **Structural modifications.** Load-bearing wall removal, garage conversions, room additions, and deck builds all require permits because the structural integrity of your home is at stake. A deck collapse or a wall failure after unpermitted structural work is a claim scenario where denial is almost certain.
 

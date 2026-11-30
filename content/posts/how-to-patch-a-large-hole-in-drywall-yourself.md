@@ -55,11 +55,11 @@ Here's where the internet sells you a fantasy. You do not need a special drywall
 
 First: a putty knife. Get two, ideally. A 4-inch for initial filling and a wider 10-inch blade for feathering and final coats. I use a Marshalltown Trowel (about $8 each), nothing fancy. A Husky from Home Depot works fine too. You're spending maybe $16 total.
 
-Joint compound. This is the white stuff that hardens as it dries. Go with all-purpose compound (USG Durabond or DAP Fast 'N Final, $8 a bucket, gets you through most residential holes) or opt for Sheetrock's lightweight compound if you find sanding soothing rather than soul-crushing. As of 2026, a standard five-gallon bucket of all-purpose runs $8 to $12 and lasts through multiple patches.
+[Joint compound](https://www.amazon.com/s?k=joint+compound+drywall+5+gallon&tag=contentportfo-20). This is the white stuff that hardens as it dries. Go with all-purpose compound (USG Durabond or DAP Fast 'N Final, $8 a bucket, gets you through most residential holes) or opt for Sheetrock's lightweight compound if you find sanding soothing rather than soul-crushing. As of 2026, a standard five-gallon bucket of all-purpose runs $8 to $12 and lasts through multiple patches.
 
 Drywall tape. For holes this size, you want [mesh tape](/mesh-tape-vs-paper-tape-for-drywall-seams/) (the self-adhesive kind), not paper tape. Paper is for seams; mesh is for damage. Costco sells a big roll for $7. This matters more than I can overstate. Without tape, you're just filling a hole with plaster. With tape, you're creating a reinforced patch that won't crack.
 
-Sandpaper. Grab a pack of 120-grit and 220-grit. Total cost: $5. Skip anything coarser. You're not sanding a deck; you're smoothing hardened compound, and 120 is the starting point.
+[Sandpaper](https://www.amazon.com/s?k=sandpaper+120+grit+220+grit+pack&tag=contentportfo-20). Grab a pack of 120-grit and 220-grit. Total cost: $5. Skip anything coarser. You're not sanding a deck; you're smoothing hardened compound, and 120 is the starting point.
 
 A spray bottle ($2). A sanding block ($4). A headlamp if you're patching anywhere that's dimly lit ($12). A shop vacuum or handheld dustpan for the chaos that ensues.
 

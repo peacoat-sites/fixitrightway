@@ -27,7 +27,7 @@ faqs:
     a: "Bones larger than small chicken bones, fibrous materials like celery or artichoke leaves, grease, and anything hard and non-food (bottle caps, glass, silverware). These cause the majority of jams I see in the field."
 ---
 
-A humming [disposal that](/how-to-fix-a-garbage-disposal-that-wont-turn-on/) won't grind is one of the most common service calls I get, and almost nobody talks about the actual cause breakdown. Here's the number that should reframe how you think about this problem: roughly 80% of "dead" garbage disposals that still hum are not broken at all. They're jammed. The motor is alive, the impellers are stuck, and the whole thing can be fixed in under five minutes with a hex key you probably already own.
+A humming [disposal that](/how-to-fix-a-garbage-disposal-that-wont-turn-on/) won't grind is one of the most common service calls I get, and almost nobody talks about the actual cause breakdown. Here's the number that should reframe how you think about this problem: roughly 80% of "dead" garbage disposals that still hum are not broken at all. They're jammed. The motor is alive, the impellers are stuck, and the whole thing can be fixed in under five minutes with a [hex key](https://www.amazon.com/s?k=1%2F4+inch+allen+wrench&tag=contentportfo-20) you probably already own.
 
 The other 20% are worth understanding too, because misdiagnosing them costs people money. A common mistake is buying a new $200 disposal without trying the reset button first. On the flip side, resetting won't help if the motor is burned out and needs replacement anyway. Knowing which situation you're in matters.
 
@@ -51,7 +51,7 @@ This is the correct order of operations. Don't skip ahead.
 
 **Step 3: Insert the hex key and crank it back and forth.** You're manually rotating the grinding plate to break the jam free. It'll be stiff. Work it left and right until you feel it loosen, then complete a full rotation. Takes maybe 90 seconds once you find your rhythm.
 
-**Step 4: Remove the obstruction from above.** Use tongs, needle-nose pliers, or your hand (power is still off). The usual suspects: a small bone, a piece of glass, a bottle cap, a pit from a fruit. I once found a baby spoon. Don't ask.
+**Step 4: Remove the obstruction from above.** Use [tongs](https://www.amazon.com/s?k=kitchen+tongs&tag=contentportfo-20), [needle-nose pliers](https://www.amazon.com/s?k=needle+nose+pliers&tag=contentportfo-20), or your hand (power is still off). The usual suspects: a small bone, a piece of glass, a bottle cap, a pit from a fruit. I once found a baby spoon. Don't ask.
 
 **Step 5: Press the red reset button on the bottom.** Push until you feel it click. If the thermal overload tripped, the disposal won't run until you do this. It's easy to skip and then wonder why the thing still doesn't work.
 

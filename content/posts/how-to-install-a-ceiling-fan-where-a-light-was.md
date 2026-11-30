@@ -38,7 +38,7 @@ A common mistake is installing a fan over an existing plastic box without checki
 
 So before you do anything else: look up into the canopy of your existing light and identify the box. If it's plastic and just nailed to a joist, it needs to go. Your options:
 
-**Fan-rated brace bar (best for most installs):** The Westinghouse 0101800 or Saf-T-Brace by Hampton Bay, around $14-$18 at any big-box store, installs from below with no attic access. You insert it through the existing hole, expand it between joists, and mount the fan to the steel plate. Rated for fans up to 70 lbs. This is what I use on 90% of remodels where attic access is a hassle.
+**[Fan-rated brace bar](https://www.amazon.com/s?k=ceiling+fan+brace+bar&tag=contentportfo-20) (best for most installs):** The Westinghouse 0101800 or Saf-T-Brace by Hampton Bay, around $14-$18 at any big-box store, installs from below with no attic access. You insert it through the existing hole, expand it between joists, and mount the fan to the steel plate. Rated for fans up to 70 lbs. This is what I use on 90% of remodels where attic access is a hassle.
 
 **New fan-rated box with attic access:** If you can get above, a $6 metal box screwed directly to a joist is the most solid option you can make. It's overkill-level reliable. Downside: you need to fish up there.
 
@@ -60,7 +60,7 @@ If you have existing 14/2 wire and want independent control without rewiring, a 
 
 ## The Actual Installation, Step by Step
 
-Before you start, kill power at the breaker and verify it's dead with a non-contact voltage tester (Klein NCVT-1, about $22, non-negotiable). Don't trust the switch.
+Before you start, kill power at the breaker and verify it's dead with a [non-contact voltage tester](https://www.amazon.com/s?k=non-contact+voltage+tester&tag=contentportfo-20) (Klein NCVT-1, about $22, non-negotiable). Don't trust the switch.
 
 Remove the existing light fixture and set it aside. Now you'll see the wiring and the box. Assess the box situation (see above) and replace it if needed.
 
@@ -76,7 +76,7 @@ Tuck the wires into the box before you push the canopy up. This is the part that
 
 Attach the blades to the blade arms first, then attach the blade arms to the motor. This is easier on the ground than six feet up. Finally, install the light kit if included, matching blue-to-blue or blue-to-black depending on your wiring scheme.
 
-Restore power. If the fan wobbles excessively, use the balancing kit that came in the box (it's the little adhesive weights). Place one on the top of a blade halfway out, run the fan, check wobble, and move it around until it smooths out. A slight wobble that disappears at higher speeds usually means the blade brackets need a quarter-turn tightening.
+Restore power. If the fan wobbles excessively, use the [balancing kit](https://www.amazon.com/s?k=ceiling+fan+balancing+kit&tag=contentportfo-20) that came in the box (it's the little adhesive weights). Place one on the top of a blade halfway out, run the fan, check wobble, and move it around until it smooths out. A slight wobble that disappears at higher speeds usually means the blade brackets need a quarter-turn tightening.
 
 ## What This Actually Costs
 

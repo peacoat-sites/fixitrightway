@@ -53,15 +53,15 @@ Quick diagnostic logic, in order:
 
 If the GFCI and breaker checks came up empty, you're likely looking at a loose wire connection or a failed receptacle. Both are fixable. Neither requires an electrician unless you find something unexpected inside the box.
 
-Here's what I want you to know before you touch anything: cut the power at the breaker first, then verify it's off with a non-contact voltage tester. A Klein Tools NCVT-3 runs about $23 at Home Depot and it's the single most useful tool I keep in my truck. Don't trust the breaker label. Test the outlet anyway. Labels in older panels lie.
+Here's what I want you to know before you touch anything: cut the power at the breaker first, then verify it's off with a [non-contact voltage tester](https://www.amazon.com/s?k=non-contact+voltage+tester&tag=contentportfo-20). A Klein Tools NCVT-3 runs about $23 at Home Depot and it's the single most useful tool I keep in my truck. Don't trust the breaker label. Test the outlet anyway. Labels in older panels lie.
 
-Once you've confirmed zero voltage, remove the outlet cover plate (one screw, usually), then unscrew the receptacle from the box with a flathead or #2 Phillips. Pull it out carefully. You've got several inches of wire in there, so don't yank.
+Once you've confirmed zero voltage, remove the [outlet cover plate](https://www.amazon.com/s?k=electrical+outlet+cover+plate&tag=contentportfo-20) (one screw, usually), then unscrew the receptacle from the box with a flathead or #2 Phillips. Pull it out carefully. You've got several inches of wire in there, so don't yank.
 
 Now look. What I'm checking for: wires that have slipped off the screw terminals, wires connected to the "push-in" slots on the back of the outlet instead of the screw terminals (these fail constantly, especially on cheap outlets), and any signs of scorching or melted insulation.
 
 Push-in "backstab" connections are code-legal but cause intermittent outlet failure more often than other wiring problems. If you open an outlet and find wires pushed into the back slots rather than wrapped around screws, move them to the screw terminals while you're in there. Black wire to the brass screw, white wire to the silver screw, bare copper or green to the ground screw. You'll need to strip about 3/4 inch of insulation if the wire was previously backstabbed, because the stripped portion is usually just barely long enough.
 
-If the wiring looks fine and connections are solid, the receptacle itself has probably failed. A standard 15-amp outlet from Leviton or Hubbell costs $3 to $6. Swap it out. This takes about ten minutes once the power is off.
+If the wiring looks fine and connections are solid, the receptacle itself has probably failed. A [standard 15-amp outlet](https://www.amazon.com/s?k=15+amp+electrical+outlet+receptacle&tag=contentportfo-20) from Leviton or Hubbell costs $3 to $6. Swap it out. This takes about ten minutes once the power is off.
 
 ## Wiring Problems You Might Find (And What They Mean)
 

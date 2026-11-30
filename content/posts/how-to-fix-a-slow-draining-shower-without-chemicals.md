@@ -55,7 +55,7 @@ Get the cover off and look down with a flashlight.
 
 I cannot tell you how many times the entire problem was sitting right there, two inches below the surface: a dense, soapy, slightly disgusting clump of hair wrapped around the drain crossbars. It's not hidden deep in the pipe. It's just past the point where you couldn't see it without removing the cover.
 
-If you can see it, grab it. I use a bent wire coat hanger with a small hook at the end. You can also buy a Zip-It drain cleaning tool for about $3 at any hardware store. It's a flexible plastic strip with barbs that grabs hair on the way out. One of the most satisfying three-dollar purchases in home repair, honestly. Insert it, twist it a little, pull slowly.
+If you can see it, grab it. I use a bent wire coat hanger with a small hook at the end. You can also buy a [Zip-It drain cleaning tool](https://www.amazon.com/s?k=zip-it+drain+cleaning+tool&tag=contentportfo-20) for about $3 at any hardware store. It's a flexible plastic strip with barbs that grabs hair on the way out. One of the most satisfying three-dollar purchases in home repair, honestly. Insert it, twist it a little, pull slowly.
 
 Expect something deeply unpleasant to come out. That's normal.
 
@@ -65,7 +65,7 @@ Run the water and test your drain. If it's draining fast again, you're done. Thi
 
 Still slow? The clog is deeper, or there's a partial blockage you didn't fully clear.
 
-Get a cup plunger, not a flange plunger (that's the one with the rubber fold at the bottom, designed for toilets). A cup plunger is the flat-bottomed one. Fill the shower floor with about an inch of water so the plunger can form a seal. Place it directly over the drain, press down firmly to create suction, then pump up and down hard 10 to 15 times without breaking the seal, then pull up sharply.
+Get a [cup plunger](https://www.amazon.com/s?k=cup+plunger+shower&tag=contentportfo-20), not a flange plunger (that's the one with the rubber fold at the bottom, designed for toilets). A cup plunger is the flat-bottomed one. Fill the shower floor with about an inch of water so the plunger can form a seal. Place it directly over the drain, press down firmly to create suction, then pump up and down hard 10 to 15 times without breaking the seal, then pull up sharply.
 
 Do this two or three times. The pressure changes can dislodge hair and soap buildup that's sitting 6 to 12 inches down, where a Zip-It won't reach.
 
@@ -83,7 +83,7 @@ If you have a shower stall (not a tub-shower combo), the drain and P-trap sit di
 
 For a standard tub-shower combo, you can usually access the P-trap from the overflow plate on the front of the tub. Remove that oval or rectangular cover (two screws), and you'll see the trip lever or stopper mechanism. Pull the whole assembly out. This is also a good moment to clean that mechanism, because the stopper itself accumulates an extraordinary amount of hair. I've pulled out stopper assemblies with more hair wrapped around them than a drain clog would have, and the homeowner had no idea the restriction was there.
 
-With the overflow assembly out, you can insert a drain auger (also called a drain snake) down through the overflow opening. A basic hand-crank snake like the Ridgid 25-ft Drain Auger, which runs about $30 at Home Depot, works well. Feed it in slowly, rotating as you go, until you feel resistance. Work through it. Pull back slowly. Repeat until it moves freely.
+With the overflow assembly out, you can insert a drain auger (also called a drain snake) down through the overflow opening. A basic hand-crank snake like the [Ridgid 25-ft Drain Auger](https://www.amazon.com/s?k=ridgid+25-ft+drain+auger&tag=contentportfo-20), which runs about $30 at Home Depot, works well. Feed it in slowly, rotating as you go, until you feel resistance. Work through it. Pull back slowly. Repeat until it moves freely.
 
 Reassemble in reverse. Wrap any threaded connections you disturbed with two wraps of Teflon tape before reconnecting.
 

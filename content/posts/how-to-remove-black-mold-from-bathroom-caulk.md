@@ -35,7 +35,7 @@ So before you spend $30 on a mold spray and call it a day, let's talk about what
 
 Fresh mold growth, a few weeks old, light gray or just starting to turn black, sitting on top of the caulk surface, can sometimes be cleaned. If you press on the caulk and it's still pliable, not cracked, and the mold hasn't visibly penetrated below the surface, you've got a real shot.
 
-Old mold is different. Dark black. Embedded. Present for months. Silicone caulk is porous enough at a microscopic level that the mold works its way in and you cannot bleach or scrub your way to a clean result. I've tried. The staining stays, the mold regrows within weeks, and you've wasted time that would've been better spent on a $12 tube of DAP Kwik Seal Plus and a Saturday afternoon.
+Old mold is different. Dark black. Embedded. Present for months. Silicone caulk is porous enough at a microscopic level that the mold works its way in and you cannot bleach or scrub your way to a clean result. I've tried. The staining stays, the mold regrows within weeks, and you've wasted time that would've been better spent on a $12 tube of [DAP Kwik Seal Plus](https://www.amazon.com/s?k=dap+kwik+seal+plus+caulk&tag=contentportfo-20) and a Saturday afternoon.
 
 One honest test: scrub a small area hard with a stiff brush and a baking soda paste, rinse it, let it dry for 24 hours. If the black is still there, it's embedded. Don't fight it. Replace the caulk.
 
@@ -63,7 +63,7 @@ You'll need: household bleach (plain sodium hypochlorite, not "splash-less" or s
 
 **Step 5:** Remove the paper towel or rope, rinse thoroughly with water, and dry with a clean cloth. Inspect. If you're satisfied, let the area dry completely before using the shower again. If there's still visible staining but it's noticeably lighter, repeat once more. If it's not improving after two rounds, the mold is embedded and you need to recaulk.
 
-**Step 6 (often skipped, never should be):** After everything dries, apply a mold-resistant spray like Concrobium Mold Control. It's a dilute sodium carbonate and sodium bicarbonate solution that, as it dries, creates a physical barrier inhibiting regrowth. It costs about $12 at Home Depot, is non-toxic after drying, and extends the time before mold returns.
+**Step 6 (often skipped, never should be):** After everything dries, apply a mold-resistant spray like [Concrobium Mold Control](https://www.amazon.com/s?k=concrobium+mold+control+spray&tag=contentportfo-20). It's a dilute sodium carbonate and sodium bicarbonate solution that, as it dries, creates a physical barrier inhibiting regrowth. It costs about $12 at Home Depot, is non-toxic after drying, and extends the time before mold returns.
 
 ## When to Replace the Caulk Instead
 
@@ -75,7 +75,7 @@ Once the old caulk is out, inspect the substrate. If the drywall or backer behin
 
 Clean the bare joint with rubbing alcohol and let it dry completely. Bone dry. Overnight if the bathroom has humidity. Silicone doesn't adhere well to damp surfaces, and this is one of the top reasons new caulk fails early.
 
-For product choice: in a wet area like a tub or shower surround, use 100% silicone caulk, not siliconized latex. GE Sealants Advanced Silicone 2 offers a 10-year mold-free guarantee, comes in white, almond, and clear, and costs around $9 to $11 a tube. It uses a fungicide built into the silicone itself, which outperforms standard silicone in preventing regrowth.
+For product choice: in a wet area like a tub or shower surround, use 100% silicone caulk, not siliconized latex. [GE Sealants Advanced Silicone 2](https://www.amazon.com/s?k=ge+sealants+advanced+silicone+2&tag=contentportfo-20) offers a 10-year mold-free guarantee, comes in white, almond, and clear, and costs around $9 to $11 a tube. It uses a fungicide built into the silicone itself, which outperforms standard silicone in preventing regrowth.
 
 Apply with a caulk gun, smooth it with a wet finger or a caulk finishing tool, and don't use the shower for at least 24 hours (48 is better). The biggest application mistake I see is people not taping off the lines first. Blue painter's tape on both sides of the joint gives you a clean edge and keeps you from smearing silicone all over the tile. Pull the tape before the caulk skins over, not after it cures.
 

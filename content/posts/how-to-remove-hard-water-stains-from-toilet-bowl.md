@@ -51,9 +51,9 @@ The water line ring forms because that's where evaporation concentrates minerals
 
 Let me get specific, because generic "use an acid cleaner" advice skips the part where you're standing in a hardware store confused.
 
-**Pumie Scouring Stick** is my first recommendation for moderate to heavy buildup. It's a pumice stone shaped into a wand, costing about $4-6 at most hardware stores or Amazon. You wet both the stone and the porcelain, then gently scrub. It works through mild abrasion plus a slight chemical interaction. The scratching concern is legitimate if you use it dry or on already damaged surfaces. Wet it thoroughly, use light pressure, and it'll be fine on standard vitreous china. Don't use it on colored bowls or plastic toilet inserts.
+**[Pumie Scouring Stick](https://www.amazon.com/s?k=pumie+scouring+stick+toilet&tag=contentportfo-20)** is my first recommendation for moderate to heavy buildup. It's a pumice stone shaped into a wand, costing about $4-6 at most hardware stores or Amazon. You wet both the stone and the porcelain, then gently scrub. It works through mild abrasion plus a slight chemical interaction. The scratching concern is legitimate if you use it dry or on already damaged surfaces. Wet it thoroughly, use light pressure, and it'll be fine on standard vitreous china. Don't use it on colored bowls or plastic toilet inserts.
 
-**Lime-A-Way** and similar products (glycolic acid is the typical active ingredient) work fine for moderate stains and regular maintenance, but they underperform on stains built up over a year or more. Good as a follow-up treatment to keep things clear.
+**[Lime-A-Way](https://www.amazon.com/s?k=lime-a-way+toilet+cleaner&tag=contentportfo-20)** and similar products (glycolic acid is the typical active ingredient) work fine for moderate stains and regular maintenance, but they underperform on stains built up over a year or more. Good as a follow-up treatment to keep things clear.
 
 **CLR (Calcium, Lime & Rust Remover)** works well for severe cases. Undiluted, applied directly to stained surfaces with the water level lowered, it can dissolve deposits that would take 30 minutes of scrubbing with a pumice stone. Around $8-10 for a 28-ounce bottle. There's a bleach-based version marketed for toilets. Skip it. Bleach doesn't dissolve mineral deposits at all. It whitens organic stains, which is completely different. If you mix CLR and bleach, you create toxic gases.
 
@@ -79,7 +79,7 @@ Wear rubber gloves through all of this. If you're using CLR in an unventilated b
 
 ## When You've Got Rust Specifically
 
-Iron staining is a different beast. CLR handles it reasonably well because rust is soluble in acid, but if iron is your primary problem, try Iron Out or its toilet-specific version, Iron Out Toilet Bowl Cleaner. It uses sodium hydrosulfite, specifically targeting iron and manganese staining.
+Iron staining is a different beast. CLR handles it reasonably well because rust is soluble in acid, but if iron is your primary problem, try [Iron Out](https://www.amazon.com/s?k=iron+out+toilet+bowl+cleaner&tag=contentportfo-20) or its toilet-specific version, Iron Out Toilet Bowl Cleaner. It uses sodium hydrosulfite, specifically targeting iron and manganese staining.
 
 If you've got severe rust staining throughout your house, not just the toilet, that's a water quality issue worth addressing at the source. A whole-house iron filter or water softener costs several hundred to a couple thousand dollars depending on the system, but it stops the cycle instead of just cleaning up after it repeatedly.
 

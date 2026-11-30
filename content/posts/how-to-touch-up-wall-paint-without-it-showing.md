@@ -58,13 +58,13 @@ Here's the actual method, worked out over a lot of trial and error.
 
 Clean the spot first. Grease, dust, and skin oil all cause adhesion problems and color variation. A damp rag with a little dish soap, rinsed clean, then let it dry completely. I mean completely. Wait an hour if you need to.
 
-If you're patching a hole, get the patch fully primed and cured before touching paint. Raw joint compound sucks paint in differently than the surrounding drywall that's been painted several times over. A single coat of Zinsser BIN or even regular latex primer seals it. Let it cure overnight.
+If you're patching a hole, get the patch fully primed and cured before touching paint. Raw joint compound sucks paint in differently than the surrounding drywall that's been painted several times over. A single coat of [Zinsser BIN](https://www.amazon.com/s?k=zinsser+bin+primer&tag=contentportfo-20) or even regular latex primer seals it. Let it cure overnight.
 
-Now, don't use a brush if the original wall has roller texture. Use a small foam roller, the 4-inch size works well for most patches, with a nap that matches whatever was used on the walls. Standard smooth drywall: 3/8" nap. Slightly textured: 1/2" nap. Load it lightly. You want thin coats that blend out past the damaged area into the surrounding paint.
+Now, don't use a brush if the original wall has roller texture. Use a small [foam roller](https://www.amazon.com/s?k=foam+paint+roller+4+inch&tag=contentportfo-20), the 4-inch size works well for most patches, with a nap that matches whatever was used on the walls. Standard smooth drywall: 3/8" nap. Slightly textured: 1/2" nap. Load it lightly. You want thin coats that blend out past the damaged area into the surrounding paint.
 
 The key is extending your coverage. Don't just cover the patch. Roll an area at least 12 to 18 inches in every direction from the damage, with gradually decreasing paint coverage as you get farther out. This creates a gradual transition in sheen rather than a hard edge. Two thin coats beats one thick coat every time.
 
-After it's dry, look at it in raking light, meaning position yourself so light hits the wall at a low angle. If you still see flashing, lightly scuff the entire touched-up area with 220-grit sandpaper, blow off the dust, and apply one more very thin coat with a nearly-dry roller.
+After it's dry, look at it in raking light, meaning position yourself so light hits the wall at a low angle. If you still see flashing, lightly scuff the entire touched-up area with [220-grit sandpaper](https://www.amazon.com/s?k=220+grit+sandpaper+sheets&tag=contentportfo-20), blow off the dust, and apply one more very thin coat with a nearly-dry roller.
 
 ## The Sheen Problem Deserves Its Own Fix
 

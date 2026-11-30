@@ -55,11 +55,11 @@ Spend 60 seconds diagnosing before you reach for anything. Swing the door slowly
 
 Here's the honest part: the lubricant aisle is confusing, and online advice contradicts itself constantly. What actually works, ranked by durability.
 
-**Petroleum jelly (Vaseline).** Cheap, everywhere, works well on hinge pins. Interior doors especially. Not the longest-lasting, but thick enough to stay put.
+**[Petroleum jelly](https://www.amazon.com/s?k=petroleum+jelly+vaseline&tag=contentportfo-20) (Vaseline).** Cheap, everywhere, works well on hinge pins. Interior doors especially. Not the longest-lasting, but thick enough to stay put.
 
-**White lithium grease.** This is what I reach for on most residential hinges. Comes in a spray can or tube, stays under pressure, doesn't attract as much dust as heavier greases. A can of CRC White Lithium Grease costs $7 to $10 at any hardware store and outlasts petroleum jelly by years.
+**[White lithium grease](https://www.amazon.com/s?k=white+lithium+grease+spray+can&tag=contentportfo-20).** This is what I reach for on most residential hinges. Comes in a spray can or tube, stays under pressure, doesn't attract as much dust as heavier greases. A can of CRC White Lithium Grease costs $7 to $10 at any hardware store and outlasts petroleum jelly by years.
 
-**Silicone spray lubricant.** Excellent if you don't want residue, like when a door rubs against painted wood. Great for sliding doors and tracks too. The trade-off is it won't cling to vertical metal surfaces as well, so you'll reapply more often.
+**[Silicone spray lubricant](https://www.amazon.com/s?k=silicone+spray+lubricant&tag=contentportfo-20).** Excellent if you don't want residue, like when a door rubs against painted wood. Great for sliding doors and tracks too. The trade-off is it won't cling to vertical metal surfaces as well, so you'll reapply more often.
 
 **Grease sticks or paraffin wax.** Old-school. Bar soap, a candle stub, or an actual grease stick rubbed directly onto the hinge pin works better than people expect.
 

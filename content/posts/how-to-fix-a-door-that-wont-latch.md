@@ -57,11 +57,11 @@ Grab these before starting. Having them on hand prevents the annoying back-and-f
 * Hammer
 * Chisel (optional)
 * Lipstick or colored chalk
-* Metal file or sandpaper
+* [Metal file](https://www.amazon.com/s?k=metal+file+for+door+strike&tag=contentportfo-20) or sandpaper
 * Wood glue and toothpicks
-* 3-inch wood screws
+* [3-inch wood screws](https://www.amazon.com/s?k=3+inch+wood+screws&tag=contentportfo-20)
 * Lubricant spray (WD-40 or dry Teflon)
-* Replacement strike plate (if needed)
+* [Replacement strike plate](https://www.amazon.com/s?k=door+strike+plate+replacement&tag=contentportfo-20) (if needed)
 
 You probably own half of these already. No power tools required. No special skills either.
 

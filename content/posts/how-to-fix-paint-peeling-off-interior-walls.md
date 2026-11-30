@@ -51,9 +51,9 @@ Knowing which one you're dealing with changes everything.
 
 Most DIYers underinvest here. They buy paint and a putty knife and show up unprepared for the real job.
 
-For a solid repair you'll need: a 3-inch or 4-inch flexible putty knife (the flexible part matters, a stiff one will gouge your drywall), 120-grit and 220-grit sandpaper or a sanding sponge, good primer, joint compound for skim coating over texture or divots, a paint tray, and a quality brush for cutting in. Large areas need a 9-inch roller and a couple of sleeves.
+For a solid repair you'll need: a 3-inch or 4-inch [flexible putty knife](https://www.amazon.com/s?k=flexible+putty+knife&tag=contentportfo-20) (the flexible part matters, a stiff one will gouge your drywall), 120-grit and 220-grit sandpaper or a sanding sponge, good primer, joint compound for skim coating over texture or divots, a paint tray, and a quality brush for cutting in. Large areas need a 9-inch roller and a couple of sleeves.
 
-On primer: don't skip it, and don't use the cheap stuff. Zinsser BIN shellac-based primer bonds to almost anything, including glossy surfaces and [light water stains](/how-to-cover-a-stain-that-bleeds-through-paint/), and costs around $25 to $30 for a quart at most hardware stores. If moisture is part of your problem, Zinsser Bulls Eye 1-2-3 is a solid latex-based option that resists mildew and still gives good adhesion. For oil-over-oil or any situation where you're not sure what's underneath, the shellac-based version is safer.
+On primer: don't skip it, and don't use the cheap stuff. [Zinsser BIN shellac-based primer](https://www.amazon.com/s?k=zinsser+bin+shellac+primer&tag=contentportfo-20) bonds to almost anything, including glossy surfaces and [light water stains](/how-to-cover-a-stain-that-bleeds-through-paint/), and costs around $25 to $30 for a quart at most hardware stores. If moisture is part of your problem, Zinsser Bulls Eye 1-2-3 is a solid latex-based option that resists mildew and still gives good adhesion. For oil-over-oil or any situation where you're not sure what's underneath, the shellac-based version is safer.
 
 Budget-wise: a typical 10-by-12-foot room repair, assuming no major moisture damage, will run $80 to $150 in materials. That includes primer, joint compound, sandpaper, and a gallon of paint. Time investment is two days minimum, mostly waiting for things to dry.
 
@@ -63,7 +63,7 @@ This is where the work actually happens.
 
 **Step 1: Remove all the loose paint.** Don't just scrape what's obviously peeling. Use your putty knife to test the edges and go until you hit something genuinely stuck. If you only scrape the obvious stuff, you're repainting over a section that's waiting to let go. Be aggressive here. The more you remove now, the better your repair holds.
 
-For larger or stubborn areas, a heat gun like the Wagner HT1000 ($30) softens the paint and makes removal easier without the muscle required for dry scraping. Keep it moving so you don't scorch the drywall.
+For larger or stubborn areas, a heat gun like the [Wagner HT1000](https://www.amazon.com/s?k=wagner+ht1000+heat+gun&tag=contentportfo-20) ($30) softens the paint and makes removal easier without the muscle required for dry scraping. Keep it moving so you don't scorch the drywall.
 
 **Step 2: Repair the surface.** Once you've scraped, you'll probably have a ragged edge where the peeling paint meets what's still adhered. Sand it down with 120-grit until the transition is smooth. Then fill any divots, gouges, or low spots with lightweight joint compound. Sheetrock Plus 3 Lightweight ($12 for a small tub) dries faster and sands easier than standard compound. Apply it thin, let it dry fully, sand with 220-grit, and repeat if needed. You're not building up a thick layer. You're making the wall flat.
 

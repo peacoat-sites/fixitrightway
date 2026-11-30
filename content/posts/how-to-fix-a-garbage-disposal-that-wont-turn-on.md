@@ -49,7 +49,7 @@ If it won't stay in or pops right back out, the motor's still jammed. You can't 
 
 ## Clear the Jam First, Then Reset
 
-Disposals have an Allen wrench slot on the center bottom of the unit. InSinkErator, which makes most disposals in American homes, includes a 1/4-inch hex key with every unit. You've lost it. A standard 1/4-inch Allen wrench from any hardware store costs about $3 and works perfectly.
+Disposals have an Allen wrench slot on the center bottom of the unit. InSinkErator, which makes most disposals in American homes, includes a 1/4-inch hex key with every unit. You've lost it. A standard [1/4-inch Allen wrench](https://www.amazon.com/s?k=1%2F4+inch+allen+wrench&tag=contentportfo-20) from any hardware store costs about $3 and works perfectly.
 
 With the disposal OFF (seriously, don't skip this), insert the wrench into the hex socket and crank it back and forth. You're manually rotating the grinding plate to free whatever's stuck. It'll feel stiff. Keep working it until it spins freely in a full circle.
 
@@ -93,7 +93,7 @@ A disposal making loud noise and then stopping usually means something hard drop
 | Professional plumber labor | $150-$300 | Labor only |
 | Total professional replacement | $280-$500 | Unit + labor combined |
 
-Garbage disposals aren't expensive. A solid mid-range unit like the InSinkErator Evolution Compact or Waste King L-8000 runs $130 to $200. A plumber charges $150 to $300 for labor. Total: roughly $280 to $500 for professional replacement.
+Garbage disposals aren't expensive. A solid mid-range unit like the [InSinkErator Evolution Compact](https://www.amazon.com/s?k=insinkerator+evolution+compact+disposal&tag=contentportfo-20) or [Waste King L-8000](https://www.amazon.com/s?k=waste+king+l-8000+disposal&tag=contentportfo-20) runs $130 to $200. A plumber charges $150 to $300 for labor. Total: roughly $280 to $500 for professional replacement.
 
 If your disposal's more than 10 to 12 years old and the motor's burned out, replace it. Motor repair costs nearly as much as a new unit anyway. Same with a cracked housing that's leaking (not the connections, the actual body).
 

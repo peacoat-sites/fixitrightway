@@ -60,7 +60,7 @@ If the bad plank is in the middle of the room, you're not pulling up 12 rows of 
 
 ## The Cut-and-Replace Method, Step by Step
 
-**What you'll need:** a circular saw or oscillating multi-tool (a Fein MultiMaster or the DeWalt DCS356 both work great), a utility knife, a flat pry bar, a pull bar, a tapping block, construction adhesive like Loctite PL Premium, painter's tape, and the replacement plank.
+**What you'll need:** a [circular saw](https://www.amazon.com/s?k=circular+saw+for+laminate&tag=contentportfo-20) or [oscillating multi-tool](https://www.amazon.com/s?k=oscillating+multi-tool+dewalt&tag=contentportfo-20) (a Fein MultiMaster or the DeWalt DCS356 both work great), a utility knife, a flat pry bar, a pull bar, a tapping block, [construction adhesive](https://www.amazon.com/s?k=loctite+pl+premium+construction+adhesive&tag=contentportfo-20) like Loctite PL Premium, painter's tape, and the replacement plank.
 
 Set your circular saw blade depth to just barely through the plank thickness. This is non-negotiable. You do not want to cut into the subfloor. Most laminate is 8-12mm, so set your blade to about 10-12mm. Make a test cut in a scrap piece first if you're not sure.
 

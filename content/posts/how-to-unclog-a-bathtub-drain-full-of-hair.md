@@ -39,7 +39,7 @@ Bathtub drains have a trap about 4 to 8 inches below the drain opening. Hair col
 
 Most tubs use either a pop-up stopper (the kind you twist or push down with your foot) or a toe-touch stopper. Both unscrew counterclockwise. Some resist at first because of mineral deposits, but they will break free with hand pressure. Once you lift the stopper out, the hair wad is usually sitting right there on the crosshairs underneath it, matted around the pivot rod or just piled up in the drain opening.
 
-Pull that out with your fingers, or use needle-nose pliers. It's disgusting. Do it anyway.
+Pull that out with your fingers, or use [needle-nose pliers](https://www.amazon.com/s?k=needle-nose+pliers&tag=contentportfo-20). It's disgusting. Do it anyway.
 
 If removing the stopper reveals clear pipe but the water still pools, the blockage is lower.
 
@@ -58,7 +58,7 @@ Here's how the common methods actually stack up for a hair-specific bathtub clog
 | Compressed air bladder (drain blaster) | $12–$18 | 5 min | Poor on hair specifically | Low |
 | Professional plumber (snake + inspection) | $150–$350 | 30–60 min | Excellent | None |
 
-The Zip-It and its clones are basically a thin plastic stick covered in barbs, about 20 inches long. Rigid enough to push into a drain, flexible enough to navigate the curve. You insert it, twist it, and pull out a horrifying tangle of hair. Home Depot and Lowe's both stock them near the drain cleaning supplies. A $4 Zip-It solves around 70% of bathtub hair clogs before you even need to reach for a real snake.
+The [Zip-It](https://www.amazon.com/s?k=zip-it+drain+cleaning+tool&tag=contentportfo-20) and its clones are basically a thin plastic stick covered in barbs, about 20 inches long. Rigid enough to push into a drain, flexible enough to navigate the curve. You insert it, twist it, and pull out a horrifying tangle of hair. Home Depot and Lowe's both stock them near the drain cleaning supplies. A $4 Zip-It solves around 70% of bathtub hair clogs before you even need to reach for a real snake.
 
 ## The Actual Step-by-Step
 

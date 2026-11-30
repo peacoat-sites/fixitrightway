@@ -27,7 +27,7 @@ faqs:
 
 Water pooling at the base of your toilet means one of three things: the [wax ring](/how-to-replace-a-toilet-wax-ring-step-by-step/) has failed, the toilet is loose on the floor, or there's condensation dripping down and collecting. The first two need a fix today. The third is mostly a nuisance. Knowing which problem you have changes everything about the repair.
 
-Here's the quick diagnosis. Press firmly on both sides of the toilet bowl near the floor. If the toilet rocks even slightly, that movement is the likely culprit. A toilet that shifts with use grinds away at the wax ring over time, eventually breaking the seal. A stable toilet with water consistently appearing after a flush points more directly to a failed wax seal. And if the water appears even when the toilet hasn't been used recently, check whether the tank is cold to the touch, because condensation is the simpler explanation.
+Here's the quick diagnosis. Press firmly on both sides of the toilet bowl near the floor. If the toilet rocks even slightly, that movement is the likely culprit. A toilet that shifts with use grinds away at the [wax ring](https://www.amazon.com/s?k=toilet+wax+ring&tag=contentportfo-20) over time, eventually breaking the seal. A stable toilet with water consistently appearing after a flush points more directly to a failed wax seal. And if the water appears even when the toilet hasn't been used recently, check whether the tank is cold to the touch, because condensation is the simpler explanation.
 
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">A rocking toilet causes wax ring failure; fix the wobble before replacing the ring or the problem will recur.</li><li style="margin:5px 0">Wax ring replacement is a DIY job for most homeowners and typically costs $5–$30 in parts.</li><li style="margin:5px 0">Water at the base after every flush can carry sewage bacteria onto your floor, so don't delay this repair.</li><li style="margin:5px 0">If the floor feels soft or spongy underfoot near the toilet, stop and call a plumber: you likely have subfloor rot.</li><li style="margin:5px 0">The full job takes 1–3 hours; the longest wait is for the new wax ring to fully compress, which happens within the first few uses.</li></ul></div>
@@ -53,7 +53,7 @@ A cracked or broken flange is a different problem. If you pull the toilet and fi
 
 This is where most of the detail lives, because the actual work is what trips people up.
 
-**What you'll need:** An adjustable wrench, a putty knife, rubber gloves, old towels or rags, a bucket, a new wax ring, and new closet bolt hardware (replace them while you're in there, they're cheap).
+**What you'll need:** An [adjustable wrench](https://www.amazon.com/s?k=adjustable+wrench&tag=contentportfo-20), a putty knife, rubber gloves, old towels or rags, a bucket, a new wax ring, and new [closet bolt](https://www.amazon.com/s?k=toilet+closet+bolts&tag=contentportfo-20) hardware (replace them while you're in there, they're cheap).
 
 **1. Shut off the water supply valve** at the wall behind the toilet. Flush to empty the tank and bowl. Use a sponge to remove the remaining water in the bowl and tank. This keeps things cleaner and lighter.
 

@@ -39,7 +39,7 @@ Nine times out of ten, a slow bathroom sink is a hair and soap scum situation. N
 
 Pull out your stopper first. Most bathroom sink stoppers twist counterclockwise and lift straight out. Some just lift with a bit of wiggle. What you'll find underneath is almost certainly a grey-black rope of compacted hair and soap that's been building since the last time anyone cleaned it. Pull it out with your fingers or needle-nose pliers and throw it away.
 
-Once the stopper is out, shine a flashlight down into the drain. You'll often see a second clump sitting on the crossbar just below the opening. A bent wire hanger or a Zip-It tool (about $3 at any hardware store) will snag it. The Zip-It is a thin plastic barbed wand, totally disposable, and it is genuinely one of the most satisfying tools ever made. You'll pull out something disgusting and feel great about it.
+Once the stopper is out, shine a flashlight down into the drain. You'll often see a second clump sitting on the crossbar just below the opening. A bent wire hanger or a [Zip-It tool](https://www.amazon.com/s?k=zip-it+drain+cleaning+tool&tag=contentportfo-20) (about $3 at any hardware store) will snag it. The Zip-It is a thin plastic barbed wand, totally disposable, and it is genuinely one of the most satisfying tools ever made. You'll pull out something disgusting and feel great about it.
 
 Kitchen sinks are a different story. The culprit there is usually grease and food debris accumulating lower in the drain, which I'll cover below.
 
@@ -49,7 +49,7 @@ Clean and reinstall the stopper. Run the water. If the drain is still slow, keep
 
 People reach for chemicals when their first move should be a plunger. I'd estimate that a good plunging session clears about 40% of the slow drains I see people overcomplicate.
 
-You need a cup plunger, not a flange plunger. The flange plunger (with the rubber extension at the bottom) is for toilets. The flat cup plunger seats properly over a sink drain. If you only own one plunger, buy a second cup-style one and label it for sinks. Under $8 at Home Depot.
+You need a [cup plunger](https://www.amazon.com/s?k=cup+plunger+for+sink&tag=contentportfo-20), not a flange plunger. The flange plunger (with the rubber extension at the bottom) is for toilets. The flat cup plunger seats properly over a sink drain. If you only own one plunger, buy a second cup-style one and label it for sinks. Under $8 at Home Depot.
 
 Here's the key step most people skip: block the overflow opening. That's the small hole near the top of your sink basin, usually oval or round. If you don't block it, you're just pushing air through the overflow instead of pressurizing the drain. Stuff a wet rag into it firmly and hold it there, or have someone else hold it.
 
@@ -61,7 +61,7 @@ If the stopper and plunger didn't fix it, you're probably dealing with buildup i
 
 Put a bucket under the trap before you do anything else. There's always water in there.
 
-On PVC drains (white or grey plastic pipe), the trap usually has two hand-tightenable slip-joint nuts. Twist them counterclockwise to loosen, swing the trap down, and let the water drain into your bucket. On older metal traps, you may need channel-lock pliers and a gentle touch because the metal corrodes and the nuts can be brittle.
+On PVC drains (white or grey plastic pipe), the trap usually has two hand-tightenable slip-joint nuts. Twist them counterclockwise to loosen, swing the trap down, and let the water drain into your bucket. On older metal traps, you may need [channel-lock pliers](https://www.amazon.com/s?k=channel-lock+pliers&tag=contentportfo-20) and a gentle touch because the metal corrodes and the nuts can be brittle.
 
 Look inside the trap. If there's a dark sludge or a solid buildup, that's your problem. Rinse it out with a garden hose outside or in a utility sink. While it's off, run a test by pouring water down the drain to confirm the blockage isn't further down the line. If water flows freely with the trap removed, the trap was the issue. If it still drains slowly with the trap off, the clog is past the trap in the branch drain or the stack, and now you're in snake territory.
 

@@ -35,12 +35,12 @@ But the money isn't even the best part. There's something genuinely satisfying a
 
 Before you crack open a paint can, get everything on this list. Nothing derails a painting day faster than realizing you're out of painter's tape.
 
-* **Interior latex paint**, one gallon covers about 400 square feet
+* **[Interior latex paint](https://www.amazon.com/s?k=interior+latex+paint+gallon&tag=contentportfo-20)**, one gallon covers about 400 square feet
 * **Primer**, you'll need this for dark colors, stained walls, or new drywall
-* **Roller frame and covers**, 3/8-inch nap for smooth walls, 1/2-inch for textured
+* **[Roller frame and covers](https://www.amazon.com/s?k=paint+roller+frame+and+covers&tag=contentportfo-20)**, 3/8-inch nap for smooth walls, 1/2-inch for textured
 * **2-inch angled sash brush**, for cutting in edges and corners
 * **Paint tray and liner**
-* **Painter's tape** (blue or green)
+* **[Painter's tape](https://www.amazon.com/s?k=painter%27s+tape+blue+green&tag=contentportfo-20)** (blue or green)
 * **Drop cloths**, canvas beats plastic every time
 * **Putty knife and spackle**, for filling holes and cracks
 * **Sandpaper (120-grit)**

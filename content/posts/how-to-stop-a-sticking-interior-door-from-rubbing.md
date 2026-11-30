@@ -51,7 +51,7 @@ Before you touch the door, close it slowly and watch where it catches. Mark the 
 
 This should be the first thing anyone tries. It solves the problem probably 40% of the time with almost zero effort.
 
-Open the door and look at the top and middle hinge. More often than not, you'll find screws that have stripped out of the door jamb. They'll turn endlessly without biting. The hole is just wallowed out. Here's the fix that actually holds: pull the screw out, stuff the hole with wooden toothpicks and a dab of wood glue (or a golf tee cut to length for bigger holes), let it dry for an hour, then drive the screw back in. This method holds indefinitely. The wood gives the screw something real to grip.
+Open the door and look at the top and middle hinge. More often than not, you'll find screws that have stripped out of the door jamb. They'll turn endlessly without biting. The hole is just wallowed out. Here's the fix that actually holds: pull the screw out, stuff the hole with [wooden toothpicks](https://www.amazon.com/s?k=wooden+toothpicks&tag=contentportfo-20) and a dab of [wood glue](https://www.amazon.com/s?k=wood+glue&tag=contentportfo-20) (or a golf tee cut to length for bigger holes), let it dry for an hour, then drive the screw back in. This method holds indefinitely. The wood gives the screw something real to grip.
 
 While you're at it, replace the top hinge screws with 3-inch screws instead of the standard 3/4-inch ones the manufacturer used. Drive them through the jamb and into the actual stud behind it. This is the most bulletproof hinge repair there is, and a box of 3-inch #8 wood screws costs $4 at any hardware store.
 
@@ -67,7 +67,7 @@ For actual removal and planing, you need to know which edge to take material fro
 
 Removing the door is easier than most people expect. Tap the hinge pins up from below with a screwdriver and hammer, pull the door free, and lean it against a wall. A standard interior door weighs between 25 and 50 lbs, so you can do this alone. Heavier solid-core doors (common in newer construction) are closer to 80 lbs. Get help for those.
 
-For light planing, a hand plane is the right tool. A Stanley No. 4 or No. 5 runs about $40 used on eBay and is worth having. Work with the grain on the long edges, and take thin passes. You want to remove maybe 1/16 inch, test-fit, remove more if needed. Do not go aggressive with an orbital sander on a door edge unless you enjoy sanding forever and still ending up with a slightly wavy edge.
+For light planing, a [hand plane](https://www.amazon.com/s?k=hand+plane&tag=contentportfo-20) is the right tool. A Stanley No. 4 or No. 5 runs about $40 used on eBay and is worth having. Work with the grain on the long edges, and take thin passes. You want to remove maybe 1/16 inch, test-fit, remove more if needed. Do not go aggressive with an orbital sander on a door edge unless you enjoy sanding forever and still ending up with a slightly wavy edge.
 
 If it's the bottom of the door that's rubbing and you don't want to remove the door, a sharp hand plane or a door-bottom planer bit in a circular saw (Bosch makes a decent adjustable one for about $30) can work with the door in place. This is fiddly. I've done it, and I still usually just take the door down.
 

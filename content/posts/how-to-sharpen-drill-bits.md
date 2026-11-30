@@ -37,15 +37,15 @@ Gather everything before you start. Having the right equipment on hand makes the
 
   * Bench grinder or angle grinder with a grinding wheel
   * Drill bit sharpening attachment (optional but very helpful)
-  * Handheld file or diamond file (for small touch-ups)
-  * Safety glasses or goggles
+  * Handheld file or [diamond file](https://www.amazon.com/s?k=diamond+file+for+drill+bits&tag=contentportfo-20) (for small touch-ups)
+  * [Safety glasses or goggles](https://www.amazon.com/s?k=safety+glasses+goggles&tag=contentportfo-20)
   * Work gloves
   * A container of cool water (for quenching)
   * A marker or permanent pen
   * Good lighting or a work lamp
   * A magnifying glass (optional, for inspecting the tip)
 
-You don't need to spend a fortune. A basic bench grinder from any hardware store works perfectly for standard twist drill bits used in wood, plastic, and soft metal.
+You don't need to spend a fortune. A basic [bench grinder](https://www.amazon.com/s?k=bench+grinder+with+grinding+wheel&tag=contentportfo-20) from any hardware store works perfectly for standard twist drill bits used in wood, plastic, and soft metal.
 
 **Pro Tip:** Before you begin sharpening, use a permanent marker to color the cutting edges of your drill bit. As you grind, the marker wears away first on the high spots, showing you exactly where material is being removed. This makes it much easier to grind evenly and achieve a consistent, sharp edge.
 

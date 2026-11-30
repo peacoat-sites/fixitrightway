@@ -54,9 +54,9 @@ Even new windows can draft if they were installed badly or if your house has shi
 Get everything before you start. You don't want to be halfway done and realize you're missing something.
 
 * Rope caulk or silicone caulk (with a caulk gun)
-* Foam weatherstripping tape (self-adhesive)
+* [Foam weatherstripping tape](https://www.amazon.com/s?k=foam+weatherstripping+tape+self+adhesive&tag=contentportfo-20) (self-adhesive)
 * V-strip (tension seal) weatherstripping
-* Window insulation film kit
+* [Window insulation film kit](https://www.amazon.com/s?k=window+insulation+film+kit&tag=contentportfo-20)
 * A putty knife or old butter knife
 * Scissors and a utility knife
 * A clean rag or damp cloth
@@ -93,7 +93,7 @@ Here's how:
 * Clean the surface with rubbing alcohol on a rag and let it dry. Adhesive won't stick to dirty surfaces.
 * Measure and cut foam weatherstripping tape to fit each side of the sash.
 * Press it firmly into place along the inside of the frame where the window closes against it.
-* For sliding or double-hung windows, consider V-strip weatherstripping inside the channel where the sash slides. It compresses as the window closes, creating a tight seal.
+* For sliding or double-hung windows, consider [V-strip weatherstripping](https://www.amazon.com/s?k=v-strip+tension+seal+weatherstripping&tag=contentportfo-20) inside the channel where the sash slides. It compresses as the window closes, creating a tight seal.
 
 Open and close the window a few times to make sure the seal isn't too thick and the sash still moves smoothly.
 

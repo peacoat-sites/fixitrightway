@@ -40,7 +40,7 @@ Experienced electricians and homeowners often skip this step because they're "ju
 
 Go to your electrical panel, find the breaker that controls the room or circuit you're working on, and flip it off. Then go back to the switch and try to turn the light on. If nothing happens, you're good. If it still works, you've got the wrong breaker. Don't touch anything in that box until the light is dead.
 
-After that, grab a non-contact voltage tester before you touch a single wire. You can get a reliable one, like the Klein Tools NCVT-1, for about $18 at any hardware store. Hold it near the wires once you've pulled the switch out of the wall. If it beeps or lights up, stop. There's still live power somewhere, possibly a multi-switch circuit or a wiring configuration you weren't expecting.
+After that, grab a [non-contact voltage tester](https://www.amazon.com/s?k=non-contact+voltage+tester&tag=contentportfo-20) before you touch a single wire. You can get a reliable one, like the Klein Tools NCVT-1, for about $18 at any hardware store. Hold it near the wires once you've pulled the switch out of the wall. If it beeps or lights up, stop. There's still live power somewhere, possibly a multi-switch circuit or a wiring configuration you weren't expecting.
 
 ---
 
@@ -70,7 +70,7 @@ Current as of July 2026, a basic single-pole switch runs $3 to $8. A quality thr
 
 This is where most of you will live. Here's exactly what to do.
 
-**What you'll need:** A flathead screwdriver, a Phillips screwdriver, a non-contact voltage tester, needle-nose pliers, wire strippers (just in case), and your replacement switch.
+**What you'll need:** A flathead screwdriver, a Phillips screwdriver, a non-contact voltage tester, [needle-nose pliers](https://www.amazon.com/s?k=needle-nose+pliers&tag=contentportfo-20), [wire strippers](https://www.amazon.com/s?k=wire+strippers&tag=contentportfo-20) (just in case), and your replacement switch.
 
 **Step 1:** Kill the breaker, test the light, confirm it's dead.
 

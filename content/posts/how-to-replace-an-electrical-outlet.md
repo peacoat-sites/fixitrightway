@@ -42,11 +42,11 @@ Let's fix that.
 
 Tools first. You don't need much, but what you need, you actually need.
 
-- Non-contact voltage tester (under $20 at any hardware store, non-negotiable)
+- [Non-contact voltage tester](https://www.amazon.com/s?k=non-contact+voltage+tester&tag=contentportfo-20) (under $20 at any hardware store, non-negotiable)
 - Flathead and Phillips screwdrivers
 - Needle-nose pliers
-- Wire stripper (if your wires need fresh ends)
-- Outlet tester (a $6 plug-in device that tells you if the outlet is wired correctly afterward)
+- [Wire stripper](https://www.amazon.com/s?k=wire+stripper+tool&tag=contentportfo-20) (if your wires need fresh ends)
+- [Outlet tester](https://www.amazon.com/s?k=outlet+tester+plug&tag=contentportfo-20) (a $6 plug-in device that tells you if the outlet is wired correctly afterward)
 
 The voltage tester is the one item where "I'll skip it this time" isn't an option. It's not a formality. Breakers are mislabeled in probably 30% of the homes I've walked into. Panel labels get written in pencil by guys who retired fifteen years ago. You verify with the tester, not the label.
 

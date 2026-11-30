@@ -57,10 +57,10 @@ Gather everything before you start. You probably already have most of this at ho
 
 **Materials:**
 
-  * Replacement drawer slides (if needed, available at any hardware store)
+  * [Replacement drawer slides](https://www.amazon.com/s?k=replacement+drawer+slides&tag=contentportfo-20) (if needed, available at any hardware store)
   * Wood screws (slightly longer than originals if holes are stripped)
-  * White lithium grease or silicone spray lubricant
-  * Wood filler or toothpicks and wood glue (for stripped screw holes)
+  * White lithium grease or [silicone spray lubricant](https://www.amazon.com/s?k=silicone+spray+lubricant&tag=contentportfo-20)
+  * [Wood filler](https://www.amazon.com/s?k=wood+filler&tag=contentportfo-20) or toothpicks and wood glue (for stripped screw holes)
   * Damp rag for cleaning
 
 This repair usually costs between $5 and $25, depending on whether you need new slides. Most take 20 to 45 minutes from start to finish.

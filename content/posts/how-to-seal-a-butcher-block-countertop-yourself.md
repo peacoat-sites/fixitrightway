@@ -41,7 +41,7 @@ The choice you make here determines everything downstream, so get it right befor
 
 A **hardwax oil** like Rubio Monocoat Oil Plus 2C or Osmo Polyx-Oil sits in a different category. These products bond to the wood fibers rather than sitting on top, offer more water and stain resistance than plain mineral oil, and still let the wood breathe. They're food-safe once cured. One coat of Rubio Monocoat is genuinely enough; the product's formulation means more coats don't add protection, they just sit on the surface. Price is higher, around $30–$50 for a small tin, but a little goes a very long way.
 
-**Film-forming finishes** like Waterlox Original Sealer/Finish (a tung-oil/resin blend) or water-based polyurethane form a hard layer on top of the wood. This gives the strongest protection against water and staining. The downsides: they can chip or scratch over time, and once a chip happens, water gets under the film and the finish can lift. If you use the surface as a heavy cutting board, film finishes aren't a great match. If the butcher block is mostly decorative or used lightly near a sink, a film finish is a reasonable call.
+**Film-forming finishes** like [Waterlox Original Sealer/Finish](https://www.amazon.com/s?k=waterlox+original+sealer+finish&tag=contentportfo-20) (a tung-oil/resin blend) or water-based polyurethane form a hard layer on top of the wood. This gives the strongest protection against water and staining. The downsides: they can chip or scratch over time, and once a chip happens, water gets under the film and the finish can lift. If you use the surface as a heavy cutting board, film finishes aren't a great match. If the butcher block is mostly decorative or used lightly near a sink, a film finish is a reasonable call.
 
 **A word on what not to use:** olive oil, coconut oil, vegetable oil, and similar cooking oils will go rancid inside the wood. The smell is permanent and deeply unpleasant.
 
@@ -58,7 +58,7 @@ A clean, smooth surface is what separates a finish that lasts from one that look
 
 If the countertop is new and factory-sanded, start by wiping it down with a damp cloth to raise the grain, letting it dry fully (a few hours), then sanding with 150-grit sandpaper followed by 220-grit. Sand with the grain. If you go against the grain even once, you'll see those scratches through any oil finish. For a used countertop with stains, dried food, or old finish, start at 80-grit or 100-grit to remove the old material, then work up through 150 to 220.
 
-A random orbital sander speeds this up considerably. For a standard 25-square-foot countertop, hand sanding is achievable but takes 45 minutes to an hour per pass. After the final sand, vacuum all dust and wipe with a tack cloth or barely damp rag. Let it dry completely before you open any finish.
+A [random orbital sander](https://www.amazon.com/s?k=random+orbital+sander&tag=contentportfo-20) speeds this up considerably. For a standard 25-square-foot countertop, hand sanding is achievable but takes 45 minutes to an hour per pass. After the final sand, vacuum all dust and wipe with a tack cloth or barely damp rag. Let it dry completely before you open any finish.
 
 One specific mistake: don't wet-sand the final pass and then immediately apply oil. The wood needs to be fully dry or the oil won't penetrate evenly.
 

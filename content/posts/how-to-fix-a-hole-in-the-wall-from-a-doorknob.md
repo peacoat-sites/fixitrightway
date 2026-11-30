@@ -43,7 +43,7 @@ Doorknob holes are almost always in drywall, which is good news. Drywall is forg
 
 Before you buy anything, assess the damage honestly.
 
-A doorknob hole is typically 2 to 3 inches in diameter. That size puts it in a middle category for drywall repair: too big for a simple spackling dab, but not big enough to require cutting back to studs. You'll use a self-adhesive mesh patch or a California patch (more on that shortly), and the job is completely DIY-friendly.
+A doorknob hole is typically 2 to 3 inches in diameter. That size puts it in a middle category for drywall repair: too big for a simple spackling dab, but not big enough to require cutting back to studs. You'll use a [self-adhesive mesh patch](https://www.amazon.com/s?k=self-adhesive+mesh+drywall+patch&tag=contentportfo-20) or a California patch (more on that shortly), and the job is completely DIY-friendly.
 
 If the hole is larger than about 6 inches, or if the surrounding drywall feels soft, crumbly, or shows signs of water damage, that changes the equation. Soft drywall around an impact hole means there was pre-existing moisture damage. Don't just patch over it. Figure out why the drywall was already compromised before you seal it up.
 
@@ -61,8 +61,8 @@ A California patch (also called a drywall clip method or self-backing patch) use
 
 **You'll also need:**
 
-- Pre-mixed joint compound (also called "mud"), not spackling. Spackling shrinks more and doesn't feather as well over larger areas. A small tub of Sheetrock All Purpose or DAP Drydex costs about $7 to $10.
-- A 6-inch drywall knife and a 10 or 12-inch knife for feathering
+- Pre-mixed [joint compound](https://www.amazon.com/s?k=pre-mixed+joint+compound+drywall+mud&tag=contentportfo-20) (also called "mud"), not spackling. Spackling shrinks more and doesn't feather as well over larger areas. A small tub of Sheetrock All Purpose or DAP Drydex costs about $7 to $10.
+- A 6-inch [drywall knife](https://www.amazon.com/s?k=drywall+putty+knife+6+inch&tag=contentportfo-20) and a 10 or 12-inch knife for feathering
 - 150-grit and 220-grit sandpaper
 - Primer (specifically a drywall primer, not just paint)
 - Matching wall paint

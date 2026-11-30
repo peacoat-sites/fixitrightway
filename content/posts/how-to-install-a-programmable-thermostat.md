@@ -21,7 +21,7 @@ author_title: "Interior Projects"
 author_bio: "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
-Your energy bills keep climbing, and your old thermostat just sits there running heat or air conditioning whether you're home or not. Installing a programmable thermostat is one of the smartest upgrades you can make, and honestly, it's easier than you'd expect. Most people finish this in under an hour with just a few basic tools.
+Your energy bills keep climbing, and your old thermostat just sits there running heat or air conditioning whether you're home or not. Installing a [programmable thermostat](https://www.amazon.com/s?k=programmable+thermostat&tag=contentportfo-20) is one of the smartest upgrades you can make, and honestly, it's easier than you'd expect. Most people finish this in under an hour with just a few basic tools.
 
 Here's what actually happens: you set heating and cooling schedules around your life. Comfortable temps when you're there, savings when you're not. The U.S. Department of Energy says you can save up to 10% annually on heating and cooling just by dropping your thermostat back 7-10 degrees for 8 hours a day. That adds up.
 
@@ -34,7 +34,7 @@ Gather everything before you start. Running around mid-project kills your moment
   * New programmable thermostat (verify HVAC compatibility first)
   * Flathead and Phillips-head screwdrivers
   * Needle-nose pliers
-  * Voltage tester or non-contact circuit tester
+  * Voltage tester or [non-contact circuit tester](https://www.amazon.com/s?k=non-contact+voltage+tester&tag=contentportfo-20)
   * Masking tape and a pen or marker
   * Smartphone camera (for photographing existing wiring)
   * Pencil and small level
@@ -102,7 +102,7 @@ Connect each wire to its matching terminal by inserting it into the slot and tig
 Follow these rules:
 
   * Match each wire to the terminal with the same letter
-  * Strip about ¼ inch of insulation if the wire looks corroded or the bare copper is too short (needle-nose pliers help)
+  * Strip about ¼ inch of insulation if the wire looks corroded or the bare copper is too short ([needle-nose pliers](https://www.amazon.com/s?k=needle-nose+pliers&tag=contentportfo-20) help)
   * No bare copper should be loose or touching adjacent terminals
   * Tug gently on each wire after securing it to confirm it stays put
 

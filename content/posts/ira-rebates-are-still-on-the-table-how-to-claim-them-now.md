@@ -22,7 +22,7 @@ Here's what's actually happening in July 2026, and what you should do about it b
 
 ## What Expired, What Didn't, and Why the Distinction Matters
 
-The Section 25C energy-efficiency tax credit is dead for new installs. It covered 30% of the cost of qualifying heat pumps and heat pump water heaters, up to $2,000 per year, and it ended with the 2025 tax year. If you installed before December 31, 2025, you can still claim it on your 2025 return filed this year. That's worth doing. If you missed that window, 25C is gone.
+The Section 25C energy-efficiency tax credit is dead for new installs. It covered 30% of the cost of qualifying [heat pumps](https://www.amazon.com/s?k=home+heat+pump+system&tag=contentportfo-20) and [heat pump water heaters](https://www.amazon.com/s?k=heat+pump+water+heater&tag=contentportfo-20), up to $2,000 per year, and it ended with the 2025 tax year. If you installed before December 31, 2025, you can still claim it on your 2025 return filed this year. That's worth doing. If you missed that window, 25C is gone.
 
 What isn't gone: HEEHRA. This is the rebate program, not a tax credit, meaning money back at point of purchase or shortly after, regardless of your tax liability. It's funded through state energy offices using federal IRA appropriations, and states are rolling it out on their own schedules. Some are fully deployed. Some just launched. Some haven't launched at all as of mid-2026.
 

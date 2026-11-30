@@ -37,7 +37,7 @@ Here's what actually works.
 
 Most cabinet painting fails trace back to one thing: adhesion. Paint doesn't bond to slick, greasy surfaces. Sanding works because it mechanically roughens the surface and gives paint something to grip. Skip it, and you need a chemical substitute that does the same job.
 
-The conventional wisdom is "always sand first." I believed that too, until I started testing liquid deglosser products seriously about eight years ago. The results shifted my thinking. A well-deglossed, primed surface holds paint just as well as a lightly sanded one, in most residential applications. The asterisk: if your cabinet finish is heavily peeling or damaged, you've got a different problem and sanding (or even stripping) is the right answer.
+The conventional wisdom is "always sand first." I believed that too, until I started testing [liquid deglosser](https://www.amazon.com/s?k=liquid+deglosser+cabinet+painting&tag=contentportfo-20) products seriously about eight years ago. The results shifted my thinking. A well-deglossed, primed surface holds paint just as well as a lightly sanded one, in most residential applications. The asterisk: if your cabinet finish is heavily peeling or damaged, you've got a different problem and sanding (or even stripping) is the right answer.
 
 For cabinets in normal condition with intact factory finish or old paint, the no-sand approach works reliably.
 
@@ -57,9 +57,9 @@ Don't buy anything until you know what your cabinets are made of. Solid wood, MD
 
 For everything else, here's the honest supply list:
 
-- **TSP substitute cleaner** (Savogran makes a reliable one, around $8 for the box at Home Depot). Don't use dish soap. It leaves a film.
+- **[TSP substitute cleaner](https://www.amazon.com/s?k=tsp+substitute+cleaner&tag=contentportfo-20)** (Savogran makes a reliable one, around $8 for the box at Home Depot). Don't use dish soap. It leaves a film.
 - **Liquid deglosser / liquid sandpaper** (Klean-Strip KL-150 is the industry standard, about $12 a quart). Wear nitrile gloves. It's not gentle.
-- **Bonding primer.** This is where most people cheap out and regret it. Zinsser Bulls Eye 1-2-3 works. For a better grip on slick factory finishes, Zinsser BIN shellac-based primer is worth the extra money and extra hassle of shellac cleanup.
+- **[Bonding primer](https://www.amazon.com/s?k=bonding+primer+cabinet+painting&tag=contentportfo-20).** This is where most people cheap out and regret it. Zinsser Bulls Eye 1-2-3 works. For a better grip on slick factory finishes, Zinsser BIN shellac-based primer is worth the extra money and extra hassle of shellac cleanup.
 - **Cabinet-specific paint.** Not wall paint. Benjamin Moore Advance, Sherwin-Williams Emerald Urethane Trim Enamel, or Rust-Oleum Cabinet Transformations if you want a kit. Regular latex wall paint will chip off cabinet edges within six months.
 - **Quality brushes and a small foam roller.** Purdy or Wooster. Not the $2 mystery brand.
 

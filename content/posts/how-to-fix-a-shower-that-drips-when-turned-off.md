@@ -41,11 +41,11 @@ Knowing which type of faucet you have (single-handle, double-handle, or cartridg
 Gather everything before you start. This saves time, prevents annoying trips back to the store, and keeps your frustration level down.
 
   * Flathead and Phillips screwdrivers
-  * Adjustable wrench or basin wrench
+  * Adjustable wrench or [basin wrench](https://www.amazon.com/s?k=basin+wrench+plumbing&tag=contentportfo-20)
   * Needle-nose pliers
   * Allen wrench set (hex keys)
-  * Replacement cartridge, washers, or O-rings (match your faucet brand)
-  * Plumber's grease (silicone-based)
+  * [Replacement cartridge, washers, or O-rings](https://www.amazon.com/s?k=shower+cartridge+washer+o-ring+replacement&tag=contentportfo-20) (match your faucet brand)
+  * [Plumber's grease](https://www.amazon.com/s?k=plumber%27s+grease+silicone-based&tag=contentportfo-20) (silicone-based)
   * White vinegar (for mineral buildup)
   * Towels or rags
   * Bucket or shallow pan

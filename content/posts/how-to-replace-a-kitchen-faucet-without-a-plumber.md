@@ -41,15 +41,15 @@ Let me give you a realistic picture of the full scope. You're disconnecting two 
 
 The miserable part isn't technically hard. It's physical. You'll be lying on your back inside a cabinet that's sized for cookware, not humans, reaching up into a space you can barely see. If you have a bad back, this is the day it will remind you. A good headlamp (not just your phone flashlight) and a thin piece of cardboard to lie on will make this tolerable rather than genuinely awful. Trust me on the cardboard.
 
-Older supply line nuts can corrode to the point where they won't budge. If your faucet is more than ten years old, spray the supply line connections and the mounting nut with Liquid Wrench or PB Blaster the night before you plan to work. Let it sit overnight. This advance preparation can prevent significant frustration during removal.
+Older supply line nuts can corrode to the point where they won't budge. If your faucet is more than ten years old, spray the supply line connections and the mounting nut with [Liquid Wrench](https://www.amazon.com/s?k=liquid+wrench+penetrating+oil&tag=contentportfo-20) or PB Blaster the night before you plan to work. Let it sit overnight. This advance preparation can prevent significant frustration during removal.
 
 ## Tools and Materials: What You Actually Need
 
 You don't need a plumber's arsenal. Here's the honest list:
 
-A basin wrench is the one thing most people don't own and actually need. It's a long-handled tool with a pivoting jaw designed specifically to reach up into the tight space behind a sink basin to turn mounting nuts. Ridgid makes a solid one for around $25 at Home Depot. Without it, you're trying to reach a nut in a spot where a normal wrench won't fit, and you'll understand very quickly why this tool exists.
+A [basin wrench](https://www.amazon.com/s?k=basin+wrench+kitchen+sink&tag=contentportfo-20) is the one thing most people don't own and actually need. It's a long-handled tool with a pivoting jaw designed specifically to reach up into the tight space behind a sink basin to turn mounting nuts. Ridgid makes a solid one for around $25 at Home Depot. Without it, you're trying to reach a nut in a spot where a normal wrench won't fit, and you'll understand very quickly why this tool exists.
 
-Beyond that: an adjustable wrench, channel-lock pliers, a bucket or a few old towels, plumber's tape (Teflon tape, the white roll, about $2), and some penetrating oil if your faucet is older. That's it.
+Beyond that: an adjustable wrench, channel-lock pliers, a bucket or a few old towels, [plumber's tape](https://www.amazon.com/s?k=plumber%27s+tape+teflon+white&tag=contentportfo-20) (Teflon tape, the white roll, about $2), and some penetrating oil if your faucet is older. That's it.
 
 For the faucet itself, as of July 2026, here's a realistic picture of what you're spending across the main categories:
 

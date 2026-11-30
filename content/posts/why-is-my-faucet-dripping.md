@@ -39,7 +39,7 @@ But the real cost isn't the water bill. It's what happens to the faucet seat, th
 
 Most homeowners assume a dripping faucet is one problem, but it's not. There are four completely different mechanisms at work depending on your faucet type, and diagnosing the wrong one wastes money and time.
 
-**Compression faucets** are the old-school two-handle style. You physically compress a rubber washer against a metal seat every time you turn the handle. Do that 10 times a day for 15 years, and that washer wears flat. When it no longer seals completely, water sneaks past. This is the most common drip on faucets installed before roughly 2000, and it's the easiest fix: new washer, maybe a new seat if the brass is corroded.
+**Compression faucets** are the old-school two-handle style. You physically compress a [rubber washer](https://www.amazon.com/s?k=faucet+rubber+washer+replacement&tag=contentportfo-20) against a metal seat every time you turn the handle. Do that 10 times a day for 15 years, and that washer wears flat. When it no longer seals completely, water sneaks past. This is the most common drip on faucets installed before roughly 2000, and it's the easiest fix: new washer, maybe a new seat if the brass is corroded.
 
 **Ball faucets** (the single-handle type that rotates in a dome-shaped cap, common in Delta and Price Pfister designs) use a rotating ball with holes that align to let hot and cold water mix. The springs and rubber seats underneath that ball wear out. When they do, water drips from the spout even when everything is off. What surprised me the first time I rebuilt one of these is how many tiny parts there are: two springs, two seats, the ball itself, two O-rings on the body. Delta sells a complete repair kit for about $12 at any hardware store. Buy the kit. Don't try to replace individual parts.
 
@@ -72,7 +72,7 @@ Turn off the hot and cold shutoff valves under the sink. This sounds obvious, bu
 
 Remove the handle. On most Moen faucets there's a decorative cap on top of the handle, usually pried off with a flathead screwdriver wrapped in a rag (so you don't scratch the chrome). Under the cap is a Phillips or hex screw. Remove it, and the handle lifts straight off.
 
-Under the handle you'll find a retaining nut or clip holding the cartridge in place. A pair of slip-joint pliers or a cartridge puller tool (about $8, completely worth it) will pull the cartridge straight up. Note the orientation before you pull it, specifically which direction the ears on the cartridge are facing, because it has to go back in the same way or your hot and cold will be reversed.
+Under the handle you'll find a retaining nut or clip holding the cartridge in place. A pair of [slip-joint pliers](https://www.amazon.com/s?k=slip+joint+pliers&tag=contentportfo-20) or a [cartridge puller tool](https://www.amazon.com/s?k=faucet+cartridge+puller+tool&tag=contentportfo-20) (about $8, completely worth it) will pull the cartridge straight up. Note the orientation before you pull it, specifically which direction the ears on the cartridge are facing, because it has to go back in the same way or your hot and cold will be reversed.
 
 Insert the new cartridge in the same orientation, replace the clip, replace the handle. Turn the shutoffs back on slowly. Test. The whole job takes 20 to 30 minutes if you've done it once before.
 

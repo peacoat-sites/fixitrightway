@@ -47,7 +47,7 @@ If a flapper needs frequent replacement, the chain length is often the culprit -
 
 **2. Mineral deposits on the handle pivot arm.** If you're in an area with hard water (Phoenix, Las Vegas, most of Texas), calcium and lime build up on the metal pivot where the handle arm threads through the tank. The arm starts to bind. Press the handle and it doesn't spring back. 
 
-Scenario: Homeowner in Denver with 15-year-old toilet, original handle, water hardness around 250 ppm → Soaked the arm in white vinegar for 45 minutes and scrubbed with an old toothbrush → Handle returned to free movement, zero dollars spent.
+Scenario: Homeowner in Denver with 15-year-old toilet, original handle, water hardness around 250 ppm → Soaked the arm in [white vinegar](https://www.amazon.com/s?k=white+vinegar+cleaning&tag=contentportfo-20) for 45 minutes and scrubbed with an old toothbrush → Handle returned to free movement, zero dollars spent.
 
 To check this: Unscrew the nut inside the tank that holds the handle in place (it's reverse-threaded, so turn it clockwise to loosen), pull the arm out, and look at the pivot point. If it's crusty, CLR or white vinegar will dissolve it. Let it soak, scrub, rinse, reinstall. If the arm is corroded through and flaking, just replace the whole handle assembly.
 

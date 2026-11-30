@@ -47,14 +47,14 @@ Identifying original mortar composition by eye isn't easy. But if your brick is 
 Here's what you'll actually need:
 
 - Angle grinder with a 4-inch diamond tuckpointing wheel (around $35-50 for the wheel; you may already have the grinder)
-- Cold chisel and hammer for corners and tight spots the grinder can't reach
+- [Cold chisel and hammer](https://www.amazon.com/s?k=cold+chisel+and+hammer+set&tag=contentportfo-20) for corners and tight spots the grinder can't reach
 - Stiff-bristle brush for cleaning out dust and debris
-- Pointing trowel, 3/8-inch or 1/2-inch depending on your joint width
+- [Pointing trowel](https://www.amazon.com/s?k=pointing+trowel+masonry&tag=contentportfo-20), 3/8-inch or 1/2-inch depending on your joint width
 - Margin trowel or hawk for holding mixed mortar
 - Water and a spray bottle
 - Safety glasses and a dust mask, at minimum an N95 (old mortar dust is nasty)
 
-One tool that surprises people: a tuck-pointing grout bag. It looks like a pastry bag and lets you squeeze mortar into joints without smearing it all over the brick face. Not strictly necessary, but it cuts cleanup dramatically, especially on textured or rough-faced brick.
+One tool that surprises people: a [tuck-pointing grout bag](https://www.amazon.com/s?k=tuckpointing+grout+bag+mortar&tag=contentportfo-20). It looks like a pastry bag and lets you squeeze mortar into joints without smearing it all over the brick face. Not strictly necessary, but it cuts cleanup dramatically, especially on textured or rough-faced brick.
 
 ## The Actual Work
 

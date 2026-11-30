@@ -66,7 +66,7 @@ Finally, grab the door handle and physically lift up on it. If the door stops bi
 
 Work through these in order. Most sticking doors are solved at step one or two.
 
-**1. Tighten and reinforce the hinges.** Remove one screw at a time from each hinge. If a screw spins, the wood has stripped. The fix: remove the screw, stuff the hole with two or three wooden toothpicks coated in wood glue, let it dry for an hour, then reinstall the screw. The toothpicks give the threads something to bite. This costs under a dollar and solves the problem permanently about 40% of the time.
+**1. Tighten and reinforce the hinges.** Remove one screw at a time from each hinge. If a screw spins, the wood has stripped. The fix: remove the screw, stuff the hole with two or three [wooden toothpicks](https://www.amazon.com/s?k=wooden+toothpicks&tag=contentportfo-20) coated in wood glue, let it dry for an hour, then reinstall the screw. The toothpicks give the threads something to bite. This costs under a dollar and solves the problem permanently about 40% of the time.
 
 If the hinge itself is loose or the mortise has widened, consider replacing standard 1.5-inch screws with 3-inch screws that reach into the stud behind the door frame. Those are the real workhorses.
 
@@ -74,7 +74,7 @@ If the hinge itself is loose or the mortise has widened, consider replacing stan
 
 **3. Lubricate the hinge pins.** Dry, [corroded hinge pins](/how-to-stop-a-door-from-squeaking/) create friction that feels like the door itself is binding. Pull the pins, wipe them down, coat them with petroleum jelly or a dry PTFE lubricant, and reinstall. Takes five minutes.
 
-**4. Plane or sand the binding edge.** If wood movement is confirmed and the door swells consistently in humid months, you can remove material, but do it in the humid season when the door is fully swollen. Mark your bind points, remove the door, and take off 1/16 inch at a time with a hand plane, belt sander, or circular saw with a guide. Always seal the planed edge with paint or primer immediately. Bare wood wicks moisture and defeats the purpose.
+**4. Plane or sand the binding edge.** If wood movement is confirmed and the door swells consistently in humid months, you can remove material, but do it in the humid season when the door is fully swollen. Mark your bind points, remove the door, and take off 1/16 inch at a time with a hand plane, [belt sander](https://www.amazon.com/s?k=belt+sander&tag=contentportfo-20), or circular saw with a guide. Always seal the planed edge with paint or primer immediately. Bare wood wicks moisture and defeats the purpose.
 
 **5. Adjust or shim the hinges.** If the door is sagging, you can sometimes bring it back into square by shimming the lower hinge out slightly. Cut a piece of cardboard to the exact size of the hinge mortise, place it behind the hinge leaf, and reinstall. This pushes the bottom of the door away from the frame and can correct a surprising amount of sag. It sounds rudimentary. It works.
 
@@ -82,7 +82,7 @@ If the hinge itself is loose or the mortise has widened, consider replacing stan
 
 When material removal is genuinely necessary, here's how to do it without ruining the door.
 
-**What you need:** Hand plane or belt sander, sawhorses, pencil, primer or paint, 120-grit sandpaper, safety glasses.
+**What you need:** [Hand plane](https://www.amazon.com/s?k=hand+plane+for+wood&tag=contentportfo-20) or belt sander, sawhorses, pencil, primer or paint, 120-grit sandpaper, safety glasses.
 
 1. Mark all binding spots with pencil while the door is hung and fully swollen. Be specific.
 2. Remove the door. Take both hinge-side pins out and lift the door free. Have a helper if the door is solid core, which can weigh 80 to 100 pounds.

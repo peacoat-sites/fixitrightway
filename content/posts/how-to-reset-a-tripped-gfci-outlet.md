@@ -36,7 +36,7 @@ A GFCI, which stands for Ground Fault Circuit Interrupter, is monitoring the cur
 
 When it trips, it's doing its job. The outlets are most common in bathrooms, kitchens, garages, outdoors, and anywhere near water, because that's where the National Electrical Code requires them.
 
-One thing that surprises a lot of people: a single GFCI outlet can protect multiple standard outlets downstream on the same circuit. So when your GFCI trips in the bathroom, it might also kill power to an outlet in the hallway, or even in an adjacent room. This is intentional. It also means resetting the GFCI outlet restores all of them.
+One thing that surprises a lot of people: a single [GFCI outlet](https://www.amazon.com/s?k=gfci+electrical+outlet&tag=contentportfo-20) can protect multiple standard outlets downstream on the same circuit. So when your GFCI trips in the bathroom, it might also kill power to an outlet in the hallway, or even in an adjacent room. This is intentional. It also means resetting the GFCI outlet restores all of them.
 
 ## The Actual Reset Procedure (And Why It Fails)
 
@@ -64,7 +64,7 @@ I'll be honest, this is where it gets a little more involved, but it's still usu
 
 **Check for a wet or damp condition.** If this outlet is in a bathroom, garage, or outside, moisture inside the box or in a connected appliance is the most common culprit. Check the outlet cover for condensation. If you have an outdoor GFCI that tripped after rain, give it a day to dry out, then try again.
 
-**Unplug and inspect appliances.** A faulty appliance is probably the most common reason a GFCI keeps tripping. Old power tools, cheap extension cords, appliances with frayed cords, damaged chargers. Plug each one back in separately after you reset. When the GFCI trips again, you've found your culprit. Throw that thing out.
+**Unplug and inspect appliances.** A faulty appliance is probably the most common reason a GFCI keeps tripping. Old power tools, cheap [extension cords](https://www.amazon.com/s?k=electrical+extension+cord&tag=contentportfo-20), appliances with frayed cords, damaged chargers. Plug each one back in separately after you reset. When the GFCI trips again, you've found your culprit. Throw that thing out.
 
 **Check the other outlets on the circuit.** Remember that upstream/downstream thing. If your GFCI is protecting other outlets, one of those could have something faulty plugged into it that's causing the trip. Walk the circuit, unplug everything on it, reset the GFCI, then plug things back one at a time.
 

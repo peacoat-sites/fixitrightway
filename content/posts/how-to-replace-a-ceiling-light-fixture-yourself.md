@@ -40,11 +40,11 @@ Also look at the wire count. Most fixtures have three wires: black (hot), white 
 
 ## The Tools You Actually Need
 
-Nothing exotic. A non-contact voltage tester ($15-25, Klein makes a reliable one), a flathead and Phillips screwdriver, needle-nose pliers, wire strippers, and a ladder tall enough that you're not standing on the top cap.
+Nothing exotic. A [non-contact voltage tester](https://www.amazon.com/s?k=non-contact+voltage+tester&tag=contentportfo-20) ($15-25, Klein makes a reliable one), a flathead and Phillips screwdriver, needle-nose pliers, wire strippers, and a ladder tall enough that you're not standing on the top cap.
 
 Wire nuts come with most fixtures. Use them, don't improvise with tape. If you're working in a 60-year-old house and the insulation on the existing wires is crumbly or cloth-wrapped, don't just tape over it and move on. That's a call-a-pro moment, or at minimum an electrician consult to assess the wiring condition before you button everything back up.
 
-One thing I'd add to every light swap: grab a can of electrical contact cleaner spray. Old wire connections get oxidized. A quick spray before you make the new connections is cheap insurance. Most people skip this. I didn't start doing it until a fixture I'd installed started flickering six months later because of a corroded connection point I'd missed.
+One thing I'd add to every light swap: grab a can of [electrical contact cleaner spray](https://www.amazon.com/s?k=electrical+contact+cleaner+spray&tag=contentportfo-20). Old wire connections get oxidized. A quick spray before you make the new connections is cheap insurance. Most people skip this. I didn't start doing it until a fixture I'd installed started flickering six months later because of a corroded connection point I'd missed.
 
 ## Step-by-Step: The Actual Swap
 
@@ -66,7 +66,7 @@ This deserves its own section because it's the most common surprise.
 
 Old ceiling boxes were often just a metal octagon box nailed to a joist with two nails. Fine for a light. Not fine if those nails have been slowly working loose for 40 years, or if the box is between joists with no direct support. Get up there and physically push on the box. It should not move. If it wobbles even slightly, you need to address that before any new fixture goes up.
 
-The easiest fix for a wobbly between-joist box is a Westinghouse or Hubbell adjustable brace bar (about $12-18 at Home Depot). It inserts through the existing hole in the drywall, expands to press against the joists from inside the ceiling, and locks into place. Takes about 15 minutes and supports up to 70 lbs. This works well in old houses where the original box position doesn't align with a joist.
+The easiest fix for a wobbly between-joist box is a Westinghouse or Hubbell [adjustable brace bar](https://www.amazon.com/s?k=adjustable+ceiling+fixture+brace+bar&tag=contentportfo-20) (about $12-18 at Home Depot). It inserts through the existing hole in the drywall, expands to press against the joists from inside the ceiling, and locks into place. Takes about 15 minutes and supports up to 70 lbs. This works well in old houses where the original box position doesn't align with a joist.
 
 If you want to move the fixture location entirely, that's drywall work and fishing wire, and it crosses into a longer project. Still DIY-able, but plan a full afternoon and a YouTube deep-dive on fishing wire through finished ceilings.
 

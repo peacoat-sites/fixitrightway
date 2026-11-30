@@ -45,7 +45,7 @@ One more case for wood: structural framing. Even on composite decks, most contra
 
 You're staying in the house long-term. You hate maintenance. You live somewhere with real weather, meaning freeze-thaw cycles, heavy humidity, or a deck that gets full sun all afternoon. Any of those conditions accelerate wood degradation and make composite's durability advantage compound quickly.
 
-The calculation gets cleaner when you build in the actual cost of maintaining wood: deck stain or sealer runs $30-$60 per gallon, you'll need it every one to two years, and you'll need a weekend to do it. Composite needs an occasional wash. That's it. Over a decade, the time and product costs on a wood deck aren't trivial, and they never show up in the upfront price comparison.
+The calculation gets cleaner when you build in the actual cost of maintaining wood: [deck stain or sealer](https://www.amazon.com/s?k=deck+stain+sealer&tag=contentportfo-20) runs $30-$60 per gallon, you'll need it every one to two years, and you'll need a weekend to do it. Composite needs an occasional wash. That's it. Over a decade, the time and product costs on a wood deck aren't trivial, and they never show up in the upfront price comparison.
 
 [Ergeon's May 2026 composite cost breakdown](https://www.ergeon.com/blog/post/composite-deck-cost) notes that mid-range composite products from brands like Trex Select or TimberTech Edge have gotten more accessible, with installed costs sometimes landing closer to $15-$18 per square foot on a straightforward board replacement. That's still above pressure-treated, but not by the margin most people assume once labor is in the mix. Labor costs are similar for both materials. You're not saving much on installation by choosing wood.
 

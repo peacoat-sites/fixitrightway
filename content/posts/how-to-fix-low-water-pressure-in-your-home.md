@@ -39,13 +39,13 @@ Work through the steps below in order. You'll likely find your answer fast.
 
 Grab these before you start. Most are under $20 total, and you probably own half of them already.
 
-* Water pressure gauge (under $15 at any hardware store)
+* [Water pressure gauge](https://www.amazon.com/s?k=water+pressure+gauge&tag=contentportfo-20) (under $15 at any hardware store)
 * Adjustable wrench or pliers
 * White vinegar and a small bowl
 * Rubber bands or zip ties
 * Old toothbrush
-* Replacement aerator (optional, $5-$10)
-* Plumber's tape
+* [Replacement aerator](https://www.amazon.com/s?k=faucet+aerator+replacement&tag=contentportfo-20) (optional, $5-$10)
+* [Plumber's tape](https://www.amazon.com/s?k=plumbers+tape+ptfe&tag=contentportfo-20)
 * Flashlight
 * Bucket and towels
 

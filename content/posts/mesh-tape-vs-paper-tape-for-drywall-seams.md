@@ -27,13 +27,13 @@ lastmod: 2026-07-08
 ---
 Most people standing in the hardware store looking at mesh tape and paper tape aren't thinking about drywall chemistry. They're thinking about whether they'll have to redo this mess in six months. That's the right question to ask.
 
-Paper tape wins for most seams, most of the time. That's what experienced finishers say, and I agree. But mesh tape isn't useless. It has specific jobs where it actually outperforms paper. The trick is knowing when.
+[Paper tape](https://www.amazon.com/s?k=drywall+paper+tape+roll&tag=contentportfo-20) wins for most seams, most of the time. That's what experienced finishers say, and I agree. But mesh tape isn't useless. It has specific jobs where it actually outperforms paper. The trick is knowing when.
 
 ## Why Paper Tape Has the Edge
 
-Drywall seams move. Not much, but enough. Houses settle, humidity fluctuates, temperatures swing. Paper tape embeds itself into joint compound and becomes part of the wall surface. It bonds mechanically and chemically both. Done right, you can't find the seam.
+Drywall seams move. Not much, but enough. Houses settle, humidity fluctuates, temperatures swing. Paper tape embeds itself into [joint compound](https://www.amazon.com/s?k=drywall+joint+compound+all-purpose&tag=contentportfo-20) and becomes part of the wall surface. It bonds mechanically and chemically both. Done right, you can't find the seam.
 
-Mesh tape is fiberglass, which sounds tougher. It is tougher if you're pulling on it like a rope. But that's not what drywall does. The joint flexes and shifts slightly. What you need is tape that moves with the compound, not tape that holds rigid against that movement. Rigid fiberglass eventually cracks.
+[Mesh tape](https://www.amazon.com/s?k=fiberglass+mesh+drywall+tape&tag=contentportfo-20) is fiberglass, which sounds tougher. It is tougher if you're pulling on it like a rope. But that's not what drywall does. The joint flexes and shifts slightly. What you need is tape that moves with the compound, not tape that holds rigid against that movement. Rigid fiberglass eventually cracks.
 
 There's another problem nobody mentions. Paper tape forces you to use setting-type compound (or all-purpose applied thin) and actually bed the tape into the compound, which is correct technique. Mesh tape's self-adhesive backing lets you skip that step. Slap it on a dry surface, then apply compound. Sounds convenient. It's not. You're trying to force compound through the fiberglass weave and behind it simultaneously, which leaves voids if you're not careful. Voids crack later.
 

@@ -20,7 +20,7 @@ author_title: "Home Repair"
 author_bio: "Dana Morrison is the byline used at Fix It Right Way for articles on home repair and renovation, and which jobs to do yourself versus hire out. It is a pen name, not a licensed contractor; how articles are researched and checked is explained in our editorial standards."
 
 ---
-You pull out your measuring tape to check a shelf, and suddenly those tiny numbers feel like they're written in another language. If you've struggled to read one accurately, you're not alone. Learning how to read measuring tape correctly is surprisingly simple once someone breaks it down. And getting accurate measurements saves you time, money, and the frustration of buying something that doesn't fit.
+You pull out your [measuring tape](https://www.amazon.com/s?k=retractable+steel+measuring+tape&tag=contentportfo-20) to check a shelf, and suddenly those tiny numbers feel like they're written in another language. If you've struggled to read one accurately, you're not alone. Learning how to read measuring tape correctly is surprisingly simple once someone breaks it down. And getting accurate measurements saves you time, money, and the frustration of buying something that doesn't fit.
 
 Whether you're tackling a home improvement project, checking furniture dimensions before buying, or helping with a school project, this guide walks you through everything you need to know.
 
@@ -29,9 +29,9 @@ Whether you're tackling a home improvement project, checking furniture dimension
 You don't need much. Just a few basics.
 
 * **A standard measuring tape**, a retractable steel tape works best for most home tasks
-* **Good lighting**, a bright lamp or natural light makes numbers far easier to read
+* **Good lighting**, a [bright lamp](https://www.amazon.com/s?k=bright+work+lamp&tag=contentportfo-20) or natural light makes numbers far easier to read
 * **A pencil and notepad**, write measurements down before you forget them
-* **Reading glasses**, if you wear them, keep them nearby
+* **[Reading glasses](https://www.amazon.com/s?k=reading+glasses&tag=contentportfo-20)**, if you wear them, keep them nearby
 * **A flat surface**, helpful when measuring fabric or smaller objects
 
 Look for a tape measure with large, bold numbers and color-coded markings. Hardware stores carry "easy read" versions that are widely available and inexpensive.

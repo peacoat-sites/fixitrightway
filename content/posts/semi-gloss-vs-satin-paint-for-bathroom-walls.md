@@ -38,7 +38,7 @@ Let me give you the real story.
 
 Paint sheen is measured by how much light it reflects, expressed as a gloss unit (GU) on a 60-degree angle meter. Satin typically falls in the 25-35 GU range. Semi-gloss lands between 55-70 GU. That gap sounds technical but it translates to something you can see immediately: walk into a bathroom painted semi-gloss and the walls have a noticeable shine that bounces light. Satin is softer, almost velvet-looking under the same conditions.
 
-The sheen level affects three things that actually matter in a bathroom: moisture resistance, cleanability, and how obviously the walls show imperfections in the drywall.
+The sheen level affects three things that actually matter in a bathroom: moisture resistance, cleanability, and how obviously the walls show imperfections in the [drywall](https://www.amazon.com/s?k=drywall+sheets&tag=contentportfo-20).
 
 Here's where it gets interesting. Higher sheen does generally mean more washable. The smoother the surface film, the less texture there is for soap scum, toothpaste splatter, and mildew to grip. Semi-gloss has a measurable edge in raw washability. A 2019 test published by the Paint Quality Institute found that semi-gloss surfaces withstood 40% more scrub cycles before showing wear compared to satin in similar formulations. That's a real difference if you have kids or a bathroom that gets heavy traffic.
 
@@ -82,7 +82,7 @@ I'd put it this way: a satin paint with a strong mildewcide additive will outper
 
 Check the can before you buy. You want to see "mold and mildew resistant" explicitly on the label. Sherwin-Williams Duration, Benjamin Moore Aura Bath & Spa, Behr Premium Plus Ultra in the bathroom-rated version, and KILZ Tribute all have this built in. A basic contractor-grade semi-gloss from a home center might not, and you'll know it in 18 months when you start seeing dark spots in the grout lines and along the ceiling corners.
 
-Ventilation is the other half of this equation, and no paint compensates for a bathroom fan that's too weak or that you never turn on. I know that's obvious, but I can't count how many "paint failure" calls I've gotten that were actually ventilation failures.
+Ventilation is the other half of this equation, and no paint compensates for a [bathroom fan](https://www.amazon.com/s?k=bathroom+exhaust+fan&tag=contentportfo-20) that's too weak or that you never turn on. I know that's obvious, but I can't count how many "paint failure" calls I've gotten that were actually ventilation failures.
 
 ---
 

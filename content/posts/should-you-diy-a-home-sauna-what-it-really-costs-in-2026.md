@@ -16,7 +16,7 @@ slug: "should-you-diy-a-home-sauna-what-it-really-costs-in-2026"
 affiliate_disclosure: true
 ---
 
-You got a quote for a home sauna, and it came back somewhere between "uncomfortable" and "absolutely not." Maybe it was $8,000. Maybe, like one DIYer I read about this year, it was $12,800 from a local contractor. That number sends a lot of people straight to Google, which is exactly why "sauna installation" has become one of the hottest rising home-improvement search terms of 2026. Wellness rooms are having a serious moment, and the gap between what pros charge and what a prefab kit costs on paper is wide enough that the DIY question feels worth asking seriously.
+You got a quote for a home sauna, and it came back somewhere between "uncomfortable" and "absolutely not." Maybe it was $8,000. Maybe, like one DIYer I read about this year, it was $12,800 from a local contractor. That number sends a lot of people straight to Google, which is exactly why "sauna installation" has become one of the hottest rising home-improvement search terms of 2026. Wellness rooms are having a serious moment, and the gap between what pros charge and what a [prefab kit](https://www.amazon.com/s?k=prefab+sauna+kit&tag=contentportfo-20) costs on paper is wide enough that the DIY question feels worth asking seriously.
 
 Here's the honest version of that conversation.
 
@@ -43,7 +43,7 @@ This is where the research gets genuinely useful. Not all saunas are the same an
 
 The plug-and-play infrared units are the genuine DIY play. They run on a regular 120V household outlet, the panels bolt together in a few hours, and you don't need a permit in most jurisdictions. Operating costs are remarkably low, roughly $0.15 to $0.50 per session, which works out to $5 to $15 a month for typical use.
 
-The moment you go traditional, you need heat. Real heat. A 9 kW heater pulls serious amperage, and that means a dedicated 240V circuit. That's not a gray area. Hiring a licensed electrician for that circuit runs $500 to $2,500 depending on your panel's location, how far the run is, and your local market. Pure DIY on a traditional sauna isn't really possible for most homeowners, not legally anyway.
+The moment you go traditional, you need heat. Real heat. A [9 kW heater](https://www.amazon.com/s?k=9+kw+sauna+heater&tag=contentportfo-20) pulls serious amperage, and that means a dedicated 240V circuit. That's not a gray area. Hiring a licensed electrician for that circuit runs $500 to $2,500 depending on your panel's location, how far the run is, and your local market. Pure DIY on a traditional sauna isn't really possible for most homeowners, not legally anyway.
 
 ## The Costs That Ambush People
 

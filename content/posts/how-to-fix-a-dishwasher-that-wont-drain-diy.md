@@ -26,7 +26,7 @@ faqs:
     a: "Most machines pump out the standing water in 90 to 120 seconds during the drain phase. If yours is taking longer, or the pump is running but water level barely moves, that's a strong signal the pump is working hard against a restriction or is starting to fail."
 ---
 
-Standing water at the bottom of your dishwasher after a full cycle is one of those problems that looks worse than it usually is. Most of the time, you don't need a technician. You need twenty minutes and a pair of rubber gloves.
+Standing water at the bottom of your dishwasher after a full cycle is one of those problems that looks worse than it usually is. Most of the time, you don't need a technician. You need twenty minutes and a pair of [rubber gloves](https://www.amazon.com/s?k=rubber+gloves+dishwasher+cleaning&tag=contentportfo-20).
 
 The frustrating part is that most online guides send you straight to the drain hose or the pump motor, which are genuinely last-resort checks. Meanwhile the actual culprit, sitting right there under the lower rack, takes about four minutes to clean and fixes the problem probably 60% of the time. A service call to clear a clogged filter screen can cost $150 or more, making it worth checking first. That's the mistake we're going to avoid here.
 
@@ -52,11 +52,11 @@ If it doesn't: keep going.
 
 With the filter out, look down into the sump opening, that's the cavity the filter sits in. Shine a flashlight in there. You're looking for broken glass, a small piece of plastic, a pit from a fruit, a twist tie. I've found all of these. Any solid object sitting on the drain impeller will block it completely.
 
-If you can see something, use needle-nose pliers or your fingers to pull it out. Don't stick your hand in without looking first, broken glass is the reason.
+If you can see something, use [needle-nose pliers](https://www.amazon.com/s?k=needle-nose+pliers&tag=contentportfo-20) or your fingers to pull it out. Don't stick your hand in without looking first, broken glass is the reason.
 
 While you're in there, manually spin the impeller (the small plastic fan visible through the sump opening on many machines). It should spin freely with light resistance. If it won't spin at all, it's either jammed or the pump motor has seized, which is a different problem we'll get to.
 
-Also: check the air gap if your setup has one. It's the small chrome cylinder on your countertop next to the faucet. Unscrew the cap, pop the plastic cover, and look inside. A clogged air gap is one of those causes that almost never gets mentioned in guides, probably because not every kitchen has one, but when it's blocked it completely prevents draining. Clean it out with a brush or a pipe cleaner.
+Also: check the air gap if your setup has one. It's the small chrome cylinder on your countertop next to the faucet. Unscrew the cap, pop the plastic cover, and look inside. A clogged air gap is one of those causes that almost never gets mentioned in guides, probably because not every kitchen has one, but when it's blocked it completely prevents draining. Clean it out with a brush or a [pipe cleaner](https://www.amazon.com/s?k=pipe+cleaner+drain+cleaning&tag=contentportfo-20).
 
 ## Drain Hose: The Overlooked Middle Child
 

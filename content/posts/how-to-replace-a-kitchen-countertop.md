@@ -43,11 +43,11 @@ Get everything gathered before you start. You'll thank yourself for not having t
 
 Here's what you need:
 
-* Utility knife or box cutter
-* Pry bar or flat crowbar
+* [Utility knife or box cutter](https://www.amazon.com/s?k=utility+knife+box+cutter&tag=contentportfo-20)
+* [Pry bar or flat crowbar](https://www.amazon.com/s?k=pry+bar+crowbar&tag=contentportfo-20)
 * Screwdriver (flathead and Phillips)
 * Adjustable wrench or basin wrench
-* Jigsaw (if cutting the new countertop to size)
+* [Jigsaw](https://www.amazon.com/s?k=jigsaw+power+tool&tag=contentportfo-20) (if cutting the new countertop to size)
 * Measuring tape and pencil
 * Silicone caulk and caulk gun
 * Construction adhesive

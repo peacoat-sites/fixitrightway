@@ -44,9 +44,9 @@ Here's where most people go wrong, and honestly, I made this mistake myself earl
 
 What you actually want for trim is a **flexible, paintable wood filler**. My two go-to products as of June 2026:
 
-**DAP Plastic Wood** (the solvent-based version in the tan tube) is my top pick for most trim situations. It grabs well, sands cleanly, takes primer and paint without telegraphing, and it flexes just enough. A 4-oz tube runs about $6-7 at any hardware store.
+**[DAP Plastic Wood](https://www.amazon.com/s?k=dap+plastic+wood+filler&tag=contentportfo-20)** (the solvent-based version in the tan tube) is my top pick for most trim situations. It grabs well, sands cleanly, takes primer and paint without telegraphing, and it flexes just enough. A 4-oz tube runs about $6-7 at any hardware store.
 
-**Elmer's Carpenter's Wood Filler** (water-based) is a close second and easier to clean up. Good for smaller holes and for anyone sensitive to the mineral spirits smell of the DAP Plastic Wood. About $8 for the 3.25-oz tube.
+**[Elmer's Carpenter's Wood Filler](https://www.amazon.com/s?k=elmer%27s+carpenter%27s+wood+filler&tag=contentportfo-20)** (water-based) is a close second and easier to clean up. Good for smaller holes and for anyone sensitive to the mineral spirits smell of the DAP Plastic Wood. About $8 for the 3.25-oz tube.
 
 What about caulk? Some painters swear by paintable latex caulk for nail holes, and I don't disagree in one specific situation: when the hole is at a caulk joint anyway, like where the base cap meets the baseboard, just run caulk over the hole and call it done. But caulk in the middle of a flat trim face tends to stay slightly flexible and take paint differently than the surrounding surface. You'll sometimes see a tiny dimple months later. Carpenter's filler is cleaner.
 
@@ -62,7 +62,7 @@ This sounds like it should be obvious, but the order you do things changes the o
 A lot of painters do this backwards. They caulk the seams between trim and wall, then go back and fill holes. Problem: the caulk you already applied can get contaminated with filler dust when you sand. Fill holes first, let them dry, sand, then caulk the seams.
 
 **Step 2: Apply the filler slightly proud.**
-You want just a hair more than flush. Wood filler shrinks as it dries. How much it shrinks depends on the product: water-based fillers shrink more than solvent-based. With DAP Plastic Wood I typically apply it about 1/32" above the surface, which is barely anything. A putty knife makes this easier than a finger, though a finger works fine in a pinch. Just don't glob it on, because a big mound will shrink, crack in the center, and you'll be doing it twice.
+You want just a hair more than flush. Wood filler shrinks as it dries. How much it shrinks depends on the product: water-based fillers shrink more than solvent-based. With DAP Plastic Wood I typically apply it about 1/32" above the surface, which is barely anything. A [putty knife](https://www.amazon.com/s?k=putty+knife&tag=contentportfo-20) makes this easier than a finger, though a finger works fine in a pinch. Just don't glob it on, because a big mound will shrink, crack in the center, and you'll be doing it twice.
 
 **Step 3: Let it cure fully.**
 This is the most skipped step and it bites people every time. DAP Plastic Wood says 15-30 minutes dry time. Technically true. But if you sand it at 20 minutes and there's any moisture still in the filler, you'll smear it instead of sand it, and it'll look fuzzy under paint. I wait a minimum of 45 minutes in a conditioned space, longer if it's humid. In a basement situation with high ambient humidity? I've waited 2 hours.

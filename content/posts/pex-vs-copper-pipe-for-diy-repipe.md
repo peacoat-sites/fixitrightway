@@ -50,7 +50,7 @@ Half-inch Type M copper runs around $1.10 to $1.40 per linear foot right now. Ha
 
 Fittings push that gap wider. A half-inch copper sweat elbow costs around $1.50 to $2.50. A PEX-A expansion elbow from Uponor costs about $1.00 to $1.50. But here is where it really diverges: a PEX manifold system, where you run individual supply lines from a central manifold to each fixture, uses almost no fittings at all in the walls. One connection at the manifold, one at the fixture. That is the home-run method, and it is the recommended approach for a full repipe.
 
-The tool cost is the catch though. A PEX-A expansion tool from Uponor (the ProPEX expansion tool) runs $300 to $400 new. You can rent it at most tool rental places for around $40 to $60 a day. Copper tools, a decent pipe cutter and a propane setup with flux and solder, run about $80 to $120 and you own them forever. If you're doing one repipe and never touching plumbing again, rent the PEX-A tool. If you're a frequent DIYer, buy it. It pays back fast.
+The tool cost is the catch though. A [PEX-A expansion tool](https://www.amazon.com/s?k=pex-a+expansion+tool&tag=contentportfo-20) from Uponor (the ProPEX expansion tool) runs $300 to $400 new. You can rent it at most tool rental places for around $40 to $60 a day. Copper tools, a decent [pipe cutter](https://www.amazon.com/s?k=copper+pipe+cutter&tag=contentportfo-20) and a propane setup with flux and solder, run about $80 to $120 and you own them forever. If you're doing one repipe and never touching plumbing again, rent the PEX-A tool. If you're a frequent DIYer, buy it. It pays back fast.
 
 ## The DIY Skill Gap Is Real
 
@@ -80,7 +80,7 @@ Buy 10 to 15% more pipe than your measurements suggest. PEX routes differently t
 
 For copper, the approach is trunk-and-branch: a main three-quarter trunk from the water heater, with half-inch branches tapping off at each fixture location. More fittings, more joints, more potential failure points. It's how most homes built before 2000 are plumbed, and it works, but the manifold method is cleaner from a maintenance standpoint.
 
-Pressure test before you close up any walls. For PEX, cap all your open ends, pressurize the system to 80 to 100 PSI with an air compressor, and let it sit for two hours. Any drop tells you there's a problem. Find it before the drywall goes up.
+Pressure test before you close up any walls. For PEX, cap all your open ends, pressurize the system to 80 to 100 PSI with an [air compressor](https://www.amazon.com/s?k=air+compressor+pressure+test&tag=contentportfo-20), and let it sit for two hours. Any drop tells you there's a problem. Find it before the drywall goes up.
 
 *Photo: [Marcelo Chagas](https://www.pexels.com/@marcelochagas) via Pexels*
 

@@ -35,7 +35,7 @@ Surface spalling on a patio usually shows up as shallow pitting, flaking "chips,
 
 ## How Bad Is It, Really?
 
-Before you buy anything, spend ten minutes with a cold chisel and a hammer. Tap across the spalled areas and listen. A solid "thud" means the concrete beneath is sound. A hollow "tick" means delamination has spread under the surface, even if it looks intact. Any area that sounds hollow needs to come out before you patch over it.
+Before you buy anything, spend ten minutes with a [cold chisel](https://www.amazon.com/s?k=cold+chisel+concrete&tag=contentportfo-20) and a hammer. Tap across the spalled areas and listen. A solid "thud" means the concrete beneath is sound. A hollow "tick" means delamination has spread under the surface, even if it looks intact. Any area that sounds hollow needs to come out before you patch over it.
 
 Chip away everything that's loose, soft, or crumbling until you're down to solid concrete. This is not optional. A patch applied over weakened concrete will pop off within one or two freeze-thaw cycles, and you'll be back to square one.
 
@@ -61,7 +61,7 @@ One common misconception: "more is better" with patching compounds. Applying a t
 
 Preparation takes longer than the actual patching. Budget at least half your total time for it.
 
-**1. Clear and clean the surface.** Remove all furniture, planters, and anything covering the slab. Sweep, then wash the entire patio with a pressure washer at 3,000 PSI or less (higher can damage sound concrete). If you see oil stains, treat them with a concrete degreaser before washing. Let the surface dry for 24 hours.
+**1. Clear and clean the surface.** Remove all furniture, planters, and anything covering the slab. Sweep, then wash the entire patio with a [pressure washer](https://www.amazon.com/s?k=pressure+washer+3000+psi&tag=contentportfo-20) at 3,000 PSI or less (higher can damage sound concrete). If you see oil stains, treat them with a concrete degreaser before washing. Let the surface dry for 24 hours.
 
 **2. Remove all failing material.** Use a cold chisel and 3-lb hammer (or an angle grinder with a diamond cup wheel for larger areas) to cut out every loose, flaking, or hollow-sounding section. The goal is to reach solid concrete on all sides. Undercut the edges slightly if you can, a slight backwards angle (not a feathered taper) gives the patch more mechanical grip.
 
@@ -75,7 +75,7 @@ Preparation takes longer than the actual patching. Budget at least half your tot
 
 **7. Cure it properly.** This is the step people always skip. Cover fresh repairs with plastic sheeting or damp burlap for at least 24 hours, ideally 72. Direct sun and low humidity pull moisture out of the repair before it gains strength. In temperatures below 50°F, don't apply most resurfacers at all, check the product's temperature range.
 
-**8. Seal when cured.** A penetrating concrete sealer (silane-siloxane type) applied after the repair cures will protect both the new material and the surrounding slab from future water intrusion. This is especially important in freeze-thaw climates. Plan to reapply every 3 to 5 years.
+**8. Seal when cured.** A [penetrating concrete sealer](https://www.amazon.com/s?k=silane+siloxane+concrete+sealer&tag=contentportfo-20) (silane-siloxane type) applied after the repair cures will protect both the new material and the surrounding slab from future water intrusion. This is especially important in freeze-thaw climates. Plan to reapply every 3 to 5 years.
 
 ## When to Stop and Call Someone
 

@@ -25,7 +25,7 @@ author_title: "Interior Projects"
 author_bio: "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-My stud finder died mid-project on a Saturday afternoon, and I'll be honest: it was the best thing that ever happened to my understanding of wall framing. I found that stud in about 90 seconds using nothing but my knuckle and a finish nail, and realized I'd been over-relying on a $30 gadget for years.
+My stud finder died mid-project on a Saturday afternoon, and I'll be honest: it was the best thing that ever happened to my understanding of wall framing. I found that stud in about 90 seconds using nothing but my knuckle and a [finish nail](https://www.amazon.com/s?k=finish+nails+2+inch&tag=contentportfo-20), and realized I'd been over-relying on a $30 gadget for years.
 
 Most people assume that without a stud finder, you're basically guessing. That's wrong. The low-tech methods actually teach you *why* studs are where they are, which makes you faster at this over time, not just luckier.
 
@@ -64,7 +64,7 @@ What surprised me: the knock test is significantly less reliable on 5/8-inch dry
 
 A rare earth magnet, specifically neodymium, is one of the best stud-finding tools you're not using. Not because it detects wood, but because it detects the drywall screws holding the drywall to the studs.
 
-A standard refrigerator magnet doesn't have nearly enough pull. You need something like the Magnogrip or just a small neodymium magnet from a hardware store, which you can get in a pack of 10 for around $8 at Home Depot. Some people tape the magnet to a piece of dental floss and swing it slowly across the wall, which sounds ridiculous but works beautifully because you feel the slight tug when it passes over a fastener.
+A standard refrigerator magnet doesn't have nearly enough pull. You need something like the Magnogrip or just a small [neodymium magnet](https://www.amazon.com/s?k=neodymium+magnet+strong+rare+earth&tag=contentportfo-20) from a hardware store, which you can get in a pack of 10 for around $8 at Home Depot. Some people tape the magnet to a piece of dental floss and swing it slowly across the wall, which sounds ridiculous but works beautifully because you feel the slight tug when it passes over a fastener.
 
 Here's what you're actually looking for: the drywall screws that the installer drove in every 12 to 16 inches along each stud. Find one screw on the stud, and you know exactly where the stud runs. Once you've found two screws in a vertical line, you've confirmed the stud's position and its exact center with more precision than most entry-level electronic stud finders.
 
@@ -74,7 +74,7 @@ This method works on drywall, not on plaster over wood lath. Worth knowing if yo
 
 Once you've identified a likely stud location using measurements and the knock test, confirm before you drive a 3-inch screw or a lag bolt into it. This is where the finish nail comes in.
 
-Take a 2-inch finish nail (the skinny ones, 16-gauge or smaller) and drive it into the wall at an angle where you think the stud is. The hole it leaves is tiny and easily patched with a dab of spackling. If the nail hits something solid at about 1/2 inch depth (through the drywall), you've got your stud. If it just keeps going without resistance until it pokes through the back, you're between studs.
+Take a 2-inch finish nail (the skinny ones, 16-gauge or smaller) and drive it into the wall at an angle where you think the stud is. The hole it leaves is tiny and easily patched with a dab of [spackling](https://www.amazon.com/s?k=spackling+paste+wall+repair&tag=contentportfo-20). If the nail hits something solid at about 1/2 inch depth (through the drywall), you've got your stud. If it just keeps going without resistance until it pokes through the back, you're between studs.
 
 Some people are squeamish about putting holes in their walls. I get it. But a tiny finish nail hole is invisible after one pass with a putty knife and takes about 10 seconds to fix. This is always better than discovering you missed the stud after you've driven a 3-inch screw into nothing and now need to patch a much bigger problem.
 

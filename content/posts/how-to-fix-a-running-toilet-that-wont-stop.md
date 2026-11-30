@@ -53,11 +53,11 @@ A fast field test: put a few drops of food coloring in the tank (not the bowl). 
 
 Shut off the water supply valve (the oval knob behind and below the toilet on the left side). Flush to drain the tank. The flapper is clipped onto two pegs on either side of the overflow tube and has a chain connecting it to the flush handle arm.
 
-Unhook the chain from the arm, slide the flapper off the pegs, and take it to the hardware store. This sounds fussy but it matters: flappers are not universal. Kohler, American Standard, Toto, and generic builder-grade toilets all have slightly different seat geometries. Fluidmaster's 501B is a good generic replacement for most American Standard and generic toilets (around $5 to $8). Korky makes toilet-specific flappers that match better if you know your brand, and their 100BP is a decent universal option.
+Unhook the chain from the arm, slide the flapper off the pegs, and take it to the hardware store. This sounds fussy but it matters: flappers are not universal. Kohler, American Standard, Toto, and generic builder-grade toilets all have slightly different seat geometries. [Fluidmaster's 501B](https://www.amazon.com/s?k=fluidmaster+501b+toilet+flapper&tag=contentportfo-20) is a good generic replacement for most American Standard and generic toilets (around $5 to $8). Korky makes toilet-specific flappers that match better if you know your brand, and their 100BP is a decent universal option.
 
 When you install the new flapper, make sure the chain has about half an inch of slack. Too tight and it'll hold the flapper open; too loose and it'll get sucked under the flapper during the flush. I see the "too much chain slack" mistake constantly on DIY replacements that still run after the fix.
 
-**Scenario → Action → Result:** Homeowner in Phoenix reported running toilet for three months before calling me. Tank inspection showed original flapper from 2009, warped and coated with hard water calcium deposits. Replaced with Korky 100BP ($7), adjusted chain slack. Water bill dropped from $94 to $71 the next month. Total repair time: 22 minutes.
+**Scenario → Action → Result:** Homeowner in Phoenix reported running toilet for three months before calling me. Tank inspection showed original flapper from 2009, warped and coated with hard water calcium deposits. Replaced with [Korky 100BP](https://www.amazon.com/s?k=korky+100bp+universal+toilet+flapper&tag=contentportfo-20) ($7), adjusted chain slack. Water bill dropped from $94 to $71 the next month. Total repair time: 22 minutes.
 
 ## The Float: Adjusting Water Level
 
@@ -65,7 +65,7 @@ If water is running into the overflow tube, the tank is overfilling. The fix is 
 
 The correct water level is about an inch below the top of the overflow tube. Mark it with a pencil or just remember the measurement.
 
-On newer toilets with a vertical fill valve (Fluidmaster 400A style is the most common), there's a screw on the top of the valve or a clip on the float cup you pinch and slide down. Counterclockwise on the screw lowers the float. Turn the water back on, let the tank fill, and check. Adjust until it stops an inch below the overflow tube.
+On newer toilets with a vertical fill valve ([Fluidmaster 400A](https://www.amazon.com/s?k=fluidmaster+400a+fill+valve&tag=contentportfo-20) style is the most common), there's a screw on the top of the valve or a clip on the float cup you pinch and slide down. Counterclockwise on the screw lowers the float. Turn the water back on, let the tank fill, and check. Adjust until it stops an inch below the overflow tube.
 
 On old-school ball float systems, you bend the float arm downward slightly, or there's an adjustment screw near the valve pivot. The goal is the same.
 

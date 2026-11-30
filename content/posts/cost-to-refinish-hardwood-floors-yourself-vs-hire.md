@@ -33,7 +33,7 @@ I'm not saying the contractor ripped her off. Labor costs in many metro markets 
 
 That gap is why people keep asking me about this.
 
-Let me give you the real numbers, the real risks, and a clear answer on who should actually be renting a drum sander versus who should be calling a pro.
+Let me give you the real numbers, the real risks, and a clear answer on who should actually be renting a [drum sander](https://www.amazon.com/s?k=drum+sander+rental&tag=contentportfo-20) versus who should be calling a pro.
 
 ## What Things Actually Cost (As of July 2026)
 
@@ -49,7 +49,7 @@ Let me give you the real numbers, the real risks, and a clear answer on who shou
 
 I'll start with the DIY side because that's where most people underestimate.
 
-**Equipment rental:** A drum sander from Home Depot or a local rental house runs about $65 to $85 per day. You'll also need an edge sander (another $45 to $60/day) because the drum sander can't get within 4 inches of the walls. Add a random orbital buffer for the final passes: roughly $35 to $45/day. Figure on renting for 2 to 3 days minimum if you're new to this, because you will make mistakes on day one. Budget $350 to $450 total for equipment.
+**Equipment rental:** A drum sander from Home Depot or a local rental house runs about $65 to $85 per day. You'll also need an [edge sander](https://www.amazon.com/s?k=edge+sander+rental&tag=contentportfo-20) (another $45 to $60/day) because the drum sander can't get within 4 inches of the walls. Add a [random orbital buffer](https://www.amazon.com/s?k=random+orbital+buffer&tag=contentportfo-20) for the final passes: roughly $35 to $45/day. Figure on renting for 2 to 3 days minimum if you're new to this, because you will make mistakes on day one. Budget $350 to $450 total for equipment.
 
 **Sandpaper:** This is where people get blindsided. For 500 square feet, you might go through 15 to 20 sheets of drum paper across multiple grits (36, 60, 80, and 100 grit), plus edge sanding discs. Budget $80 to $150.
 

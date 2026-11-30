@@ -50,7 +50,7 @@ That physical reality should drive your tool choice. You don't need power. You d
 
 ## The Actual Best Options, Ranked
 
-**1. Husky 1/4-inch, 15-foot hand spinner, around $25 at Home Depot**
+**1. [Husky 1/4-inch, 15-foot hand spinner](https://www.amazon.com/s?k=husky+1%2F4+inch+15+foot+hand+spinner&tag=contentportfo-20), around $25 at Home Depot**
 
 A small drum-style manual snake with a pistol grip and hand crank works well for bathroom sinks. Fifteen feet of 1/4-inch cable is overkill for a bathroom sink, but it means you'll never run out of reach. The head is a small auger tip that drills into clogs and lets you pull them back rather than pushing them deeper.
 
@@ -60,7 +60,7 @@ The Husky won't win any design awards. It works. It's easy to clean. At $25, you
 
 Nearly identical in function to the Husky. The RIDGID feels slightly more solid in the hand, the drum locks more securely, and RIDGID's cable holds its shape better after repeated use. If Home Depot is out of Husky, grab this without hesitation. For a bathroom sink, there's no meaningful difference in results.
 
-**3. FlexiSnake Drain Weasel, around $10 for a 3-pack**
+**3. [FlexiSnake Drain Weasel](https://www.amazon.com/s?k=flexisnake+drain+weasel&tag=contentportfo-20), around $10 for a 3-pack**
 
 An 18-inch flexible plastic stick covered in micro-hooks that grab hair on contact. No drum. No crank. No mechanical parts to break. You twist it in, twist it out, throw it away.
 
@@ -96,7 +96,7 @@ The P-trap itself is blocked with hardened scale or a foreign object (a cap, a t
 
 Multiple drains in the house are slow at the same time. That's a main line issue. No bathroom snake fixes that. Call a plumber.
 
-You've snaked it, it cleared, and it came back within a week. This pattern usually means either hair is accumulating unusually fast (a $5 TubShroom drain catcher solves this going forward) or the pipe slope is off and water isn't self-clearing the drain fully after each use. The second cause needs a professional eye.
+You've snaked it, it cleared, and it came back within a week. This pattern usually means either hair is accumulating unusually fast (a $5 [TubShroom drain catcher](https://www.amazon.com/s?k=tubshroom+drain+catcher&tag=contentportfo-20) solves this going forward) or the pipe slope is off and water isn't self-clearing the drain fully after each use. The second cause needs a professional eye.
 
 ## What This Costs vs. Calling a Plumber
 

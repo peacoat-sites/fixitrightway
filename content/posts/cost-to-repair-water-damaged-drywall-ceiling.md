@@ -58,13 +58,13 @@ Prices below reflect national averages as of July 2026. Regional variation is re
 
 The gap between DIY and pro costs is widest on the cosmetic end, where you're mostly paying for someone's time. It narrows significantly on bigger jobs, where material costs dominate and the skills required to texture-match an existing ceiling correctly are genuinely hard to replicate without practice.
 
-Texture matching is where most DIY ceiling repairs fall apart. Spraying orange peel or knockdown texture to match a 20-year-old existing pattern requires an airless sprayer, the right material viscosity, and some feel for the gun. For example, attempting to match a stomped texture ceiling without practice often results in a new section that looks like a completely different planet. Redoing the entire ceiling becomes necessary. Expensive lesson.
+Texture matching is where most DIY ceiling repairs fall apart. Spraying orange peel or knockdown texture to match a 20-year-old existing pattern requires an [airless sprayer](https://www.amazon.com/s?k=airless+paint+sprayer&tag=contentportfo-20), the right material viscosity, and some feel for the gun. For example, attempting to match a stomped texture ceiling without practice often results in a new section that looks like a completely different planet. Redoing the entire ceiling becomes necessary. Expensive lesson.
 
 ## The DIY Decision
 
 Here's my honest breakdown of what homeowners can realistically handle:
 
-**Do it yourself if:** the damage is cosmetic only (stained but solid), or you have a clean rectangular patch area under about 4 square feet, and the ceiling texture is a simple skip-trowel or flat finish. These repairs are genuinely learnable in an afternoon. Buy Zinsser BIN shellac-based primer (not latex, shellac specifically) to seal the stain before painting, or it'll bleed through your fresh coat within a year. A can runs about $18.
+**Do it yourself if:** the damage is cosmetic only (stained but solid), or you have a clean rectangular patch area under about 4 square feet, and the ceiling texture is a simple skip-trowel or flat finish. These repairs are genuinely learnable in an afternoon. Buy [Zinsser BIN shellac-based primer](https://www.amazon.com/s?k=zinsser+bin+shellac+primer&tag=contentportfo-20) (not latex, shellac specifically) to seal the stain before painting, or it'll bleed through your fresh coat within a year. A can runs about $18.
 
 **Call a pro if:** the damaged area is larger than a ceiling tile (roughly 2x2 feet) and doesn't have clean edges for patching, the texture is a complex or aged knockdown pattern, you found any mold on the drywall paper or the framing above, or the drywall feels soft beyond just the discolored area. Also call a pro if you have a popcorn (acoustic) ceiling installed before 1980. Pre-1980 popcorn texture has a non-trivial chance of containing asbestos. Disturbing that without testing first is not a DIY call.
 
@@ -74,7 +74,7 @@ For example, consider a homeowner dealing with a leak from a second-floor bathro
 
 This is where people get the most confused and, frankly, where some contractors will take advantage of you.
 
-A small amount of surface mold on drywall paper is common after any water intrusion. If it's a localized spot, the drywall gets removed and replaced, the framing gets treated with a biocide like Concrobium or a diluted borax solution, and you're done. That's not a $3,000 remediation project.
+A small amount of surface mold on drywall paper is common after any water intrusion. If it's a localized spot, the drywall gets removed and replaced, the framing gets treated with a biocide like [Concrobium](https://www.amazon.com/s?k=concrobium+mold+treatment&tag=contentportfo-20) or a diluted borax solution, and you're done. That's not a $3,000 remediation project.
 
 What escalates cost is mold inside wall cavities, in insulation, or spreading across multiple ceiling bays. Insulation holds moisture and can sustain mold growth long after the visible surface looks dry. If you open up the ceiling and find fuzzy growth on the insulation batts above the drywall, replace that insulation. Don't try to dry it out and reuse it.
 

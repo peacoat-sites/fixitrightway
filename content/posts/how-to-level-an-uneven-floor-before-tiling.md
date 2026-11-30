@@ -34,15 +34,15 @@ Taking the time to properly level your floor protects your investment and ensure
 
 Gather everything before you start. Nothing's worse than mixing compound and then realizing you left the gauge rake at the store.
 
-  * Long straightedge or level (at least 6-10 feet)
+  * [Long straightedge or level](https://www.amazon.com/s?k=long+straightedge+level+10+feet&tag=contentportfo-20) (at least 6-10 feet)
   * Tape measure and pencil
   * Floor scraper or wide putty knife
   * Shop vacuum or broom
-  * Self-leveling compound (also called floor leveler or floor underlayment)
+  * [Self-leveling compound](https://www.amazon.com/s?k=self-leveling+floor+compound&tag=contentportfo-20) (also called floor leveler or floor underlayment)
   * Primer/bonding agent (check your leveler brand's recommendation)
   * Mixing drill and paddle attachment
   * Large bucket
-  * Gauge rake or smoother
+  * [Gauge rake or smoother](https://www.amazon.com/s?k=gauge+rake+floor+smoother&tag=contentportfo-20)
   * Rubber gloves and safety glasses
   * Foam backer rod or perimeter tape (for edges)
   * Patching compound or floor patch (for high spots and cracks)

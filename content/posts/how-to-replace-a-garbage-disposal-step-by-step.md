@@ -47,7 +47,7 @@ Motor size matters more than people admit. A 1/2 HP disposal (like the Badger 5,
 
 ## Tools and Materials
 
-You don't need much. A bucket, channel-lock pliers, a flathead screwdriver, and the wrench that comes in the box with your new disposal. InSinkErator includes a small hex wrench for the bottom access port, keep it. You'll also want plumber's putty (not caulk, putty) for the flange seal, and some electrical tape or wire nuts if your old disposal was hardwired rather than plugged in.
+You don't need much. A bucket, [channel-lock pliers](https://www.amazon.com/s?k=channel+lock+pliers&tag=contentportfo-20), a flathead screwdriver, and the wrench that comes in the box with your new disposal. InSinkErator includes a small hex wrench for the bottom access port, keep it. You'll also want [plumber's putty](https://www.amazon.com/s?k=plumber%27s+putty&tag=contentportfo-20) (not caulk, putty) for the flange seal, and some electrical tape or wire nuts if your old disposal was hardwired rather than plugged in.
 
 Turn off the circuit at the breaker before you touch anything. Don't trust the wall switch.
 
@@ -57,7 +57,7 @@ This is where most first-timers get surprised. A full-size disposal weighs 15-20
 
 Disconnect the drain line from the disposal first, that's the pipe running to your P-trap. There's usually a slip nut you can hand-loosen, maybe with channel-locks if it's stuck. If your dishwasher drains into the disposal (most do), disconnect that line too. It's a small rubber hose clamped to a port on the side of the disposal housing.
 
-Now unplug it. If it's hardwired, go back to the breaker box, confirm the power is off with a non-contact voltage tester (a $15 Klein or Fluke at any hardware store), and disconnect the wires.
+Now unplug it. If it's hardwired, go back to the breaker box, confirm the power is off with a [non-contact voltage tester](https://www.amazon.com/s?k=non-contact+voltage+tester&tag=contentportfo-20) (a $15 Klein or Fluke at any hardware store), and disconnect the wires.
 
 To unmount the disposal from the sink flange, look at the bottom of the unit where it meets the mounting ring. You'll see three mounting tabs. Stick your flathead screwdriver into one of the notches and rotate counterclockwise. The whole unit drops. This is when it gets heavy fast, so have a grip on it.
 

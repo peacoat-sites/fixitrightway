@@ -35,9 +35,9 @@ Cracked or peeling caulk lets water sneak behind walls and under flooring. Over 
 
 Gather everything before you start so you're not running back and forth to the hardware store. The right tools make this job infinitely easier on your hands and your patience.
 
-  * Utility knife or caulk removal tool (a plastic scraper is gentler on surfaces)
-  * Needle-nose pliers (helpful for pulling away stubborn strips)
-  * Commercial caulk remover solution (such as 3M Caulk Remover or similar)
+  * [Utility knife](https://www.amazon.com/s?k=utility+knife&tag=contentportfo-20) or caulk removal tool (a plastic scraper is gentler on surfaces)
+  * [Needle-nose pliers](https://www.amazon.com/s?k=needle-nose+pliers&tag=contentportfo-20) (helpful for pulling away stubborn strips)
+  * [Commercial caulk remover](https://www.amazon.com/s?k=commercial+caulk+remover+gel&tag=contentportfo-20) solution (such as 3M Caulk Remover or similar)
   * Rubbing alcohol or white vinegar
   * Clean rags or paper towels
   * Old toothbrush or stiff-bristle brush

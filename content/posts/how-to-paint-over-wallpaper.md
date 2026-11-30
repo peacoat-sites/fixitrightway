@@ -42,11 +42,11 @@ Here's the contrarian part: sometimes painting over wallpaper is actually the sm
 
 Get this stuff before you start, or you'll be making three trips to Home Depot:
 
-* Oil-based primer (shellac or alkyd-based)
-* Interior latex paint in whatever color you want
+* [Oil-based primer](https://www.amazon.com/s?k=oil+based+primer+shellac+alkyd&tag=contentportfo-20) (shellac or alkyd-based)
+* [Interior latex paint](https://www.amazon.com/s?k=interior+latex+paint+satin+eggshell&tag=contentportfo-20) in whatever color you want
 * Seam repair adhesive or wallpaper glue
 * Putty knife or wallpaper scraper
-* Spackling compound or joint compound
+* [Spackling compound](https://www.amazon.com/s?k=spackling+compound&tag=contentportfo-20) or joint compound
 * Sandpaper (120-grit and 220-grit)
 * Paint rollers (3/8-inch nap for smooth walls)
 * Angled paintbrush (2.5-inch)

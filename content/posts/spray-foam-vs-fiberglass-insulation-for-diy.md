@@ -35,11 +35,11 @@ Fiberglass batt insulation (the pink Owens Corning or Johns Manville rolls) is s
 
 Spray foam comes in two versions. Open-cell expands dramatically, stays spongy, R-3.7 per inch. Closed-cell is denser, harder, R-6 to R-7 per inch, and acts as a vapor barrier. They're genuinely different products. Anyone telling you to just "pick spray foam" without specifying which type is guessing.
 
-There's also spray foam in a can. Great Stuff Pro or Froth-Pak kits are DIY-accessible and useful for air sealing gaps, penetrations, rim joists. This is separate from professional two-part systems that need expensive rented equipment.
+There's also spray foam in a can. [Great Stuff Pro](https://www.amazon.com/s?k=great+stuff+pro+spray+foam&tag=contentportfo-20) or Froth-Pak kits are DIY-accessible and useful for air sealing gaps, penetrations, rim joists. This is separate from professional two-part systems that need expensive rented equipment.
 
 ## The Case for Fiberglass: Where It Actually Wins
 
-R-38 fiberglass batts for a 1,200-square-foot [attic floor](/how-to-insulate-an-attic-yourself-to-save-energy/) runs roughly $600 to $900 in materials at Home Depot or Menards. Add a respirator, safety glasses, gloves, and disposable coveralls. That's another $40. You're done.
+[R-38 fiberglass batts](https://www.amazon.com/s?k=r-38+fiberglass+batts+insulation&tag=contentportfo-20) for a 1,200-square-foot [attic floor](/how-to-insulate-an-attic-yourself-to-save-energy/) runs roughly $600 to $900 in materials at Home Depot or Menards. Add a respirator, safety glasses, gloves, and disposable coveralls. That's another $40. You're done.
 
 For attic floors, fiberglass is hard to beat on cost. You're adding thermal resistance. It handles that fine. Same for interior partition walls where moisture isn't a concern and you want sound control.
 
@@ -51,7 +51,7 @@ Fiberglass doesn't air seal. It's porous. Air moves through freely. If your hous
 
 Closed-cell spray foam at 2 inches gives R-13 plus an air and vapor barrier. Fiberglass gives R-13 with neither. That's the comparison that matters for crawl spaces, rim joists, anywhere moisture intrusion is real.
 
-Rim joists are my top call for a small DIY spray foam project. The rim joist is that band of framing on top of your foundation wall supporting the floor. It's freezing cold, full of gaps and cracks, directly responsible for cold floors in basements and crawl spaces. A Froth-Pak 620 kit (around $350 at building supply stores) covers a typical ranch rim joist. You spray 2 to 3 inches of closed-cell, it cures in minutes, and you've built a real air and thermal barrier. One of the highest-impact DIY insulation projects out there.
+Rim joists are my top call for a small DIY spray foam project. The rim joist is that band of framing on top of your foundation wall supporting the floor. It's freezing cold, full of gaps and cracks, directly responsible for cold floors in basements and crawl spaces. A [Froth-Pak 620 kit](https://www.amazon.com/s?k=froth-pak+620+spray+foam+kit&tag=contentportfo-20) (around $350 at building supply stores) covers a typical ranch rim joist. You spray 2 to 3 inches of closed-cell, it cures in minutes, and you've built a real air and thermal barrier. One of the highest-impact DIY insulation projects out there.
 
 Cathedral ceilings and unvented roof assemblies are where closed-cell spray foam has no DIY alternative. You need specific R-values in specific ratios (often half the total R-value in foam closest to the roof deck), and it requires professional equipment and training. Don't try a full roof assembly with DIY kits. Get three contractor quotes. Budget $1.50 to $3.50 per board foot, installed.
 

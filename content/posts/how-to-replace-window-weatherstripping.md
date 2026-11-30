@@ -51,11 +51,11 @@ Before you head to the hardware store, it helps to know which type of weatherstr
 
 Here are the most common options you'll find:
 
-* **Foam tape:** Inexpensive and easy to apply, great for irregular gaps. Best for windows that aren't opened and closed frequently.
-* **V-strip (tension seal):** A durable plastic or metal strip shaped like a "V" that springs open to fill gaps. Excellent for the sides of sliding or double-hung windows.
+* **[Foam tape](https://www.amazon.com/s?k=foam+weatherstripping+tape+windows&tag=contentportfo-20):** Inexpensive and easy to apply, great for irregular gaps. Best for windows that aren't opened and closed frequently.
+* **[V-strip](https://www.amazon.com/s?k=v-strip+tension+seal+weatherstripping&tag=contentportfo-20) (tension seal):** A durable plastic or metal strip shaped like a "V" that springs open to fill gaps. Excellent for the sides of sliding or double-hung windows.
 * **Door and window seal strips:** Rubber or silicone strips with a self-adhesive backing. Long-lasting and flexible, even in extreme temperatures.
 * **Felt strips:** An older, budget-friendly option that is less durable but easy to work with.
-* **Tubular rubber or vinyl:** A hollow tube shape that compresses when the window closes, forming a tight seal. Great for the top and bottom of window sashes.
+* **[Tubular rubber or vinyl](https://www.amazon.com/s?k=tubular+rubber+vinyl+weatherstripping&tag=contentportfo-20):** A hollow tube shape that compresses when the window closes, forming a tight seal. Great for the top and bottom of window sashes.
 
 For most home window projects, a combination of V-strip for the sides and foam or rubber seal for the top and bottom works extremely well.
 

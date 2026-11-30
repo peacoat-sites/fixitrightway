@@ -51,13 +51,13 @@ One detail that rarely makes it into online guides: run your finger along the cr
 
 ## The Products That Actually Work (And the Ones That Don't)
 
-A common mistake is using hydraulic cement to fill an active seeping crack. The water finds a path around the patch within months. Hydraulic cement stops active gushing water temporarily, but it doesn't bond well to wet concrete and it's not flexible. For a static, dry crack it's fine as a filler. For a leaking crack, you need something that bonds to damp surfaces and moves with the concrete.
+A common mistake is using hydraulic cement to fill an active seeping crack. The water finds a path around the patch within months. [Hydraulic cement](https://www.amazon.com/s?k=hydraulic+cement+quikrete&tag=contentportfo-20) stops active gushing water temporarily, but it doesn't bond well to wet concrete and it's not flexible. For a static, dry crack it's fine as a filler. For a leaking crack, you need something that bonds to damp surfaces and moves with the concrete.
 
 There are three products you'll actually be choosing between:
 
-**Polyurethane foam injection** is the gold standard for active water leaks. It expands on contact with water (some formulas expand 20 to 30 times their volume), fills every void in the crack, and stays flexible. It does not restore structural strength. Sika's Injection-201 and Simpson Strong-Tie's ET-HP are both widely used products for this application. Expect to pay $80–$130 for a DIY kit that covers a crack up to about 8 feet.
+**[Polyurethane foam injection](https://www.amazon.com/s?k=polyurethane+foam+injection+kit&tag=contentportfo-20)** is the gold standard for active water leaks. It expands on contact with water (some formulas expand 20 to 30 times their volume), fills every void in the crack, and stays flexible. It does not restore structural strength. Sika's Injection-201 and Simpson Strong-Tie's ET-HP are both widely used products for this application. Expect to pay $80–$130 for a DIY kit that covers a crack up to about 8 feet.
 
-**Epoxy injection** bonds the two sides of a crack together under pressure and, once cured, is actually stronger than the surrounding concrete. It's the right call for dry, dormant cracks where you want to restore structural integrity. It does not work in actively wet conditions. United States Concrete Repair's Epoxy Injection System and Rhino Carbon Fiber's crack repair kits are solid options. These kits run $90–$150.
+**[Epoxy injection](https://www.amazon.com/s?k=epoxy+injection+crack+repair+kit&tag=contentportfo-20)** bonds the two sides of a crack together under pressure and, once cured, is actually stronger than the surrounding concrete. It's the right call for dry, dormant cracks where you want to restore structural integrity. It does not work in actively wet conditions. United States Concrete Repair's Epoxy Injection System and Rhino Carbon Fiber's crack repair kits are solid options. These kits run $90–$150.
 
 **Hydraulic cement** (Quikrete makes the most common version) is a fast-setting patching material for temporarily stopping active water flow before a more permanent repair. Think of it as buying yourself time.
 

@@ -24,7 +24,7 @@ author_bio: "Dana Morrison is the byline used at Fix It Right Way for articles o
 
 Most DIY projects fail because people underestimate either **tool costs** or **timeline**.
 
-You budget 300 for a tile backsplash. Forgot to budget the wet saw rental (+50). Thought it would take a weekend. It took three.
+You budget 300 for a tile backsplash. Forgot to budget the [wet saw](https://www.amazon.com/s?k=wet+saw+rental&tag=contentportfo-20) rental (+50). Thought it would take a weekend. It took three.
 
 This guide shows real tool costs and realistic timelines for the 9 most common home projects. So you can plan ahead.
 
@@ -46,9 +46,9 @@ Low projects are always worth doing yourself.
 
 ## Tool Strategy
 
-Buy hand tools. Rent specialty tools. Power tools depend on frequency.
+Buy [hand tools](https://www.amazon.com/s?k=hand+tools+set&tag=contentportfo-20). Rent specialty tools. Power tools depend on frequency.
 
-A basic power drill ($100) pays for itself after 2-3 projects. A [circular saw? Rent unless](/how-2026-tariffs-are-changing-the-math-on-summer-diy-projects/) you are a regular builder.
+A [basic power drill](https://www.amazon.com/s?k=basic+power+drill+100&tag=contentportfo-20) ($100) pays for itself after 2-3 projects. A [circular saw? Rent unless](/how-2026-tariffs-are-changing-the-math-on-summer-diy-projects/) you are a regular builder.
 
 ## Sources
 

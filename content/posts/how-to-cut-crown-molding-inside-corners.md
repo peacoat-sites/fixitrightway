@@ -41,7 +41,7 @@ There are two ways to cut an inside corner in crown molding: the coped joint and
 | Standard Crown | - | - | 38° | Most residential applications |
 | Specialty Crown Profiles | - | - | 45° | Custom or ornate designs |
 
-Here's what most people don't realize: walls are almost never perfectly square. A corner that reads 90 degrees on your framing square might actually be 88 or 93 degrees once drywall and paint are layered on. Crown molding is also a compound shape, meaning it sits at two angles simultaneously (the spring angle against the wall and the spring angle against the ceiling). That compounding geometry is why even a small error in your setup gets multiplied into a visible gap.
+Here's what most people don't realize: walls are almost never perfectly square. A corner that reads 90 degrees on your [framing square](https://www.amazon.com/s?k=framing+square&tag=contentportfo-20) might actually be 88 or 93 degrees once drywall and paint are layered on. Crown molding is also a compound shape, meaning it sits at two angles simultaneously (the spring angle against the wall and the spring angle against the ceiling). That compounding geometry is why even a small error in your setup gets multiplied into a visible gap.
 
 Inside corners are where mistakes get expensive. A single bad cope on a quality 3.5-inch paint-grade colonial crown can mean buying another 16-foot stick. That's an expensive mistake on a material that's roughly $3.50 to $5.00 per linear foot for paint-grade MDF, or $7 to $12 per linear foot for solid poplar.
 
@@ -63,7 +63,7 @@ Here's how it works: one piece of molding runs straight into the corner and butt
 
 2. On your second piece, start with a 45-degree inside miter cut on the end that will meet the corner. This reveals the profile of the molding on the face.
 
-3. Take that mitered end to your coping saw. You'll follow the profile line (the dark shadow line created by the miter cut) with your coping saw, cutting at roughly a 5-degree back bevel. That back bevel is important: it means the front face edge makes contact while the back is slightly relieved, so it seats cleanly against the first piece.
+3. Take that mitered end to your [coping saw](https://www.amazon.com/s?k=coping+saw&tag=contentportfo-20). You'll follow the profile line (the dark shadow line created by the miter cut) with your coping saw, cutting at roughly a 5-degree back bevel. That back bevel is important: it means the front face edge makes contact while the back is slightly relieved, so it seats cleanly against the first piece.
 
 4. Test fit it. You'll almost certainly need to refine it with a rasp, a half-round file, or 80-grit sandpaper wrapped around a dowel for any curved sections. Don't skip this step.
 
@@ -83,7 +83,7 @@ That said, there are situations where it makes sense. If you're working with ver
 
 For a 90-degree corner with a standard 38-degree spring angle crown, your miter saw settings are: 31.6 degrees miter, 33.9 degrees bevel. Round those to 31.5 and 34 for practical purposes. If you're working flat on the saw table rather than nesting the crown against the fence at its spring angle, these numbers matter.
 
-For a corner that's not 90 degrees, you'll need to measure the actual corner angle with a digital angle finder (the Bosch DAF220 runs about $35 and is worth every dollar), then halve that angle and calculate from there. There are free compound miter calculators online that handle this math instantly.
+For a corner that's not 90 degrees, you'll need to measure the actual corner angle with a [digital angle finder](https://www.amazon.com/s?k=digital+angle+finder&tag=contentportfo-20) (the Bosch DAF220 runs about $35 and is worth every dollar), then halve that angle and calculate from there. There are free compound miter calculators online that handle this math instantly.
 
 The compound miter fails more often than it succeeds in older homes. Walls move and corners drift. Coping tolerates these shifts; mitering does not.
 

@@ -77,7 +77,7 @@ I'll walk you through compression and cartridge repairs, since those cover the v
 
 ### Fixing a Compression Faucet (The Classic Drip)
 
-**What you'll need:** Adjustable wrench, Phillips and flathead screwdrivers, replacement washers and O-rings (get an assorted pack for $6-8), plumber's grease, and possibly a seat wrench if the valve seat is damaged.
+**What you'll need:** [Adjustable wrench](https://www.amazon.com/s?k=adjustable+wrench&tag=contentportfo-20), Phillips and flathead screwdrivers, [replacement washers and O-rings](https://www.amazon.com/s?k=faucet+washer+o-ring+assortment+pack&tag=contentportfo-20) (get an assorted pack for $6-8), [plumber's grease](https://www.amazon.com/s?k=plumber%27s+grease&tag=contentportfo-20), and possibly a seat wrench if the valve seat is damaged.
 
 1. **Shut off the water supply.** There are shut-off valves under the sink, one for hot and one for cold. Turn them clockwise until they stop. Then open the faucet to release pressure and drain any remaining water.
 2. **Remove the handle.** Pry off the decorative cap on top of the handle with a flathead screwdriver. Underneath you'll find a screw, usually Phillips head. Remove it and pull the handle straight up.

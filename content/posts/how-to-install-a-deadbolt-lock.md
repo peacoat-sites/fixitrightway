@@ -45,9 +45,9 @@ Gather everything in one place before you start. Running back and forth to the g
 
 Here's what you'll need for a standard deadbolt installation:
 
-* **Deadbolt lock kit** (includes lock, strike plate, and screws)
-* **Power drill** or hand drill
-* **Hole saw kit**, typically 2⅛-inch for the main bore and 1-inch for the edge bore
+* **[Deadbolt lock kit](https://www.amazon.com/s?k=deadbolt+lock+kit+installation&tag=contentportfo-20)** (includes lock, strike plate, and screws)
+* **[Power drill](https://www.amazon.com/s?k=power+drill+cordless&tag=contentportfo-20)** or hand drill
+* **[Hole saw kit](https://www.amazon.com/s?k=hole+saw+kit+door+installation&tag=contentportfo-20)**, typically 2⅛-inch for the main bore and 1-inch for the edge bore
 * **Chisel and hammer**
 * **Tape measure**
 * **Pencil or marker**

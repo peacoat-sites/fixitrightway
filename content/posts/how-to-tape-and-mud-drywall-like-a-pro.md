@@ -29,15 +29,15 @@ This process is forgiving. Beginners routinely nail it by taking their time betw
 
 Drywall taping and mudding covers the seams between panels, fills screw holes, and creates a smooth, paint-ready surface. Skip this step and your walls look unfinished no matter how good your paint job is.
 
-The tape reinforces seams so they don't crack over time. Joint compound (called "mud") fills gaps and creates a seamless surface. Together, they transform rough drywall into a finished wall.
+The tape reinforces seams so they don't crack over time. [Joint compound](https://www.amazon.com/s?k=joint+compound+drywall+mud&tag=contentportfo-20) (called "mud") fills gaps and creates a seamless surface. Together, they transform rough drywall into a finished wall.
 
 ## Tools and Materials You'll Need
 
 Gather everything before you start so you're not running to the hardware store mid-project. The right tools make a real difference.
 
 * **Joint compound (mud)**, pre-mixed or powdered (pre-mixed is easier if you're just starting)
-* **Drywall tape**, paper tape or fiberglass mesh tape
-* **6-inch drywall knife**, for detail work and first coats
+* **[Drywall tape](https://www.amazon.com/s?k=drywall+tape+paper+mesh&tag=contentportfo-20)**, paper tape or fiberglass mesh tape
+* **6-inch [drywall knife](https://www.amazon.com/s?k=drywall+knife+6+inch+10+inch&tag=contentportfo-20)**, for detail work and first coats
 * **10- to 12-inch drywall knife**, for wider, smoother finish coats
 * **Corner bead**, for outside corners
 * **Mud pan or hawk**, to hold your compound while working

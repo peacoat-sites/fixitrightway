@@ -63,7 +63,7 @@ Get a sample of the existing texture if you can. Some people think this is cheat
 
 You can't spray decent texture onto a bad substrate. If your drywall patch is mudded and sanded, it needs to be clean and it needs to be primed. Dust on the surface changes how texture sticks. No primer means the spray-on texture soaks into the mud unevenly, which changes the look.
 
-Prime with a good primer-sealer (Kilz 2 is the standard; I still use it on most jobs). Let it dry completely. Sand the primer coat lightly with 220-grit if it's shiny. You want tooth, not smoothness.
+Prime with a good [primer-sealer](https://www.amazon.com/s?k=kilz+2+primer+sealer+drywall&tag=contentportfo-20) (Kilz 2 is the standard; I still use it on most jobs). Let it dry completely. Sand the primer coat lightly with [220-grit](https://www.amazon.com/s?k=220+grit+sandpaper+drywall&tag=contentportfo-20) if it's shiny. You want tooth, not smoothness.
 
 The size of the patch matters for strategy too. A small patch on a wall gets one approach. A large area gets a different one.
 
@@ -77,7 +77,7 @@ This is where a lot of DIYers go wrong. They rent or buy whatever equipment is a
 
 The drywall texture that comes in a can is one thing. It's premixed, consistent, and usually designed to spray through lightweight hopper guns (the kind with a small compressor attachment). This works fine for small patches and is the cheapest way to start.
 
-The texture that comes in a 5-gallon bucket is usually a different product. It's thicker, requires more air pressure, and often works better with a proper hopper gun or a texture rig (basically a paint sprayer designed specifically for this). A standard paint sprayer will clog. Trust me on this.
+The texture that comes in a 5-gallon bucket is usually a different product. It's thicker, requires more air pressure, and often works better with a proper [hopper gun](https://www.amazon.com/s?k=drywall+texture+hopper+gun+sprayer&tag=contentportfo-20) or a texture rig (basically a paint sprayer designed specifically for this). A standard paint sprayer will clog. Trust me on this.
 
 Currently, as of July 2026, a good hopper gun costs between $25 and $60. A decent portable drywall texture rig costs $150 to $400. If you're doing one small patch, the hopper gun. If you're doing multiple rooms or larger areas, rent a rig from a home center for around $20 to $30 per day. Over the course of a weekend, it's cheaper than buying the equipment and you don't store it in your garage for ten years.
 

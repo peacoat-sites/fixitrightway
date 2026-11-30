@@ -70,7 +70,7 @@ Cartridge replacement doesn't require touching the wall at all, assuming your va
 
 **Step 4:** Brand matters here. Moen, Delta, Kohler, and American Standard all have completely different cartridges that don't interchange. Look for a manufacturer name stamped on the trim or valve body. Write down your model number if you can see it.
 
-**Step 5:** Moen cartridges pull straight out (after removing a retaining clip) and can usually be extracted with a Moen cartridge puller, about $8 at any hardware store. Delta ball valves have a whole separate set of internals including springs, seats, and a ball. Kohler pressure-balance cartridges come out similar to Moen but have their own retaining system. Don't guess, look up your specific model on the manufacturer's website or call their support line. Moen's is actually excellent and free.
+**Step 5:** Moen cartridges pull straight out (after removing a retaining clip) and can usually be extracted with a [Moen cartridge puller](https://www.amazon.com/s?k=moen+cartridge+puller+tool&tag=contentportfo-20), about $8 at any hardware store. Delta ball valves have a whole separate set of internals including springs, seats, and a ball. Kohler pressure-balance cartridges come out similar to Moen but have their own retaining system. Don't guess, look up your specific model on the manufacturer's website or call their support line. Moen's is actually excellent and free.
 
 **Step 6:** Bring the old cartridge to the hardware store, or order the replacement by model number. Moen replacement cartridges typically run $20 to $40. Delta repair kits are usually $15 to $25. Kohler cartridges can hit $50 or more.
 
@@ -88,7 +88,7 @@ A homeowner I worked with in Phoenix waited eight months after noticing a soft s
 
 Your options are drywall on the non-shower side of the wall (if that's accessible) or tile on the shower side. Cut the drywall if you possibly can. Tile work is expensive, matching old tile is nearly impossible, and waterproofing behind tile isn't something to treat casually. A drywall patch runs maybe $50 in materials. A tile repair can run $300 to $800 depending on your market and whether your tile can be matched.
 
-Use an oscillating multi-tool (a Fein or a DeWalt is what I reach for) to make a clean, controlled cut. Cut between studs. Mark your stud locations with a stud finder before you cut anything. The standard recommendation is a square or rectangular opening with at least one cut going down the center of a stud so you have something to fasten the patch to later.
+Use an [oscillating multi-tool](https://www.amazon.com/s?k=oscillating+multi-tool+drywall&tag=contentportfo-20) (a Fein or a DeWalt is what I reach for) to make a clean, controlled cut. Cut between studs. Mark your stud locations with a [stud finder](https://www.amazon.com/s?k=stud+finder+wall&tag=contentportfo-20) before you cut anything. The standard recommendation is a square or rectangular opening with at least one cut going down the center of a stud so you have something to fasten the patch to later.
 
 **What you'll find:**
 

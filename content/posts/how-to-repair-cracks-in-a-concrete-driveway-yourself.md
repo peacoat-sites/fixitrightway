@@ -54,9 +54,9 @@ A tip I give everyone: mark both ends of the crack with a pencil and date it. Ch
 
 Here's where people spend money they don't need to spend. Walk into any big-box store and you'll find an entire aisle of concrete repair products, most of which are fine, and some of which are actively the wrong tool.
 
-For hairline cracks, grab a concrete crack filler like Quikrete Polyurethane Concrete Crack Sealant (around $12 a tube). It comes in a standard caulk tube, bonds well, stays flexible, and doesn't crumble out when the concrete moves slightly with temperature changes. Rigid fillers in hairline cracks will fail within a season or two.
+For hairline cracks, grab a [concrete crack filler](https://www.amazon.com/s?k=concrete+crack+filler&tag=contentportfo-20) like Quikrete Polyurethane Concrete Crack Sealant (around $12 a tube). It comes in a standard caulk tube, bonds well, stays flexible, and doesn't crumble out when the concrete moves slightly with temperature changes. Rigid fillers in hairline cracks will fail within a season or two.
 
-For medium cracks (1/8 to 1/2 inch), you want a two-part product or a vinyl concrete patcher. Quikrete's Vinyl Concrete Patcher is the one I reach for most often, around $20 for a 10-pound bag. For cracks that are particularly wide or deep, a foam backer rod (a foam cylinder you push into the crack to reduce depth before filling) will save you product and give you a better bond. Backer rod is maybe $5 for a roll and it makes a real difference.
+For medium cracks (1/8 to 1/2 inch), you want a two-part product or a vinyl concrete patcher. Quikrete's [Vinyl Concrete Patcher](https://www.amazon.com/s?k=quikrete+vinyl+concrete+patcher&tag=contentportfo-20) is the one I reach for most often, around $20 for a 10-pound bag. For cracks that are particularly wide or deep, a [foam backer rod](https://www.amazon.com/s?k=foam+backer+rod+concrete&tag=contentportfo-20) (a foam cylinder you push into the crack to reduce depth before filling) will save you product and give you a better bond. Backer rod is maybe $5 for a roll and it makes a real difference.
 
 Your supply list for a typical medium-crack repair:
 

@@ -44,17 +44,17 @@ In bathrooms, mold and mildew are the biggest culprits. In kitchens and entryway
 
 Gather everything before you start so you're not running back to the store mid-project. Having supplies on hand makes this go fast.
 
-  * Stiff-bristled grout brush or old toothbrush
+  * [Stiff-bristled grout brush](https://www.amazon.com/s?k=stiff+bristled+grout+brush&tag=contentportfo-20) or old toothbrush
   * Baking soda
   * White distilled vinegar (avoid on natural stone tiles)
-  * Hydrogen peroxide (3% solution from the drugstore)
+  * [Hydrogen peroxide](https://www.amazon.com/s?k=hydrogen+peroxide+3%25+solution&tag=contentportfo-20) (3% solution from the drugstore)
   * Dish soap or a dedicated grout cleaner
   * Spray bottle
   * Warm water and a bucket
   * Clean microfiber cloths or rags
   * Rubber gloves
   * Safety glasses (optional but recommended)
-  * Grout sealer (for the finishing step)
+  * [Grout sealer](https://www.amazon.com/s?k=grout+sealer+penetrating&tag=contentportfo-20) (for the finishing step)
   * Kneeling pad or foam mat for comfort
 
 Most of this stuff is already at home or costs just a few dollars at any hardware or grocery store. A kneeling pad is worth the investment, your knees will thank you later.

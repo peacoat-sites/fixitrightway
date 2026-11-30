@@ -19,7 +19,7 @@ If you landed here after seeing that viral r/HomeImprovement post, you're not al
 
 ## What's Actually Wrong With Your Shower (and Why It Matters)
 
-The single most important thing to understand is that "shower valve problem" is a broad umbrella. Plumbers and contractors sometimes use it to describe everything from a worn-out $15 rubber seal to a full valve body replacement requiring a tile saw and soldering torch. Those are not the same job.
+The single most important thing to understand is that "shower valve problem" is a broad umbrella. Plumbers and contractors sometimes use it to describe everything from a worn-out $15 rubber seal to a full valve body replacement requiring a [tile saw](https://www.amazon.com/s?k=wet+tile+saw&tag=contentportfo-20) and [soldering torch](https://www.amazon.com/s?k=soldering+torch+plumbing&tag=contentportfo-20). Those are not the same job.
 
 Most homeowners dealing with a dripping showerhead, a handle that spins too freely, or water that randomly scalds them are dealing with a failed cartridge. The cartridge is the internal component that controls water flow and temperature. It's replaceable. You don't touch the valve body at all. According to Plumbing By The Book (updated July 6, 2026), the majority of homeowners who believe they need a full valve replacement actually just need a cartridge swap, and the parts cost $50 to $120 if you do it yourself.
 
@@ -65,7 +65,7 @@ Some contractors will quote high on purpose, betting you won't shop around. Some
 
 Call a plumber if: you can hear water running in the wall when no fixtures are on, the drywall or grout near the valve feels soft or discolored, or your home has galvanized steel pipe from before the 1980s. These are situations where amateur work can make a hidden problem dramatically worse.
 
-Do the cartridge swap yourself if: the symptom is dripping or temperature inconsistency, the valve is a common brand with documented cartridge replacements, and you can access the valve from the face of the wall without cutting tile. Buy the correct OEM cartridge, not a generic, and turn off the water at the main before you touch anything.
+Do the cartridge swap yourself if: the symptom is dripping or temperature inconsistency, the valve is a common brand with documented cartridge replacements, and you can access the valve from the face of the wall without cutting tile. Buy the correct [OEM cartridge](https://www.amazon.com/s?k=shower+valve+cartridge+replacement&tag=contentportfo-20), not a generic, and turn off the water at the main before you touch anything.
 
 Here's what I'll leave you with. The homeowner in that Reddit thread probably doesn't need a $2,800 repair. They need a second opinion and a clear diagnosis. Most shower valve problems are solvable for a few hundred dollars or less, and knowing that going in is worth more than any single repair tip I can give you.
 

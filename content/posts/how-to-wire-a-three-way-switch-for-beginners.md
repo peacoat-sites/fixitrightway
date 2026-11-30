@@ -61,7 +61,7 @@ I'll be honest: most DIY electrical articles undersell the tools you actually ne
 
 A wire stripper that's actually calibrated for 12 and 14 gauge wire. The Irwin 2078300 is $12 and works well. Using the wrong notch and nicking the copper is one of the most common causes of connection failures I see on callbacks.
 
-Beyond that, you'll want flathead and Phillips screwdrivers (a 4-in-1 is fine), needle-nose pliers, a headlamp instead of a flashlight so your hands are free, and wire nuts or push-in connectors (Wago 221 series if you want the best ones, about $0.50 each).
+Beyond that, you'll want flathead and Phillips screwdrivers (a 4-in-1 is fine), needle-nose pliers, a headlamp instead of a flashlight so your hands are free, and wire nuts or push-in connectors ([Wago 221 series](https://www.amazon.com/s?k=wago+221+wire+connectors&tag=contentportfo-20) if you want the best ones, about $0.50 each).
 
 The switches themselves matter. Buy a legitimate brand. Leviton 5603 (~$8 each) or Lutron Claro CS-3PS (~$14 each) are my go-to recommendations. Don't buy the $3.50 pack at the clearance end-cap. Three-way switches are already confusing without dealing with poorly labeled terminals.
 

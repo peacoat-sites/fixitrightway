@@ -38,7 +38,7 @@ This sounds obvious, but you'd be surprised how often I see homeowners patching 
 
 Before you touch the drywall, you need to confirm the moisture source is fixed and the material is dry. Not "it looks dry." Actually dry.
 
-A decent pin-type moisture meter costs between $25 and $60, and a Calculated Industries model runs about $45 as of July 2026. Drywall should read below 1% moisture content before you repair. Anything above that and you're sealing in a problem. Mold grows at sustained moisture levels around 70% relative humidity or higher, and wet drywall can hit that threshold in 24 to 48 hours. The EPA's own guidance says materials that have been wet for more than 48 to 72 hours should be evaluated for mold before remediation, not just dried out and patched.
+A decent [pin-type moisture meter](https://www.amazon.com/s?k=pin+type+moisture+meter&tag=contentportfo-20) costs between $25 and $60, and a Calculated Industries model runs about $45 as of July 2026. Drywall should read below 1% moisture content before you repair. Anything above that and you're sealing in a problem. Mold grows at sustained moisture levels around 70% relative humidity or higher, and wet drywall can hit that threshold in 24 to 48 hours. The EPA's own guidance says materials that have been wet for more than 48 to 72 hours should be evaluated for mold before remediation, not just dried out and patched.
 
 ## Assessing the Damage: What Are You Actually Dealing With?
 
@@ -50,7 +50,7 @@ A decent pin-type moisture meter costs between $25 and $60, and a Calculated Ind
 
 Water damage in drywall falls into roughly three categories, and treating them the same is where people go wrong.
 
-**Surface staining only.** The drywall feels firm, no soft spots, no bubbling, no mold. The paper face is intact. This means the water came through fast and dried before it fully saturated the core. This typically appears after a one-time event like a burst pipe that got caught quickly, or a small roof leak that dried between rainstorms. This is genuinely paintable. Clean the stain with a diluted bleach solution (one cup bleach per gallon of water), let it dry completely, prime with a shellac-based stain blocker (Zinsser BIN is a reliable choice), and paint. Total materials: under $30. Time: one afternoon.
+**Surface staining only.** The drywall feels firm, no soft spots, no bubbling, no mold. The paper face is intact. This means the water came through fast and dried before it fully saturated the core. This typically appears after a one-time event like a burst pipe that got caught quickly, or a small roof leak that dried between rainstorms. This is genuinely paintable. Clean the stain with a diluted bleach solution (one cup bleach per gallon of water), let it dry completely, prime with a [shellac-based stain blocker](https://www.amazon.com/s?k=shellac+based+stain+blocker+primer&tag=contentportfo-20) (Zinsser BIN is a reliable choice), and paint. Total materials: under $30. Time: one afternoon.
 
 **Compromised drywall core.** Press the area with your thumb. If it gives even slightly, if it feels spongy or crumbly, or if you see paper delaminating from the gypsum core, you're looking at replacement, not repair. Wet gypsum loses structural integrity fast and it doesn't fully recover when it dries. Skim coating over soft drywall is money wasted. You'll need to cut it out.
 
@@ -60,7 +60,7 @@ Water damage in drywall falls into roughly three categories, and treating them t
 
 Assuming you've confirmed the source is fixed, the area is genuinely dry, and the damage doesn't involve mold, here's how to do this properly.
 
-**Cut back to solid material.** Don't try to save soft drywall by feathering around it. Use a drywall saw or an oscillating multi-tool to cut a clean opening back to the nearest studs or joists on both sides. Studs are typically 16 inches on center in residential construction, so your patch piece can usually span cleanly between two of them.
+**Cut back to solid material.** Don't try to save soft drywall by feathering around it. Use a [drywall saw](https://www.amazon.com/s?k=drywall+saw&tag=contentportfo-20) or an oscillating multi-tool to cut a clean opening back to the nearest studs or joists on both sides. Studs are typically 16 inches on center in residential construction, so your patch piece can usually span cleanly between two of them.
 
 **Check behind the wall.** It adds time, but it is worth it. Do it anyway. Shine a flashlight in there, look for staining on framing, insulation that's discolored or compressed, or any remaining moisture. If you see black staining on studs, that's mold on wood. Treat it with a product like Concrobium Mold Control or a 10% bleach solution and let it dry before you close the wall.
 

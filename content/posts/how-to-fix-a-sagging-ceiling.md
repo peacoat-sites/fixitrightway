@@ -29,7 +29,7 @@ Moisture is almost always the culprit. A leaking roof, a burst pipe, or condensa
 But moisture isn't the only reason ceilings fail:
 
   * Age. Plaster ceilings in older homes lose their grip on the lath after decades.
-  * Lazy installation. Drywall screws or nails spaced too far apart leave gaps where sagging starts.
+  * Lazy installation. [Drywall screws](https://www.amazon.com/s?k=drywall+screws+1+5%2F8+inch&tag=contentportfo-20) or nails spaced too far apart leave gaps where sagging starts.
   * Heavy insulation piled on top, pressing down on the drywall like deadweight.
   * The house settling or shifting over time, stressing the framing.
   * Burst pipes or roof leaks that went unnoticed for months.
@@ -44,7 +44,7 @@ Get everything together first. Running back to the hardware store mid-project ki
 
 **Tools:**
 
-  * Stud finder
+  * [Stud finder](https://www.amazon.com/s?k=stud+finder&tag=contentportfo-20)
   * Cordless drill or screwdriver
   * Drywall saw or utility knife
   * 6-inch and 10-inch drywall knives (taping knives)
@@ -57,7 +57,7 @@ Get everything together first. Running back to the hardware store mid-project ki
 
   * Drywall screws (1-5/8 inch for 1/2-inch drywall)
   * Drywall repair patches or new drywall panels
-  * Joint compound (all-purpose or lightweight)
+  * [Joint compound](https://www.amazon.com/s?k=joint+compound+drywall&tag=contentportfo-20) (all-purpose or lightweight)
   * Drywall tape (paper or mesh)
   * Primer and ceiling paint
   * Plaster washers (for plaster ceilings)

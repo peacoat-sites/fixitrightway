@@ -43,7 +43,7 @@ Most cleanouts are located along the foundation wall in a basement or crawl spac
 
 Here's what I tell people who can't find it: go to your city or county's building permit records online. Most municipalities will have your original plumbing permit on file, and it'll show you a rough diagram. Takes maybe 20 minutes. Worth every second.
 
-Once you find it, use a pipe wrench to carefully remove the cap. Go slow. If there's a blockage downstream, the line may be under pressure and sewage can spill out when you break the seal. Have a bucket and old towels ready. The smell hits you fast, just so you know.
+Once you find it, use a [pipe wrench](https://www.amazon.com/s?k=pipe+wrench&tag=contentportfo-20) to carefully remove the cap. Go slow. If there's a blockage downstream, the line may be under pressure and sewage can spill out when you break the seal. Have a bucket and old towels ready. The smell hits you fast, just so you know.
 
 ## What's Actually Blocking Your Line
 
@@ -59,7 +59,7 @@ I thought for years that the "snake it and pour hot water down" approach was eno
 
 ## The DIY Method: Electric Sewer Auger
 
-A standard 25-foot hand snake won't reach a main line blockage in most cases. You need an electric drum auger with at least 50 to 75 feet of 1/2-inch or 5/8-inch cable. Home Depot and most equipment rental shops carry the Ridgid K-400 or similar machines. As of July 2026, rental runs about $75 to $95 for a half-day.
+A standard 25-foot hand snake won't reach a main line blockage in most cases. You need an [electric drum auger](https://www.amazon.com/s?k=electric+sewer+auger+rental&tag=contentportfo-20) with at least 50 to 75 feet of 1/2-inch or 5/8-inch cable. Home Depot and most equipment rental shops carry the Ridgid K-400 or similar machines. As of July 2026, rental runs about $75 to $95 for a half-day.
 
 Here's the step-by-step that actually works:
 
@@ -73,7 +73,7 @@ Here's the step-by-step that actually works:
 
 **Step 5.** Replace the cleanout cap and run every fixture in the house for a couple of minutes. Listen for gurgling. If everything drains cleanly and no gurgling, you got it.
 
-One thing rental shop employees almost never mention: bring a pair of heavy rubber gloves and wear clothes you don't care about. The cable comes back out covered in whatever was in that pipe. Plan accordingly.
+One thing rental shop employees almost never mention: bring a pair of [heavy rubber gloves](https://www.amazon.com/s?k=heavy+rubber+gloves&tag=contentportfo-20) and wear clothes you don't care about. The cable comes back out covered in whatever was in that pipe. Plan accordingly.
 
 Scenario: A homeowner in a 1988 house had three toilets backing up and a laundry drain overflowing. Blockage was about 40 feet down the main line, classic wipes-and-grease combination. Rented a K-400, cleared it in about 90 minutes on a Saturday morning. Total cost: $87 for the rental plus $6 for a replacement cleanout cap gasket. A plumber would have run $350 to $500 for the same call.
 

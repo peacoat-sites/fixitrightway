@@ -81,7 +81,7 @@ Then address the actual problem: why was that pipe cold enough to freeze?
 
 Open cabinet doors under sinks on exterior walls during cold snaps. This sounds almost too simple, but it genuinely works because it lets the heated air from the room reach the pipes. If you've got a bathroom vanity on an exterior wall that's frozen twice now, it's worth having someone add some insulation behind the cabinet back panel. That's a two-hour job and about $30 in foam insulation.
 
-Pipe insulation sleeves (the foam tube kind you find at any hardware store, about $4 for six feet of 1/2-inch) are worth putting on any pipe run that's remotely close to an exterior wall or unheated space. Put them on in October, not January.
+[Pipe insulation sleeves](https://www.amazon.com/s?k=pipe+insulation+foam+sleeves&tag=contentportfo-20) (the foam tube kind you find at any hardware store, about $4 for six feet of 1/2-inch) are worth putting on any pipe run that's remotely close to an exterior wall or unheated space. Put them on in October, not January.
 
 Plug-in pipe heating cables are a legitimate solution for chronic problem spots. They're thermostat-controlled, they turn on automatically when temps drop below about 38°F, and they draw very little power. Something like the Frost King Electric Pipe Heating Cable runs around $25 to $40 for an 6-foot section and has a solid track record. For under-sink pipes that freeze every single winter, it's the right answer.
 

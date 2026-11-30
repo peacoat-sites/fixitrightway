@@ -16,7 +16,7 @@ affiliate_disclosure: true
 lastmod: 2026-11-24T12:00:00Z
 ---
 
-If you've been putting off adding a zone of air conditioning because every quote you've gotten has made your stomach drop, this summer might actually be different. Two things happened at once: professional installation costs haven't gotten more reasonable (if anything, a nationwide HVAC labor shortage and elevated tariffs are keeping them high), and the DIY mini-split category just got a meaningful new competitor. Zone Air launched its next-generation DIY mini-split heat pump line in June 2026, with units shipping nationwide this month. That's real competition for MRCOOL, which has owned this space for years, and competition is good for you.
+If you've been putting off adding a zone of air conditioning because every quote you've gotten has made your stomach drop, this summer might actually be different. Two things happened at once: professional installation costs haven't gotten more reasonable (if anything, a nationwide HVAC labor shortage and elevated tariffs are keeping them high), and the DIY mini-split category just got a meaningful new competitor. Zone Air launched its next-generation [DIY mini-split heat pump](https://www.amazon.com/s?k=diy+mini+split+heat+pump&tag=contentportfo-20) line in June 2026, with units shipping nationwide this month. That's real competition for MRCOOL, which has owned this space for years, and competition is good for you.
 
 So yes, you might be wondering: can an average homeowner actually pull this off over a weekend? The honest answer is maybe, and the gap between "maybe" and "yes" is worth understanding before you spend anything.
 
@@ -39,7 +39,7 @@ Here's some context on why contractor pricing is where it is. The construction t
 
 The thing that separates a DIY mini-split from a traditional mini-split is refrigerant. Standard mini-splits require an HVAC technician to connect and charge the refrigerant lines, which means even if you could hang the indoor head unit yourself and mount the outdoor compressor yourself, you'd still need a licensed tech with specialized tools to finish the job.
 
-DIY systems like Zone Air and MRCOOL solve this with pre-charged line sets. The refrigerant comes sealed inside the line set from the factory. You connect the ends, follow the instructions for purging air from the system, and you're done with that part. No EPA 608 certification required, no recovery machine, no vacuum pump. That's the actual breakthrough that makes these products a different category.
+DIY systems like Zone Air and MRCOOL solve this with [pre-charged line sets](https://www.amazon.com/s?k=pre-charged+refrigerant+line+set&tag=contentportfo-20). The refrigerant comes sealed inside the line set from the factory. You connect the ends, follow the instructions for purging air from the system, and you're done with that part. No EPA 608 certification required, no recovery machine, no vacuum pump. That's the actual breakthrough that makes these products a different category.
 
 Zone Air's new lineup covers 9,000 BTU to 36,000 BTU, which handles spaces from about 200 to 1,500 square feet. A 12,000 BTU unit (roughly 1 ton) is right for a large bedroom or small open-plan space; the 36,000 BTU end of the range starts to make sense for a whole-floor addition or a larger garage conversion. The system also has to meet the rules that took effect January 1, 2026: new split systems must hit a minimum 17 SEER2 efficiency rating, and units manufactured after that date are required to use a refrigerant with a global warming potential under 700. Those aren't just regulatory checkboxes. They're actually good for you because you're buying equipment that won't be legislated out of service in five years.
 
@@ -51,7 +51,7 @@ Indoor unit placement isn't just aesthetics. You need to think about airflow acr
 
 A mini-split requires a dedicated circuit, typically 240 volts. If you have a panel with room for a new breaker, comfortable experience with electrical work, and you're willing to pull a permit, some homeowners handle this themselves. If any of those three conditions doesn't apply, hire an electrician for this part. It's usually $200 to $500, it keeps your warranty intact, and it keeps your house from burning down. That's not a trade-off worth skipping.
 
-Condensate drainage gets underestimated constantly. The indoor unit produces condensate, and it needs somewhere to go. Most DIY installs route a small drain line through the same hole as the line set, draining to the outside. That works fine until the drain line sags, traps water, and eventually causes the unit to shut off on a safety float switch while you're sweating through a July heat wave.
+Condensate drainage gets underestimated constantly. The indoor unit produces condensate, and it needs somewhere to go. Most DIY installs route a small [drain line](https://www.amazon.com/s?k=mini+split+drain+line&tag=contentportfo-20) through the same hole as the line set, draining to the outside. That works fine until the drain line sags, traps water, and eventually causes the unit to shut off on a safety float switch while you're sweating through a July heat wave.
 
 ## Should You DIY, Hire Out, or Do Something in Between?
 

@@ -45,7 +45,7 @@ Before you buy anything, spend two minutes diagnosing what you have.
 
 Probe the grout with a key or a flat screwdriver. Solid grout resists; failing grout crumbles, sounds hollow, or pops out in chunks. If you're finding soft, sandy grout that comes out easily, you're looking at a moisture problem, an application problem, or both. Surface sealing over that is a waste of an afternoon.
 
-Check the corners next. The grout line where the wall meets the floor, where two walls meet, and where tile meets the tub deck are called "change-of-plane joints." These locations flex. The house settles, temperature changes, the tub fills with 200 pounds of water and deflects slightly. Rigid grout in these spots will crack. Always. The correct material for these joints is 100% silicone caulk, not grout. If your installer put grout there, they did it wrong, and you'll be back fixing it annually until you correct it.
+Check the corners next. The grout line where the wall meets the floor, where two walls meet, and where tile meets the tub deck are called "change-of-plane joints." These locations flex. The house settles, temperature changes, the tub fills with 200 pounds of water and deflects slightly. Rigid grout in these spots will crack. Always. The correct material for these joints is [100% silicone caulk](https://www.amazon.com/s?k=100%25+silicone+caulk&tag=contentportfo-20), not grout. If your installer put grout there, they did it wrong, and you'll be back fixing it annually until you correct it.
 
 Mold that appears to be *in* the grout is usually surface growth. Mold that's visibly black *through* the grout, or behind a cracked tile, means water has already gotten past the tile assembly. That's a different conversation involving a contractor and probably a moisture meter.
 
@@ -53,7 +53,7 @@ Mold that appears to be *in* the grout is usually surface growth. Mold that's vi
 
 This is the meaty part, and where people skip steps they shouldn't.
 
-**What you need:** A grout saw or oscillating tool with a grout removal blade, new sanded or unsanded grout (more on which in a second), a rubber grout float, a bucket, clean sponges, grout sealer, and patience. The Dewalt oscillating kit with grout blades runs about $80 at any big-box store. The manual grout saw is $8 and works fine for small areas; it's just slower. For anything over about 20 square feet, the oscillating tool pays for itself in time saved.
+**What you need:** A [grout saw](https://www.amazon.com/s?k=grout+saw+manual&tag=contentportfo-20) or oscillating tool with a grout removal blade, new sanded or unsanded grout (more on which in a second), a [rubber grout float](https://www.amazon.com/s?k=rubber+grout+float&tag=contentportfo-20), a bucket, clean sponges, grout sealer, and patience. The Dewalt oscillating kit with grout blades runs about $80 at any big-box store. The manual grout saw is $8 and works fine for small areas; it's just slower. For anything over about 20 square feet, the oscillating tool pays for itself in time saved.
 
 **Sanded vs. unsanded grout:** If your grout joints are wider than 1/8 inch, use sanded. Narrower than that, unsanded. Most shower tile is unsanded territory. Using sanded grout in a 1/16-inch joint will likely crumble within a year. The sand particles can't compress into a tight joint properly.
 

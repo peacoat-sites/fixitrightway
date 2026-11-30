@@ -47,7 +47,7 @@ One more check: does water pool on the porch rather than draining toward the edg
 
 There are three product categories worth knowing.
 
-**Concrete resurfacers** (Quikrete Concrete Resurfacer and Sakrete Flo-Coat are the two most widely available) are polymer-modified cement mixes that bond to existing concrete. They apply thin (from a feathered edge up to about 1/2 inch) and cure to a hard, durable surface. These are the workhorses for most porch projects.
+**Concrete resurfacers** ([Quikrete Concrete Resurfacer](https://www.amazon.com/s?k=quikrete+concrete+resurfacer&tag=contentportfo-20) and Sakrete Flo-Coat are the two most widely available) are polymer-modified cement mixes that bond to existing concrete. They apply thin (from a feathered edge up to about 1/2 inch) and cure to a hard, durable surface. These are the workhorses for most porch projects.
 
 **Microtoppings** are thinner still (1/16 to 1/8 inch) and usually require a primer coat. They're used when you want a smoother, more decorative finish or plan to add color and sealer. More skill to apply, less forgiving of imperfect prep.
 
@@ -71,9 +71,9 @@ Prices reflect mid-2026 national averages; your market may vary. If you want to 
 
 This is where most guides get vague. Here's the full sequence, with the failure points named.
 
-**Step 1: Clear and clean the slab.** Remove everything, then sweep. Apply a concrete degreaser (Quikrete makes one; so does Simple Green in its concrete-specific formulation) to any oil stains and scrub with a stiff brush. Rinse thoroughly. Oil contamination under a resurfacer causes immediate bond failure, so this step matters more than it looks.
+**Step 1: Clear and clean the slab.** Remove everything, then sweep. Apply a [concrete degreaser](https://www.amazon.com/s?k=concrete+degreaser&tag=contentportfo-20) (Quikrete makes one; so does Simple Green in its concrete-specific formulation) to any oil stains and scrub with a stiff brush. Rinse thoroughly. Oil contamination under a resurfacer causes immediate bond failure, so this step matters more than it looks.
 
-**Step 2: Acid etch.** This is the step homeowners skip and regret. A muriatic acid solution (typically 1 part acid to 10-15 parts water, mixed carefully and always acid-into-water) opens the pores of the concrete and gives the resurfacer mechanical grip. Brush it on, let it fizz for a few minutes, then rinse with a garden hose or pressure washer. Wear chemical-resistant gloves and eye protection. Work with ventilation; don't do this on a still, humid day. Many resurfacer manufacturers specify this step in their product instructions, but it's buried in the fine print.
+**Step 2: Acid etch.** This is the step homeowners skip and regret. A [muriatic acid](https://www.amazon.com/s?k=muriatic+acid&tag=contentportfo-20) solution (typically 1 part acid to 10-15 parts water, mixed carefully and always acid-into-water) opens the pores of the concrete and gives the resurfacer mechanical grip. Brush it on, let it fizz for a few minutes, then rinse with a garden hose or pressure washer. Wear chemical-resistant gloves and eye protection. Work with ventilation; don't do this on a still, humid day. Many resurfacer manufacturers specify this step in their product instructions, but it's buried in the fine print.
 
 **Step 3: Fill cracks and low spots.** Use a vinyl concrete patching compound for cracks. Pack it in, smooth flush, and let it cure per the product's directions (usually 24 hours) before proceeding.
 

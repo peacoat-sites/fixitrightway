@@ -57,9 +57,9 @@ The alternatives that work well in practice:
 
 **Grill stones and pumice blocks** are exactly what they sound like, a dense abrasive block you drag across a hot grate. They wear down over time and leave residue on the grate, so you want to do a quick burn-off after using one, but they're effective and there's nothing to detach.
 
-**Coiled stainless steel scrapers** use a spiral of heavy-gauge wire rather than fine bristles. The coils are too large to end up embedded in food, and they're surprisingly aggressive on carbon buildup. Brands like Grill Rescue have made this format mainstream. Prices run $20 to $35, which is more than a $10 Nexgrill brush, but you're buying it once.
+**[Coiled stainless steel scrapers](https://www.amazon.com/s?k=coiled+stainless+steel+grill+scraper&tag=contentportfo-20)** use a spiral of heavy-gauge wire rather than fine bristles. The coils are too large to end up embedded in food, and they're surprisingly aggressive on carbon buildup. Brands like Grill Rescue have made this format mainstream. Prices run $20 to $35, which is more than a $10 Nexgrill brush, but you're buying it once.
 
-**Wooden scrapers** work best when you use them on a hot grate immediately after cooking, letting the grate's own surface shape the wood's edge over time. They're less effective on really built-up carbon but fine for regular maintenance.
+**[Wooden scrapers](https://www.amazon.com/s?k=wooden+grill+scraper&tag=contentportfo-20)** work best when you use them on a hot grate immediately after cooking, letting the grate's own surface shape the wood's edge over time. They're less effective on really built-up carbon but fine for regular maintenance.
 
 Coiled scrapers work well as a wire brush alternative. The learning curve is about thirty seconds.
 

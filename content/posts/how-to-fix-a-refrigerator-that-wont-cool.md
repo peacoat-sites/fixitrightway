@@ -29,11 +29,11 @@ Many refrigerators stop cooling for embarrassingly simple reasons. This guide wa
 
 Grab these before you start:
 
-  * Flashlight or headlamp
+  * [Flashlight or headlamp](https://www.amazon.com/s?k=headlamp+flashlight&tag=contentportfo-20)
   * Screwdriver set (flathead and Phillips)
-  * Soft brush or vacuum with narrow attachment
+  * [Soft brush or vacuum](https://www.amazon.com/s?k=soft+brush+vacuum+cleaner&tag=contentportfo-20) with narrow attachment
   * Mild dish soap and warm water
-  * Thermometer (a simple kitchen thermometer works fine)
+  * Thermometer (a simple [kitchen thermometer](https://www.amazon.com/s?k=kitchen+thermometer&tag=contentportfo-20) works fine)
   * Replacement water filter (optional, for some models)
   * Replacement door gasket (if needed)
   * Multimeter (optional, for testing electrical components)

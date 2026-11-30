@@ -39,11 +39,11 @@ There's also the privacy angle. Tinted windows give you daytime privacy without 
 
 Gathering everything before you start makes the job much smoother. Most of these items are inexpensive and available at your local hardware store or online.
 
-  * Window tint film (measure your windows first)
+  * [Window tint film](https://www.amazon.com/s?k=residential+window+tint+film&tag=contentportfo-20) (measure your windows first)
   * Spray bottle filled with soapy water (a few drops of dish soap per quart)
-  * Squeegee or plastic scraper
+  * [Squeegee or plastic scraper](https://www.amazon.com/s?k=window+squeegee+plastic+scraper&tag=contentportfo-20)
   * Utility knife or sharp scissors
-  * Lint-free microfiber cloths
+  * [Lint-free microfiber cloths](https://www.amazon.com/s?k=lint+free+microfiber+cloths&tag=contentportfo-20)
   * Measuring tape and a soft pencil
   * Step stool or stable ladder for tall windows
   * Clean bucket of warm water

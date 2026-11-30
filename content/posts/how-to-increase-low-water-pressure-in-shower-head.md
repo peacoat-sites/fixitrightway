@@ -31,7 +31,7 @@ Remove your shower head (counterclockwise, usually by hand or with a wrench and 
 
 You can remove the restrictor entirely with a flathead screwdriver or a pick tool. Pop it out, run the shower, see if pressure improves. On older homes with decent municipal supply pressure (typically 45-80 psi), removing a 1.5 gpm restrictor and going back to 2.5 gpm can feel like a completely different shower.
 
-Scenario: Reader in a 1990s suburban home, new-to-her fixture installed by previous owner. Flow restrictor rated 1.5 gpm, clogged with calcium. Removed restrictor, soaked shower head in white vinegar overnight. Result: pressure improved from what felt like a trickle to a full, even spray. No tools beyond a wrench, no cost beyond the vinegar.
+Scenario: Reader in a 1990s suburban home, new-to-her fixture installed by previous owner. Flow restrictor rated 1.5 gpm, clogged with calcium. Removed restrictor, soaked shower head in [white vinegar](https://www.amazon.com/s?k=white+vinegar&tag=contentportfo-20) overnight. Result: pressure improved from what felt like a trickle to a full, even spray. No tools beyond a wrench, no cost beyond the vinegar.
 
 ## Mineral Buildup Is More Common Than You Think
 
@@ -45,7 +45,7 @@ Do this every few months in hard water areas and you'll likely never have a pres
 
 ## Check the Pressure at the Source
 
-If cleaning the fixture doesn't solve it, you need to know what pressure you're actually working with. You can buy a simple water pressure gauge at any hardware store, around $10-$15 at Home Depot or Lowe's, and screw it onto a hose bib. Turn the hose on fully and read the gauge.
+If cleaning the fixture doesn't solve it, you need to know what pressure you're actually working with. You can buy a simple [water pressure gauge](https://www.amazon.com/s?k=water+pressure+gauge&tag=contentportfo-20) at any hardware store, around $10-$15 at Home Depot or Lowe's, and screw it onto a hose bib. Turn the hose on fully and read the gauge.
 
 Normal residential water pressure is 45-80 psi. Below 40 psi, you'll feel it in the shower. Below 30 psi, it's genuinely uncomfortable and can affect appliances.
 
@@ -82,7 +82,7 @@ Scenario: Older home in Denver, low pressure reported everywhere. Pressure gauge
 
 If your supply pressure is genuinely on the lower end (say, 40-50 psi), a high-efficiency shower head designed to work well at lower pressures can make a real difference without any plumbing work at all.
 
-Look for fixtures marketed specifically for low-pressure performance. Delta's In2ition series, the Speakman S-2005-HB, and several of Moen's Magnetix models are engineered to produce a strong spray at lower flow rates by using narrower nozzle patterns and higher velocity. These typically run $40-$130 and are straightforward swaps. Hand-tighten the connection, add one or two wraps of plumber's tape (Teflon tape, get the pink thread-seal variety for water supply connections), and you're done in ten minutes.
+Look for fixtures marketed specifically for low-pressure performance. Delta's In2ition series, the Speakman S-2005-HB, and several of Moen's Magnetix models are engineered to produce a strong spray at lower flow rates by using narrower nozzle patterns and higher velocity. These typically run $40-$130 and are straightforward swaps. Hand-tighten the connection, add one or two wraps of [plumber's tape](https://www.amazon.com/s?k=plumber%27s+tape+teflon&tag=contentportfo-20) (Teflon tape, get the pink thread-seal variety for water supply connections), and you're done in ten minutes.
 
 As of July 2026, these fixtures are widely available and the quality at the $60-$90 price point has gotten genuinely good. I wouldn't spend more than $100 unless you want a specific finish or feature.
 

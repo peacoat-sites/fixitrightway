@@ -40,13 +40,13 @@ Grab everything before you start. This prevents multiple hardware store runs and
   * Utility knife or drywall saw
   * Stud finder
   * Pry bar or putty knife
-  * New drywall sheet (½ inch is standard for ceilings)
+  * [New drywall sheet](https://www.amazon.com/s?k=drywall+sheet+half+inch&tag=contentportfo-20) (½ inch is standard for ceilings)
   * Drywall screws (1-¼ inch)
   * Screw gun or drill
-  * Drywall joint tape (mesh or paper)
+  * [Drywall joint tape](https://www.amazon.com/s?k=drywall+joint+tape+mesh&tag=contentportfo-20) (mesh or paper)
   * Pre-mixed joint compound (also called mud)
   * Drywall sanding sponge or sandpaper (120-grit)
-  * Stain-blocking primer (oil-based is best for water stains)
+  * [Stain-blocking primer](https://www.amazon.com/s?k=stain+blocking+primer+oil+based&tag=contentportfo-20) (oil-based is best for water stains)
   * Ceiling paint in matching finish
   * Paintbrush and roller
   * Drop cloths to protect your floor and furniture
