@@ -16,7 +16,7 @@ faqs:
  - q: "Can I use regular wall spackle on trim nail holes?"
    a: "You can, but I'd advise against it for painted wood trim. Wall spackle is formulated for drywall, not wood, and it doesn't flex with the seasonal movement of trim boards. It tends to crack out of the hole over time, especially on exterior-facing walls where temperature swings are bigger. Use a flexible wood filler instead."
  - q: "How long should I wait before painting over wood filler?"
-   a: "The product label usually says 15-30 minutes, but that's a minimum under ideal conditions. In a typical home environment, I wait at least 45 minutes, and I always spot-prime before the topcoat. If the filler isn't fully dry when you prime, you can trap moisture and get adhesion problems."
+   a: "The product label usually says 15-30 minutes, but that's a minimum under ideal conditions. In a typical home environment, wait at least 45 minutes before sanding, and always spot-prime before the topcoat. If the filler isn't fully dry when you prime, you can trap moisture and get adhesion problems."
  - q: "Do I need to spot prime if I'm using a paint-and-primer-in-one product?"
    a: "Honestly, yes, even then. Paint-and-primer-in-one products are a convenient marketing category, but they don't seal wood filler the way a dedicated primer does. You'll still see flashing over unprimed filler spots with most combination products. Spot-prime with a real primer, it takes five minutes."
  - q: "What's the best way to fill holes in painted trim without repainting the whole piece?"
@@ -40,7 +40,7 @@ So let's get this right. Whether you've got a single doorframe to touch up or yo
 | Elmer's Carpenter's Wood Filler | Water-based | 3.25 oz | ~$8 | Smaller holes; easier cleanup; less solvent smell |
 | Paintable latex caulk | Caulk | Varies | Varies | Only at existing caulk joints (base cap to baseboard) |
 
-Here's where most people go wrong, and honestly, I made this mistake myself early on. I used to reach for whatever spackle was closest. DAP Lightweight Spackle, the stuff in the pink tub that goes white when it dries, is everywhere and it's fine for drywall repairs. But on trim, especially painted wood trim that flexes slightly with temperature and humidity, it can crack out of the hole within a season. I had a customer in Denver call me back six months after we painted her living room because half the nail holes in her baseboard had hairline cracks radiating from them. That was my fault for using the wrong product.
+Here's where most people go wrong: they reach for whatever spackle is closest. DAP Lightweight Spackle, the stuff in the pink tub that goes white when it dries, is everywhere and it's fine for drywall repairs. But on trim, especially painted wood trim that flexes slightly with temperature and humidity, it can crack out of the hole within a season. The warning sign is hairline cracks radiating from the filled holes, often showing up months after painting. If you see them, the filler was the wrong product for the job, and the fix is to dig it out and refill with a flexible wood filler.
 
 What you actually want for trim is a **flexible, paintable wood filler**. My two go-to products as of June 2026:
 
@@ -50,7 +50,7 @@ What you actually want for trim is a **flexible, paintable wood filler**. My two
 
 What about caulk? Some painters swear by paintable latex caulk for nail holes, and I don't disagree in one specific situation: when the hole is at a caulk joint anyway, like where the base cap meets the baseboard, just run caulk over the hole and call it done. But caulk in the middle of a flat trim face tends to stay slightly flexible and take paint differently than the surrounding surface. You'll sometimes see a tiny dimple months later. Carpenter's filler is cleaner.
 
-For the absolute smallest holes, like from a 23-gauge pin nailer, you can honestly leave them unfilled if you're using a satin or semi-gloss paint with good hide. You might be wondering whether anyone actually does this. Yes. On shallow-angle light, you'll never see those tiny pin holes under most circumstances. That said, I still fill them because I'm compulsive about it.
+For the absolute smallest holes, like from a 23-gauge pin nailer, you can honestly leave them unfilled if you're using a satin or semi-gloss paint with good hide. You might be wondering whether anyone actually does this. Yes. Under normal room light, those tiny pin holes are hard to see. To check, look along the trim at a shallow angle with a work light after the first coat. If you can still see the holes, fill them with a dab of filler and sand flush.
 
 ---
 
@@ -62,16 +62,16 @@ This sounds like it should be obvious, but the order you do things changes the o
 A lot of painters do this backwards. They caulk the seams between trim and wall, then go back and fill holes. Problem: the caulk you already applied can get contaminated with filler dust when you sand. Fill holes first, let them dry, sand, then caulk the seams.
 
 **Step 2: Apply the filler slightly proud.**
-You want just a hair more than flush. Wood filler shrinks as it dries. How much it shrinks depends on the product: water-based fillers shrink more than solvent-based. With DAP Plastic Wood I typically apply it about 1/32" above the surface, which is barely anything. A [putty knife](https://www.amazon.com/s?k=putty+knife&tag=contentportfo-20) makes this easier than a finger, though a finger works fine in a pinch. Just don't glob it on, because a big mound will shrink, crack in the center, and you'll be doing it twice.
+You want just a hair more than flush. Wood filler shrinks as it dries. How much it shrinks depends on the product: water-based fillers shrink more than solvent-based. With DAP Plastic Wood, apply it about 1/32" above the surface, which is barely anything. A [putty knife](https://www.amazon.com/s?k=putty+knife&tag=contentportfo-20) makes this easier than a finger, though a finger works fine in a pinch. Just don't glob it on, because a big mound will shrink, crack in the center, and you'll be doing it twice.
 
 **Step 3: Let it cure fully.**
-This is the most skipped step and it bites people every time. DAP Plastic Wood says 15-30 minutes dry time. Technically true. But if you sand it at 20 minutes and there's any moisture still in the filler, you'll smear it instead of sand it, and it'll look fuzzy under paint. I wait a minimum of 45 minutes in a conditioned space, longer if it's humid. In a basement situation with high ambient humidity? I've waited 2 hours.
+This is the most skipped step and it bites people every time. DAP Plastic Wood says 15-30 minutes dry time. Technically true. But if you sand it at 20 minutes and there's any moisture still in the filler, you'll smear it instead of sand it, and it'll look fuzzy under paint. Wait a minimum of 45 minutes in a conditioned space, and longer if it's humid. In a basement with high ambient humidity, plan on 2 hours. A good test: press a fingernail lightly into the patch. If it dents or feels cool and soft, give it more time.
 
 **Step 4: Sand flush.**
 120-grit works well. You don't need to go finer than 150-grit on trim that's getting painted. A small sanding block beats bare fingers because it keeps the surface flat. One light pass in each direction, then feel with your fingertip. It should be imperceptible. If you can feel a slight ridge, one more pass.
 
 **Step 5: Spot-prime.**
-This is the step homeowners most commonly skip, and it's the reason they end up with shiny spots or uneven sheen in the final coat. Wood filler and spackle both absorb primer and paint differently than the surrounding wood or previous paint film. If you don't spot-prime, you'll often get what painters call "flashing," where the filler spot looks slightly different in reflectivity from every other angle. A quick dab of your topcoat primer (I use Zinsser Bulls Eye 1-2-3 for most trim work) on each filled spot, let it dry 30 minutes, and you're set.
+This is the step homeowners most commonly skip, and it's the reason they end up with shiny spots or uneven sheen in the final coat. Wood filler and spackle both absorb primer and paint differently than the surrounding wood or previous paint film. If you don't spot-prime, you'll often get what painters call "flashing," where the filler spot looks slightly different in reflectivity from every other angle. A quick dab of your topcoat primer on each filled spot (Zinsser Bulls Eye 1-2-3 works for most trim), let it dry 30 minutes, and you're set.
 
 Worked example: Client painting her own kitchen trim for the first time, about 80 linear feet of base and casing. She had maybe 60 nail holes to fill. Followed this process exactly using Elmer's Carpenter's Wood Filler and Zinsser primer spot-coats. Final result was a dead-flat, professional-looking finish she said looked better than when the house was built. Total material cost for filling and priming: under $20.
 
@@ -89,7 +89,7 @@ I'll be honest: if the trim is badly damaged in multiple places, sometimes the b
 
 ## Getting a Clean Final Paint Coat Over Filled Holes
 
-Assuming you've filled and spot-primed correctly, painting over the repairs is just normal trim painting. But a few things I've learned the hard way:
+Assuming you've filled and spot-primed correctly, painting over the repairs is just normal trim painting. But a few details are worth getting right:
 
 Use a brush, not a roller, for finish coats on trim. A 2.5" angled sash brush gives you control and leaves a cleaner edge. Foam rollers leave a texture that doesn't match brush-applied paint and the filled spots will look different.
 

@@ -34,7 +34,7 @@ That said, not every water-stained ceiling is a disaster. Plenty of water damage
 
 ## First Things First: Stop the Water
 
-This sounds obvious, but you'd be surprised how often I see homeowners patching over damage before they've confirmed the source is gone. This is a common and costly mistake on rental property rehabs. The ceiling gets skim-coated, primed, painted, and the job is considered done.  Thirty days later, the same stain reappears in the same spot. The roof flashing was still leaking. The result is doing the job twice.
+This sounds obvious, but patching over damage before confirming the source is gone is one of the most common and costly mistakes, especially on rental property rehabs. Picture the usual sequence: the ceiling gets skim-coated, primed, painted, and the job is considered done. Thirty days later, the same stain reappears in the same spot because the roof flashing was still leaking. The result is doing the job twice. Before any repair, trace the water to its origin, fix it, and then watch the area through at least one rainstorm or several uses of the nearby plumbing fixture.
 
 Before you touch the drywall, you need to confirm the moisture source is fixed and the material is dry. Not "it looks dry." Actually dry.
 
@@ -86,7 +86,7 @@ Professional drywall repair for a small to medium patch (say, 1 to 4 square feet
 
 If mold remediation is involved, that's a separate line item. Expect $500 to $1,500 for contained small-area remediation by a certified professional. Full room remediation climbs fast from there.
 
-What surprised me, looking at this market over the past year, is how much the labor rate on small drywall repairs has jumped. When I started out, a handyman would patch a ceiling for $75 to $100. Today, that same patch in most metro areas runs $200 minimum, and in high cost-of-living cities like Denver or Boston it's closer to $300 to $400. The materials haven't changed that much. The skilled labor shortage in trades has.
+Labor rates on small drywall repairs have climbed in recent years, so budget accordingly. Today, a small ceiling patch in most metro areas runs $200 minimum, and in high cost-of-living cities like Denver or Boston it's closer to $300 to $400. Materials for the same patch have barely changed in price, so the difference comes almost entirely from skilled trade labor being harder to find. That gap is a good reason to handle a simple, dry, mold-free patch yourself.
 
 Worked example: A homeowner in Portland tried to save money by skipping professional mold testing after a washing machine supply line leak soaked a laundry room wall. She patched and painted. Four months later: visible mold bloom at the seam and a professional assessment that found mold behind the adjacent wall cavity. Remediation cost: $2,200. Original remediation quote, which she declined: $650. That's a painful lesson in false economy.
 

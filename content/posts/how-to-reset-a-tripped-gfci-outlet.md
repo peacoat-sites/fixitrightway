@@ -74,13 +74,13 @@ Brand-new GFCI outlets can occasionally fail to reset out of the box. Leviton an
 
 ## How to Find a GFCI That's Tripped in a Hidden Location
 
-Here's something I get asked about constantly. The outlet that's dead isn't a GFCI, but somewhere upstream there's a GFCI that tripped. Where is it?
+A common problem: the outlet that's dead isn't a GFCI, but somewhere upstream there's a GFCI that tripped. Where is it?
 
 Start in the bathroom. There's almost always one there. Check the garage. Check the kitchen, especially near the sink. Check outside outlets (there's usually a GFCI near a door or on an exterior wall). If you have a finished basement, check the utility sink area if there is one.
 
 Some electricians wire the GFCI outlet for an entire bathroom circuit to a GFCI breaker in the panel instead of a GFCI outlet. If you can't find a tripped outlet anywhere, open your panel and look for a breaker that's sitting in the middle position (not fully on, not fully off) or has a small test button on its face. That's your GFCI breaker. Push it all the way to off, then back to on.
 
-Older homes sometimes have the GFCI in a completely non-obvious location. I worked on a 1990s house where the bathroom outlets were protected by a GFCI outlet inside a closet. Took a while to find.
+Older homes sometimes have the GFCI in a completely non-obvious location. For example, the GFCI protecting a bathroom's outlets might sit in a closet, a basement, or a garage wall on the other side of the house. If the usual spots turn up nothing, test every outlet in nearby rooms and look at the outlet nearest the dead ones, since the protecting GFCI is often upstream on the same circuit.
 
 ## The One Situation Where You Should Not DIY This
 

@@ -30,7 +30,7 @@ Your shower drain is slow. Not standing-in-water slow, but that creeping ankle-d
 
 The good news: you can almost certainly fix this yourself in under an hour, with tools you already own, for free. No Drano. No plumber. Here's how.
 
-## Why I Don't Recommend Chemical Drain Cleaners Here
+## Why Chemical Drain Cleaners Aren't Recommended Here
 
 | Method | Time Required | Cost | Effectiveness | Best For |
 | --- | --- | --- | --- | --- |

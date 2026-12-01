@@ -49,7 +49,7 @@ If the pipe looks intact, you're good to proceed.
 | Heat lamp/space heater | 30-45 minutes | Unknown frozen location, hands-off approach | Safe |
 | Warm water pour | 10-15 minutes | Exposed copper or galvanized pipes | Safe |
 
-The goal is slow, even heat applied to the section of pipe that's frozen. The mistake I see most often is people going straight for a propane torch. Don't. Under a sink, you've almost certainly got wood cabinetry, particle board shelving, cleaning supplies, and other flammable stuff within inches of the pipe. Open flame in that space is genuinely dangerous, and it also heats the pipe too fast and unevenly, which can crack it even without a pre-existing split.
+The goal is slow, even heat applied to the section of pipe that's frozen. The most common mistake is going straight for a propane torch. Don't. Under a sink, you've almost certainly got wood cabinetry, particle board shelving, cleaning supplies, and other flammable stuff within inches of the pipe. Open flame in that space is genuinely dangerous, and it also heats the pipe too fast and unevenly, which can crack it even without a pre-existing split. If you're tempted to reach for a torch, reach for a hair dryer instead.
 
 Here's what actually works, in order of what I'd reach for first:
 

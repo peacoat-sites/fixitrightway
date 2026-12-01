@@ -32,7 +32,7 @@ So before you call anyone, before you open a single electrical panel, let's figu
 
 ## Start Here: The Checks That Solve Most Problems
 
-You might be wondering if this is some condescending "did you check if it's plugged in" routine. It's not. These are real diagnostic steps that I watch licensed electricians overlook when they're in a hurry.
+You might be wondering if this is some condescending "did you check if it's plugged in" routine. It's not. These are real diagnostic steps that even licensed electricians can skip when they're in a hurry, and they solve a large share of dead outlets.
 
 First, test the device you're plugging in somewhere else. Two minutes of testing can save a service call, since the problem is often the device itself rather than the outlet.
 
@@ -53,7 +53,7 @@ Quick diagnostic logic, in order:
 
 If the GFCI and breaker checks came up empty, you're likely looking at a loose wire connection or a failed receptacle. Both are fixable. Neither requires an electrician unless you find something unexpected inside the box.
 
-Here's what I want you to know before you touch anything: cut the power at the breaker first, then verify it's off with a [non-contact voltage tester](https://www.amazon.com/s?k=non-contact+voltage+tester&tag=contentportfo-20). A Klein Tools NCVT-3 runs about $23 at Home Depot and it's the single most useful tool I keep in my truck. Don't trust the breaker label. Test the outlet anyway. Labels in older panels lie.
+Before you touch anything, cut the power at the breaker, then verify it's off with a [non-contact voltage tester](https://www.amazon.com/s?k=non-contact+voltage+tester&tag=contentportfo-20). A basic model like the Klein Tools NCVT-3 is a good pick and costs about $23, which makes it one of the most useful tools you can keep in a toolbox. Check that the tester lights up on a known live outlet first, so you know it works. Don't trust the breaker label. Test the outlet anyway. Labels in older panels lie.
 
 Once you've confirmed zero voltage, remove the [outlet cover plate](https://www.amazon.com/s?k=electrical+outlet+cover+plate&tag=contentportfo-20) (one screw, usually), then unscrew the receptacle from the box with a flathead or #2 Phillips. Pull it out carefully. You've got several inches of wire in there, so don't yank.
 
@@ -108,7 +108,7 @@ Call a licensed electrician if:
 
 Pulling a permit for outlet work is something a lot of homeowners skip. Whether you need one varies by municipality. In most jurisdictions, replacing a like-for-like outlet on an existing circuit doesn't require a permit. Adding circuits, moving outlets, or doing panel work almost always does. If you're selling your house in the next few years, unpermitted electrical work can complicate the sale. Worth knowing.
 
-One scenario from my own work that sticks with me: a homeowner in my area, early 2025, fixed what he thought was a dead outlet by replacing it. The outlet worked. What he didn't notice was that the wire feeding it had a nick in the insulation that was resting against the metal box. Six months later, an insurance claim. The outlet wasn't the real problem. That's the thing about electrical work: the failure you can see isn't always the one that matters.
+Here is a scenario worth keeping in mind. Say a homeowner replaces what looked like a dead outlet, and the new outlet works. What he doesn't notice is that the wire feeding it has a nick in the insulation resting against the metal box. Months later, that damaged wire could cause a fault or fire. The outlet wasn't the real problem. So when you have the outlet out, inspect the cable insulation for nicks, cracks, or bare spots, and check that no conductor touches the metal box. The failure you can see isn't always the one that matters.
 
 ## Sources
 

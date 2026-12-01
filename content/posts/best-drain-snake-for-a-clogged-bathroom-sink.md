@@ -42,7 +42,7 @@ Here's what actually works.
 
 ## The Clog You're Actually Dealing With
 
-Bathroom sink drains follow a predictable path: straight down from the drain stopper, through a P-trap (that curved section under the cabinet), then into the wall. The clog almost never lives past the P-trap. I've snaked hundreds of these, and maybe five percent required going deeper than two feet.
+Bathroom sink drains follow a predictable path: straight down from the drain stopper, through a P-trap (that curved section under the cabinet), then into the wall. The clog almost never lives past the P-trap. Only a small share of sink clogs, roughly five percent, sit deeper than two feet. If a snake passes the P-trap and the drain is still slow, that is the point to suspect the wall pipe rather than the trap.
 
 What fills that space is mostly hair. Hair wrapped around the pivot rod (the horizontal rod connected to your stopper), hair sitting at the top of the drain, hair compacted in the P-trap with a layer of soap scum holding it together like some kind of biological grout. The fix requires either pulling that mass out or breaking it up enough to flush through.
 

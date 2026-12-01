@@ -26,7 +26,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-I watched a homeowner spend three hours on YouTube videos last Tuesday before texting me a photo of a hole in her daughter's bedroom wall. Not a tiny nail hole. A proper gouge, maybe eight inches across, surrounded by drywall dust and the kind of damage that happens when someone's moved furniture too aggressively or a stray baseball found its way indoors. She was convinced she needed to call a drywall guy. She didn't. Neither do you, unless the hole's the size of a grapefruit or you're genuinely out of patience.
+Say you find a hole in a bedroom wall. Not a tiny nail hole. A proper gouge, maybe eight inches across, surrounded by drywall dust, the kind of damage that happens when furniture gets moved too aggressively or a stray baseball finds its way indoors. Your first thought might be to call a drywall guy. You don't need to. Skip the three hours of video tutorials and start with the size check: if the hole is under about 12 inches and the studs are intact, this is a DIY job. Call a pro only if the hole is the size of a grapefruit or larger in a way that involves framing, or if you're genuinely out of patience.
 
 Patching a large hole in drywall is more forgiving than many people assume. You sand, you fill, you sand again. The process takes longer than you think but costs less and requires way fewer special tools than the internet suggests. And honestly, the results from a DIY patch usually look fine once it's painted, which is all that matters.
 
@@ -53,7 +53,7 @@ Also check what's behind the hole. Knock around it gently. If you hear hollow th
 
 Here's where the internet sells you a fantasy. You do not need a special drywall repair kit costing $45. You do not need a heated drying cabinet or a professional tape dispenser. What you need costs less than the price of a coffee maker.
 
-First: a putty knife. Get two, ideally. A 4-inch for initial filling and a wider 10-inch blade for feathering and final coats. I use a Marshalltown Trowel (about $8 each), nothing fancy. A Husky from Home Depot works fine too. You're spending maybe $16 total.
+First: a putty knife. Get two, ideally. A 4-inch for initial filling and a wider 10-inch blade for feathering and final coats. A Marshalltown (about $8 each) is a solid choice, nothing fancy. A Husky from Home Depot works fine too. You're spending maybe $16 total.
 
 [Joint compound](https://www.amazon.com/s?k=joint+compound+drywall+5+gallon&tag=contentportfo-20). This is the white stuff that hardens as it dries. Go with all-purpose compound (USG Durabond or DAP Fast 'N Final, $8 a bucket, gets you through most residential holes) or opt for Sheetrock's lightweight compound if you find sanding soothing rather than soul-crushing. As of 2026, a standard five-gallon bucket of all-purpose runs $8 to $12 and lasts through multiple patches.
 
@@ -81,7 +81,7 @@ Second coat: This is where the real blending happens. Using your 10-inch or wide
 
 Timing matters. Don't rush the drying. Applying a coat while the previous one is still tacky can result in a lumpy, cracked finish. Dust your compound bucket and let gravity do its job. Check the surface. If it's bone-dry and hard, sand. If it's still slightly soft, wait another hour.
 
-A real scenario from last winter: A reader, Tom from Portland, sent me photos of a hole his kid's door handle had punched through during a rough housing session. Roughly ten inches across, with one edge where the drywall paper was torn. His initial instinct was to patch just the paper and compound over it. I suggested reinforcing with mesh tape and three coats. He followed the steps, used leftover compound from a previous repair, and texted back that the final result looked "honestly invisible" once painted. Total time: two and a half hours across two days, with drying time built in. He saved the $250 to $300 a contractor would've cost and learned he's capable of this.
+Here's a hypothetical example. Say a door handle punched a hole about ten inches across, with one edge where the drywall paper is torn. The tempting shortcut is to patch just the paper and smear compound over it. Don't. Cut away the loose paper, reinforce the hole with mesh tape, and apply three thin coats. Using leftover compound from a previous repair works fine. Budget about two and a half hours of work spread across two days, with drying time built in. Once it's primed and painted, the patch should be hard to spot, and you skip the $250 to $300 a contractor would charge.
 
 ## Why your first patch might look rough, and that's okay
 

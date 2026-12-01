@@ -26,17 +26,17 @@ faqs:
     a: "A 12x14 room with four standard corners takes an experienced DIYer about 3 to 4 hours including measuring, cutting, and nailing. Budget 5 to 6 hours if it's your first time. This doesn't include caulking and painting, which add another 2 to 3 hours with drying time between coats. You're looking at a full Saturday, realistically, for one room done right."
 ---
 
-Most people assume baseboard installation is a finish carpentry skill that takes years to develop. I thought the same thing, until I tracked down what contractors actually charge for it.
+Most people assume baseboard installation is a finish carpentry skill that takes years to develop. It isn't, and the price contractors charge for it shows how much of the cost is plain labor you can do yourself.
 
-The number that stopped me cold: according to HomeAdvisor's 2025 cost data, professional baseboard installation runs between $4.50 and $7.00 per linear foot installed, labor only. On a modest 1,400-square-foot house with roughly 350 linear feet of baseboard, that's $1,575 to $2,450 just for someone to nail trim to your walls. The material itself, decent 3.5-inch colonial-profile MDF from Home Depot, runs about $0.85 to $1.40 per linear foot. The math makes a compelling case for learning this skill yourself.
+Start with the numbers: according to HomeAdvisor's 2025 cost data, professional baseboard installation runs between $4.50 and $7.00 per linear foot installed, labor only. On a modest 1,400-square-foot house with roughly 350 linear feet of baseboard, that's $1,575 to $2,450 just for someone to nail trim to your walls. The material itself, decent 3.5-inch colonial-profile MDF from Home Depot, runs about $0.85 to $1.40 per linear foot. The math makes a compelling case for learning this skill yourself.
 
-I'll be honest: my first baseboard job looked like something installed during an earthquake. Gaps at the corners. Pieces that didn't quite reach the floor. One section where I had genuinely no idea what went wrong and just caulked it aggressively and hoped nobody looked too close. But I've now done it on dozens of projects, and what surprised me was how predictable the mistakes are. Almost every beginner blows it on the same three things. This article is about those things, and how to avoid them.
+Be prepared for a rough first attempt. Typical beginner results include gaps at the corners, pieces that don't quite reach the floor, and joints that get buried in caulk to hide a miscut. The good news is that the mistakes are predictable. Almost every beginner blows it on the same three things: measuring at the wrong height, mitering inside corners that aren't square, and skipping the caulk. This article covers those things and how to avoid them.
 
 ## The Tools That Actually Matter
 
 Skip the advice that says you need a miter saw to do this. You don't, technically. What you need is *accurate* cuts, and a quality miter saw makes accurate cuts easier. A [10-inch compound miter saw](https://www.amazon.com/s?k=10+inch+compound+miter+saw&tag=contentportfo-20) (the Ryobi TSSC10J1 runs about $249 at Home Depot as of July 2026) will handle every cut in baseboard installation. A sliding compound miter saw gives you a wider crosscut capacity but isn't necessary for baseboard narrower than 6 inches.
 
-What beginners consistently skip, and regret, is a decent [stud finder](https://www.amazon.com/s?k=stud+finder&tag=contentportfo-20). The Zircon MetalliScanner i520 ($35) has saved me more times than I can count. You're nailing into studs and the bottom wall plate, and guessing wrong means a nail that hits nothing and a hole you have to patch. Speaking from experience: drywall anchors are not an acceptable substitute for hitting a stud with finish trim.
+What beginners consistently skip, and regret, is a decent [stud finder](https://www.amazon.com/s?k=stud+finder&tag=contentportfo-20). The Zircon MetalliScanner i520 ($35) is a solid choice for this job. You're nailing into studs and the bottom wall plate, and guessing wrong means a nail that hits nothing and a hole you have to patch. Drywall anchors are not an acceptable substitute for hitting a stud with finish trim.
 
 The other thing worth mentioning: buy a [15-gauge or 16-gauge finish nailer](https://www.amazon.com/s?k=finish+nailer+15+gauge&tag=contentportfo-20) if you're doing more than one room. A brad nailer (18-gauge) technically works but leaves small-diameter nails that don't hold well in MDF, which is what most modern baseboard is made of. Hand-nailing with a hammer is absolutely possible, but you'll need a nail set, patience, and a willingness to occasionally put a dent in the wood when you miss.
 
@@ -54,7 +54,7 @@ Here's where a lot of beginners overspend or under-buy without knowing it. The c
 
 MDF is the contractor default for most painted baseboard installs today, and honestly it's the right call for beginners: it's dimensionally stable, takes paint beautifully, and cuts cleanly without the grain tearout you sometimes get with solid pine. The weakness is moisture. In a bathroom or laundry room, the bottom edge of MDF will wick water and swell, so use PVC or composite there.
 
-What surprised me when I dug into this: the NAHB (National Association of Home Builders) estimated in their 2023 cost survey that trim materials represent only about 15 to 20 percent of the total installed cost. The labor eats the rest. Which reinforces why doing this yourself, even slowly, makes financial sense.
+Labor is where most of the money goes: the NAHB (National Association of Home Builders) estimated in their 2023 cost survey that trim materials represent only about 15 to 20 percent of the total installed cost. The labor eats the rest. That reinforces why doing this yourself, even slowly, makes financial sense.
 
 ## Measuring, Planning, and the Mistake That Costs You Money
 
@@ -66,7 +66,7 @@ For a room with four standard square corners, you'll have:
 - Four inside corners (where two walls meet inward)
 - Zero or more outside corners (where trim wraps a protruding wall or column)
 
-Inside corners: I coped mine for years before I understood why. The reason is that your walls are almost certainly not 90 degrees. Most interior corners measure between 88 and 92 degrees, and a 45/45 miter at a non-90 corner leaves a gap. Coping, where you cut the profile of the first piece into the end of the second piece with a coping saw, leaves a tight joint regardless of the actual corner angle. For beginners who don't want to cope: butt the first piece into the corner flat, then cut the second piece at the actual corner angle (measure it with a digital angle finder, the Empire Level model 36 runs about $22) and test-fit before nailing. It won't be perfect but it'll be close.
+Inside corners: cope them. The reason is that your walls are almost certainly not 90 degrees. Most interior corners measure between 88 and 92 degrees, and a 45/45 miter at a non-90 corner leaves a gap. Coping, where you cut the profile of the first piece into the end of the second piece with a coping saw, leaves a tight joint regardless of the actual corner angle. For beginners who don't want to cope: butt the first piece into the corner flat, then cut the second piece at the actual corner angle (measure it with a digital angle finder, the Empire Level model 36 runs about $22) and test-fit before nailing. It won't be perfect but it'll be close.
 
 Outside corners are mitered. Measure the actual angle, divide by two, set your saw to that. Outside corners are rarely exactly 45 degrees in residential houses.
 

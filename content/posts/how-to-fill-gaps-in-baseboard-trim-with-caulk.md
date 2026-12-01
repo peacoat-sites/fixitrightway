@@ -26,11 +26,11 @@ faqs:
     a: "The three most common reasons: you painted too soon, the gap was too wide without backer rod, or you used the wrong product (painter's putty or a rigid caulk in a high-movement area). Check all three before redoing the job."
 ---
 
-Most homeowners who ask me about caulking baseboards are thinking about it all wrong. They're treating it like a finishing touch when it's actually a functional repair, one that determines whether your paint holds, whether drafts sneak through, and whether your trim looks like it was installed by a professional or by someone who really hoped nobody would look too close.
+Most people who plan to caulk baseboards are thinking about it all wrong. They treat it like a finishing touch when it's actually a functional repair, one that determines whether your paint holds, whether drafts sneak through, and whether your trim looks professionally installed or like someone hoped nobody would look too close.
 
-I'll be honest: I spent the first few years of my career barely paying attention to baseboard gaps. Slap some caulk on it, move on. Then I started getting called back on jobs where paint was cracking along the trim line within six months, and I had to figure out why. What surprised me was how much of it traced back to rushing the caulk step, or using the wrong product, or skipping it entirely on gaps that were just a little too wide.
+Caulking is easy to treat as an afterthought: slap some caulk on it and move on. That shortcut is a common reason paint cracks along the trim line within months. Most of those failures trace back to rushing the caulk step, using the wrong product, or skipping it entirely on gaps that were just a little too wide. If paint is already cracking along your trim, check those three things first.
 
-Here's what I know now after two decades of looking at other people's walls: done correctly, caulking baseboard gaps takes maybe forty minutes for an average room and costs under $15 in materials. Done wrong, you're repainting within a year.
+Here's the payoff for doing it right: caulking baseboard gaps takes roughly forty minutes for an average room and costs under $15 in materials. Done wrong, you're repainting within a year.
 
 ## Why Gaps Form (And Why It Matters Which Kind You Have)
 
@@ -38,7 +38,7 @@ Baseboard trim gaps aren't all the same, and the fix depends heavily on what you
 
 The gap between the top of your baseboard and the drywall? That's almost always caused by the drywall not being cut flush to the floor, or the baseboard bowing slightly away from the wall. Common in older homes, common in rooms with humidity swings. This gap gets caulk, full stop.
 
-The gap between the bottom of the baseboard and the floor is trickier. If you have hardwood or tile, that gap might be there intentionally as an expansion joint, especially with hardwood floors. Filling it too rigidly with a standard latex caulk can actually telegraph cracks later as the floor moves. In those cases I use a paintable, flexible sealant, not a rigid one. If you have carpet, there usually isn't a visible gap.
+The gap between the bottom of the baseboard and the floor is trickier. If you have hardwood or tile, that gap might be there intentionally as an expansion joint, especially with hardwood floors. Filling it too rigidly with a standard latex caulk can actually telegraph cracks later as the floor moves. In those cases, use a paintable, flexible sealant, not a rigid one. If you have carpet, there usually isn't a visible gap.
 
 Then there are the inside corners where two pieces of baseboard meet, and the outside corners. Inside corners on baseboard are almost never mitered properly (even when they are, seasonal movement will open them back up). These want caulk. Outside corners, if they're tight, usually don't need it, but if there's visible separation, a thin bead seals it.
 
@@ -46,13 +46,13 @@ One thing you'll notice when you get down close: gaps at the wall-to-trim line a
 
 ## What to Buy
 
-As of July 2026, the two products I reach for most on baseboard jobs are [DAP Alex Plus](https://www.amazon.com/s?k=dap+alex+plus+caulk&tag=contentportfo-20) (about $5 per tube at most home improvement stores) and [GE Siliconized Latex Sealant](https://www.amazon.com/s?k=ge+siliconized+latex+sealant&tag=contentportfo-20) (around $7). Both are paintable, which matters because clear silicone, while more waterproof, will never accept latex paint properly and you'll end up with a glossy line that catches light and looks terrible.
+As of July 2026, the two products best suited to most baseboard jobs are [DAP Alex Plus](https://www.amazon.com/s?k=dap+alex+plus+caulk&tag=contentportfo-20) (about $5 per tube at most home improvement stores) and [GE Siliconized Latex Sealant](https://www.amazon.com/s?k=ge+siliconized+latex+sealant&tag=contentportfo-20) (around $7). Both are paintable, which matters because clear silicone, while more waterproof, will never accept latex paint properly and you'll end up with a glossy line that catches light and looks terrible.
 
-Here's a quick comparison of the products I actually use:
+Here's a quick comparison of the common products for this job:
 
 | Product | Price (2026) | Paintable | Flexibility | Best For | Notes |
 |---|---|---|---|---|---|
-| DAP Alex Plus | ~$5/tube | Yes | Moderate | Wall-to-trim gaps, corners | Most versatile; my default |
+| DAP Alex Plus | ~$5/tube | Yes | Moderate | Wall-to-trim gaps, corners | Most versatile; a good default |
 | GE Siliconized Latex | ~$7/tube | Yes | Higher | Floors with movement | Better for hardwood floor gaps |
 | Loctite PL Polyurethane | ~$9/tube | Yes (after cure) | Very high | Gaps wider than 3/8" | Overkill for most baseboard work |
 | 100% Silicone | ~$6/tube | No | Highest | Wet areas only | Do NOT use on painted trim |
@@ -68,15 +68,15 @@ First, prep. This is where most DIYers lose the job before they start.
 
 Clean the gap. Not with a damp cloth, because moisture is the enemy right now. A dry brush or a can of compressed air. Any dust, drywall crumble, or old dried caulk that's cracking away needs to come out. If there's old caulk that's still adhered but painted over twenty times and looks more like rubber boot material, get a putty knife and a caulk remover tool (Homax makes a decent one for about $8) and pull it out. Applying new caulk over failed old caulk is one of those things that feels like it saves time and costs you time later.
 
-If the gap is wider than about a quarter inch, you'll need to back-fill it with [backer rod](https://www.amazon.com/s?k=backer+rod+foam+weatherstripping&tag=contentportfo-20) before caulking. Backer rod is closed-cell foam rope that you press into the gap with a putty knife or your finger. It gives the caulk something to bond to at a shallow depth, which actually makes the caulk more flexible and less likely to crack. You can find it at any hardware store, usually in the weatherstripping aisle, for around $4 for a 20-foot roll. I didn't use backer rod for years and kept wondering why wide gaps kept cracking. That was the answer.
+If the gap is wider than about a quarter inch, you'll need to back-fill it with [backer rod](https://www.amazon.com/s?k=backer+rod+foam+weatherstripping&tag=contentportfo-20) before caulking. Backer rod is closed-cell foam rope that you press into the gap with a putty knife or your finger. It gives the caulk something to bond to at a shallow depth, which actually makes the caulk more flexible and less likely to crack. You can find it at any hardware store, usually in the weatherstripping aisle, for around $4 for a 20-foot roll. Skipping it is the most common reason wide gaps keep cracking, because caulk with no support behind it can't flex properly.
 
 Cut your caulk tube tip at a 30 to 45-degree angle, and cut it small, smaller than you think. A 1/8" opening is usually right for baseboard work. Most people cut too wide and then spend twice as long trying to clean up the overflow.
 
 Run a steady, continuous bead. Keep the gun moving at a consistent pace. If you stop mid-run, you'll get a blob. If you go too fast, you'll get skips. The right pace is about 1 to 2 feet every 3 to 4 seconds, and you'll find your rhythm after the first few feet.
 
-Smooth it immediately, before a skin forms. I use my finger, slightly damp (not wet, just damp from a quick touch of a water-dampened rag). One continuous stroke, light pressure. Don't go back over the same spot twice or you'll pull the caulk up. Wipe your finger on the rag after each pass. Some people swear by a plastic smoothing tool, which runs about $3, and it does give a cleaner profile if you're trying to minimize the visible bead.
+Smooth it immediately, before a skin forms. Use your finger, slightly damp (not wet, just damp from a quick touch of a water-dampened rag). One continuous stroke, light pressure. Don't go back over the same spot twice or you'll pull the caulk up. Wipe your finger on the rag after each pass. Some people swear by a plastic smoothing tool, which runs about $3, and it does give a cleaner profile if you're trying to minimize the visible bead.
 
-Let it dry completely before painting. DAP Alex Plus says 30 minutes to skin over, but I give it at least 2 hours before painting, and overnight if I'm not in a rush. Painting over wet caulk causes it to wrinkle as it finishes curing, and that wrinkle will show through your paint.
+Let it dry completely before painting. DAP Alex Plus says 30 minutes to skin over, but wait at least 2 hours before painting, and overnight if you're not in a rush. Painting over wet caulk causes it to wrinkle as it finishes curing, and that wrinkle will show through your paint.
 
 ## Where It Goes Wrong: Three Real Scenarios
 

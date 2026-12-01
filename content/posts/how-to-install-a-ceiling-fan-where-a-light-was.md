@@ -26,7 +26,7 @@ faqs:
     a: "In most jurisdictions, a straight fixture swap (same box location, no new wiring) doesn't require a permit. Running new wire, adding a circuit, or upgrading the electrical panel always does. When in doubt, call your local building department: it's a free two-minute call, and the fine for unpermitted electrical work during a home sale inspection is significantly more expensive than the permit would have been."
 ---
 
-Roughly 47% of ceiling fan installations in the U.S. happen in a room that already had a light fixture. That number comes from ENERGY STAR's installer data, and it makes sense: most bedrooms and living rooms were wired for light before fans were common, and swapping in a fan is one of the few electrical upgrades that genuinely pays back in comfort and on your utility bill. The problem is that nearly every guide I've seen either breezes past the parts that actually trip people up or buries them in so many disclaimers that you can't find the useful information.
+Roughly 47% of ceiling fan installations in the U.S. happen in a room that already had a light fixture. That number comes from ENERGY STAR's installer data, and it makes sense: most bedrooms and living rooms were wired for light before fans were common, and swapping in a fan is one of the few electrical upgrades that genuinely pays back in comfort and on your utility bill. The problem is that many guides either breeze past the parts that actually trip people up or bury them in so many disclaimers that you can't find the useful information.
 
 Let me fix that.
 
@@ -38,7 +38,7 @@ A common mistake is installing a fan over an existing plastic box without checki
 
 So before you do anything else: look up into the canopy of your existing light and identify the box. If it's plastic and just nailed to a joist, it needs to go. Your options:
 
-**[Fan-rated brace bar](https://www.amazon.com/s?k=ceiling+fan+brace+bar&tag=contentportfo-20) (best for most installs):** The Westinghouse 0101800 or Saf-T-Brace by Hampton Bay, around $14-$18 at any big-box store, installs from below with no attic access. You insert it through the existing hole, expand it between joists, and mount the fan to the steel plate. Rated for fans up to 70 lbs. This is what I use on 90% of remodels where attic access is a hassle.
+**[Fan-rated brace bar](https://www.amazon.com/s?k=ceiling+fan+brace+bar&tag=contentportfo-20) (best for most installs):** The Westinghouse 0101800 or Saf-T-Brace by Hampton Bay, around $14-$18 at any big-box store, installs from below with no attic access. You insert it through the existing hole, expand it between joists, and mount the fan to the steel plate. Rated for fans up to 70 lbs. This is usually the best choice for remodels where attic access is a hassle.
 
 **New fan-rated box with attic access:** If you can get above, a $6 metal box screwed directly to a joist is the most solid option you can make. It's overkill-level reliable. Downside: you need to fish up there.
 
@@ -100,7 +100,7 @@ First: aluminum wiring. Homes built between roughly 1965 and 1973 sometimes used
 
 Second: no ground wire. Older homes sometimes have just black and white, with no bare copper or green ground wire. Ceiling fans technically require a ground. You can install a GFCI-protected circuit as an alternative in some cases, but honestly, if your home has ungrounded boxes throughout, a licensed electrician should assess the situation before you add any device with a motor.
 
-A quick scenario from my files: older home in a Chicago suburb, homeowner installed a fan without a ground wire and used the old steel conduit as a de-facto ground path. Functioned fine for two years. Then a plumber modified the conduit run for a bathroom renovation, broke the continuity, and suddenly there was a fault path to the fan blades. Nobody got hurt, but it was a real near-miss. The right fix cost $190 in electrician time to properly ground the circuit. The wrong assumption cost a lot more in anxiety.
+Here is a hypothetical example of why a missing ground matters. Say an older home has a fan installed without a ground wire, and the installer relies on old steel conduit as a de-facto ground path. It may work fine for years. Then someone modifies the conduit run during a bathroom renovation and breaks the continuity. Now a fault can energize the fan's metal parts with no safe path back, and nothing trips the breaker. The right fix is to have an electrician properly ground the circuit, which might cost a few hundred dollars. Never treat conduit as a ground unless an electrician has verified it, and have the circuit checked any time plumbing or other work disturbs it.
 
 ## Sources
 

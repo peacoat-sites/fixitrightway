@@ -28,7 +28,7 @@ faqs:
 
 Many kitchen cabinet problems fall into three categories, and none requires a carpenter.
 
-That number stuck with me because I used to assume misaligned cabinet doors meant something structural was wrong. Bad installation. Warped face frame. Cabinet box shifting. I'd mentally brace for a big job before I'd even opened my toolbox. What I found, again and again, was a loose hinge screw or a hinge that just needed a quarter-turn adjustment. The first time I fixed a door in under four minutes while a homeowner watched with disbelief, I realized how badly this topic is under-explained.
+Most people assume a misaligned cabinet door means something structural is wrong: bad installation, a warped face frame, a cabinet box shifting. That assumption leads them to brace for a big job before they open a toolbox. In most cases the cause is a loose hinge screw or a hinge that needs a quarter-turn adjustment. Check those two things first, and a door can often be fixed in under four minutes.
 
 So let's fix that.
 
@@ -36,7 +36,7 @@ So let's fix that.
 
 Here's what most people don't realize: kitchen cabinet doors move constantly. Temperature swings, humidity changes (especially near the dishwasher or sink), the weight of the door itself over years of use, and just the repeated motion of opening and closing all conspire to shift things out of place. The Wood Products Council estimates that wood substrates in kitchens experience humidity-driven dimensional change of up to 1% per 4% change in relative humidity. That sounds small until you picture a 14-inch-wide door swinging an eighth of an inch toward or away from its neighbor. That's enough to create a visible gap or a binding edge.
 
-The three culprits, in order of how often I see them:
+The three culprits, in order of how often they cause the problem:
 
 1. Loose hinge mounting screws (most common by a wide margin)
 2. European-style cup hinge out of adjustment (the three-screw adjustable hinges on virtually every cabinet built since the mid-1990s)
@@ -78,7 +78,7 @@ Here's the key insight that makes this approachable: the three adjustment screws
 
 **Up/down:** You loosen the mounting screws at the baseplate slightly and slide the whole hinge up or down in its slotted mounting holes. Snug the screws back when you've got it right.
 
-Blum publishes a hinge adjustment diagram on their website that I've handed to more homeowners than I can count. It's clearer than anything I could draw. But honestly, the physical process is: turn screw, close door, look at gap, repeat. Takes five minutes once you're not scared of it.
+Blum publishes a hinge adjustment diagram on its website, and it is clearer than most written instructions, so pull it up before you start. The physical process is simple: turn screw, close door, look at gap, repeat. It takes five minutes once you're not scared of it.
 
 ## Fix #3: Replacing a Damaged or Worn Hinge
 

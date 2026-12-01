@@ -70,7 +70,7 @@ Permits for repipes are not optional. I know that's not what anyone wants to hea
 
 One thing inspectors sometimes flag on PEX: UV exposure. PEX degrades when exposed to sunlight over time. Any exterior run or any section near a window needs to be sleeved or covered. This is a real limitation that copper doesn't share, and it's worth knowing before you plan your routing.
 
-## How I'd Actually Approach a Full House Repipe
+## How to Actually Approach a Full House Repipe
 
 Planning matters more than the pipe material. Start by mapping your existing supply lines, locate your main shutoff, your hot water heater, and every fixture. Count your fixtures: toilets, sinks, showers, tubs, dishwasher, washing machine, outdoor hose bibs, refrigerator line if applicable.
 

@@ -26,7 +26,7 @@ faqs:
     a: "Seal it. Full stop. Unsealed cement-based grout in a wet area absorbs soap scum, mildew, and mineral deposits and becomes nearly impossible to clean without harsh chemicals that further degrade the grout. Sealing is a 20-minute job and protects everything you just put hours into."
 ---
 
-Most homeowners who end up regrouting their shower put it off for way too long. Not because they're lazy. Because they look at that cracked, moldy grout and genuinely don't know if they're looking at a $15 fix or a $1,500 tile replacement job. Here's what I tell people when they describe it to me: if your tile is solid and your grout is just ugly or deteriorating, you can almost certainly handle this yourself for under $60 in materials and a weekend afternoon.
+Most homeowners who end up regrouting their shower put it off for way too long. Not because they're lazy. Because they look at that cracked, moldy grout and genuinely don't know if they're looking at a $15 fix or a $1,500 tile replacement job. Here's the rule of thumb: if your tile is solid and your grout is just ugly or deteriorating, you can almost certainly handle this yourself for under $60 in materials and a weekend afternoon.
 
 The work itself isn't complicated. The part people get wrong is preparation, specifically not removing enough of the old grout before they start applying new product over the top of it. Skipping this step can turn a $60 project into a $400 do-over. This article is going to walk you through doing it right the first time.
 
@@ -38,7 +38,7 @@ One thing worth knowing upfront: not all grout failure looks the same, and the c
 
 Grout is porous. Even sealed, it absorbs water vapor over years of daily showers, and eventually it breaks down. Most residential shower grout that sees regular use starts showing real wear somewhere between 8 and 15 years, though cheap [sanded grout](https://www.amazon.com/s?k=sanded+grout+bag&tag=contentportfo-20) in high-traffic showers can deteriorate faster. The good news is that regrouting doesn't require removing tile. You're pulling out the old grout to a sufficient depth and pressing in fresh material.
 
-Here's the part I wish someone had told me 20 years ago: you don't need to remove every trace of old grout. You need to remove enough that the new grout has depth to bond and won't just pop out. The rule of thumb is 2mm minimum. In a typical 3/16" joint, that's roughly two-thirds of the depth. A lot of DIY guides skip that number entirely, which is why so many regrouting jobs look good for three months and then start crumbling again.
+Here's the part most people never hear: you don't need to remove every trace of old grout. You need to remove enough that the new grout has depth to bond and won't just pop out. The rule of thumb is 2mm minimum. In a typical 3/16" joint, that's roughly two-thirds of the depth. A lot of DIY guides skip that number entirely, which is why so many regrouting jobs look good for three months and then start crumbling again.
 
 You're also going to need to decide whether to use sanded or unsanded grout. The dividing line is joint width. For anything under 1/8" (common with small mosaic tile), use unsanded. For wider joints (most standard 4x4 or subway tile installations), use sanded. Using unsanded in a wide joint gives you grout that shrinks as it cures and cracks. Using sanded in a narrow joint scratches polished or glass tile surfaces. The grout bag at the store will tell you the right range, but the manufacturer's spec sheet, not the bag front, has the real detail.
 
@@ -56,7 +56,7 @@ The single most important tool is a grout saw or oscillating multi-tool with a g
 | Grout removal blades (oscillating) | $15-$25 | Fein or Bosch; buy 2, they dull |
 | Sanded grout (10 lb bag) | $12-$22 | Laticrete 1500 or Mapei Ultracolor Plus |
 | Grout float | $8-$14 | Rubber float, not plastic |
-| Grout sealer | $10-$20 | Aqua Mix Sealer's Choice Gold is my go-to |
+| Grout sealer | $10-$20 | Aqua Mix Sealer's Choice Gold is a popular penetrating option |
 | Caulk (color-matched) | $6-$12 | Polyblend Plus or Laticrete Latasil for corners |
 | Margin trowel | $8-$12 | Optional but helpful for mixing |
 | Sponges (2-pack) | $5-$8 | Hydra or DTA large tile sponges |
@@ -71,7 +71,7 @@ Vacuum the shower first. Then get a bright work light and look at every grout jo
 
 With your oscillating tool and a carbide grout blade, run along the center of each joint. Keep the tool moving. If you hold it still, you'll nick the tile edge. The goal is to cut down to 2-3mm depth, not to excavate to the substrate. You'll hear and feel the difference between cutting grout and hitting tile. After a few joints, you'll get a feel for the pressure needed.
 
-After removal, vacuum everything, then wipe joints with a damp sponge and let it dry for 30 minutes. Here's the detail most guides leave out: after vacuuming, blow compressed air across the joints if you have a can or compressor. Grout dust in the joint bottoms interferes with adhesion more than most people expect. I learned that one from a tile setter I worked with in 2011 who had been in the trade for 30 years, and he was right.
+After removal, vacuum everything, then wipe joints with a damp sponge and let it dry for 30 minutes. Here's the detail most guides leave out: after vacuuming, blow compressed air across the joints if you have a can or compressor. Grout dust in the joint bottoms interferes with adhesion more than most people expect, and a joint that looks clean can still hold a fine layer of it. Run a fingertip along a joint after dusting. If it comes away powdery, clean it again.
 
 ## Mixing and Applying New Grout
 
@@ -81,19 +81,19 @@ Mix your grout to the consistency of peanut butter, not hummus. Too wet, and it 
 
 Pack the grout into joints using your [rubber float](https://www.amazon.com/s?k=rubber+grout+float&tag=contentportfo-20) held at roughly 45 degrees, pressing firmly across the joint at an angle (not along it). This forces grout down into the joint rather than dragging it back out. Work a 4-6 square foot section at a time. Apply grout, then come back with your float held nearly flat to scrape the excess off the tile face.
 
-Wait. This is the step homeowners get impatient with. Let the grout haze slightly, usually 10-20 minutes depending on temperature and humidity. Then use a damp (not wet) sponge to clean the tile face in circular motions. Wring the sponge frequently. Change your rinse water often. A contractor I know jokes that if you're not changing the bucket every 10 minutes, you're just spreading grout slurry around. He's not wrong.
+Wait. This is the step homeowners get impatient with. Let the grout haze slightly, usually 10-20 minutes depending on temperature and humidity. Then use a damp (not wet) sponge to clean the tile face in circular motions. Wring the sponge frequently. Change your rinse water often. A good benchmark is to swap the bucket about every 10 minutes, because dirty water just spreads grout slurry around the tile instead of removing it.
 
-A worked example from a job I oversaw: a 42-square-foot tiled shower surround with 4x4 tiles on 3/16" joints. Removal stage took 2.5 hours with an oscillating tool. Mixing and application took 90 minutes working in 5-square-foot sections. Cleanup and sponging took another 45 minutes. Total active time: about 5 hours. Final haze buff with a dry cloth the next morning took 15 minutes.
+Here's a hypothetical worked example: say you have a 42-square-foot tiled shower surround with 4x4 tiles on 3/16" joints. A reasonable estimate for removal is 2.5 hours with an oscillating tool. Mixing and application might take 90 minutes working in 5-square-foot sections. Cleanup and sponging could add another 45 minutes. That's 4 hours 45 minutes of active time, or about 5 hours. Plan on a final haze buff with a dry cloth the next morning, which should take around 15 minutes.
 
 ## Corners Get Caulk, Not Grout
 
-This deserves its own section because it's one of the most common and expensive mistakes I see.
+This deserves its own section because it's one of the most common and expensive mistakes in shower regrouting.
 
 Every inside corner joint in your shower, the corners where two walls meet, where the wall meets the floor, where tile meets the tub deck or shower pan, needs flexible caulk, not grout. Always. The reason is simple physics: those surfaces move independently as the building expands and contracts with temperature and humidity changes. Grout is rigid and will crack in those joints every single time, often within a year. When it cracks, water gets behind the tile.
 
 Use a silicone caulk that's color-matched to your new grout. Laticrete Latasil and Custom Building Products Polyblend Plus both make color-matched lines. Apply it with steady pressure, smooth it with a wet finger, and don't shower until it's cured per the manufacturer's spec, usually 24 hours minimum but often 48.
 
-I'll be honest: I skipped the caulk step on my first personal shower regrouting job in 2007 because it seemed fussy. Had a cracked corner joint within eight months. Retapped the tile, checked the substrate, everything was fine. Just the missing caulk. That lesson cost me an afternoon and it stuck.
+It's tempting to skip the caulk step because it seems fussy, but that shortcut is a classic cause of failure. A rigid grout line in a corner will often crack within the first year, and the tile and substrate underneath will be perfectly fine. If you see a cracked corner joint on a newly regrouted shower, tap the nearby tile to confirm it sounds solid, then cut out the grout and replace it with caulk. It's an afternoon of work that's easy to avoid by caulking the corners the first time.
 
 ## Sealing and Cure Time
 

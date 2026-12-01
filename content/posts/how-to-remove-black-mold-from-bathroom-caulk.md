@@ -35,7 +35,7 @@ So before you spend $30 on a mold spray and call it a day, let's talk about what
 
 Fresh mold growth, a few weeks old, light gray or just starting to turn black, sitting on top of the caulk surface, can sometimes be cleaned. If you press on the caulk and it's still pliable, not cracked, and the mold hasn't visibly penetrated below the surface, you've got a real shot.
 
-Old mold is different. Dark black. Embedded. Present for months. Silicone caulk is porous enough at a microscopic level that the mold works its way in and you cannot bleach or scrub your way to a clean result. I've tried. The staining stays, the mold regrows within weeks, and you've wasted time that would've been better spent on a $12 tube of [DAP Kwik Seal Plus](https://www.amazon.com/s?k=dap+kwik+seal+plus+caulk&tag=contentportfo-20) and a Saturday afternoon.
+Old mold is different. Dark black. Embedded. Present for months. Silicone caulk is porous enough at a microscopic level that the mold works its way in and you cannot bleach or scrub your way to a clean result. The staining stays, the mold regrows within weeks, and the time is better spent on a $12 tube of [DAP Kwik Seal Plus](https://www.amazon.com/s?k=dap+kwik+seal+plus+caulk&tag=contentportfo-20) and a Saturday afternoon. If a spot has come back after cleaning once already, treat that as your sign to recaulk.
 
 One honest test: scrub a small area hard with a stiff brush and a baking soda paste, rinse it, let it dry for 24 hours. If the black is still there, it's embedded. Don't fight it. Replace the caulk.
 
@@ -55,7 +55,7 @@ You'll need: household bleach (plain sodium hypochlorite, not "splash-less" or s
 
 **Step 1:** Ventilate. Open the window, turn on the exhaust fan, close the door to keep the vapors from spreading through the house. Bleach off-gases chlorine, and in a small bathroom with no airflow you'll feel it in your eyes and lungs within minutes. This isn't optional.
 
-**Step 2:** Dry the surface first. Bleach works better on a dry surface. Wipe the caulk down with a dry cloth and give it ten minutes if you can. I've skipped this step plenty of times and always regretted it.
+**Step 2:** Dry the surface first. Bleach works better on a dry surface. Wipe the caulk down with a dry cloth and give it ten minutes if you can. Skipping this step dilutes the bleach with leftover water, which weakens it and lets it run off the caulk line.
 
 **Step 3:** Mechanical scrubbing first, this is the step most people skip and it matters. Wet the area, apply baking soda paste (baking soda mixed with just enough dish soap to make it slightly viscous), and scrub with a grout brush. You're removing the surface layer of mold so the bleach penetrates better.
 
@@ -77,7 +77,7 @@ Clean the bare joint with rubbing alcohol and let it dry completely. Bone dry. O
 
 For product choice: in a wet area like a tub or shower surround, use 100% silicone caulk, not siliconized latex. [GE Sealants Advanced Silicone 2](https://www.amazon.com/s?k=ge+sealants+advanced+silicone+2&tag=contentportfo-20) offers a 10-year mold-free guarantee, comes in white, almond, and clear, and costs around $9 to $11 a tube. It uses a fungicide built into the silicone itself, which outperforms standard silicone in preventing regrowth.
 
-Apply with a caulk gun, smooth it with a wet finger or a caulk finishing tool, and don't use the shower for at least 24 hours (48 is better). The biggest application mistake I see is people not taping off the lines first. Blue painter's tape on both sides of the joint gives you a clean edge and keeps you from smearing silicone all over the tile. Pull the tape before the caulk skins over, not after it cures.
+Apply with a caulk gun, smooth it with a wet finger or a caulk finishing tool, and don't use the shower for at least 24 hours (48 is better). The biggest application mistake is skipping the tape. Blue painter's tape on both sides of the joint gives you a clean edge and keeps you from smearing silicone all over the tile. Pull the tape before the caulk skins over, not after it cures.
 
 ## Why It Keeps Coming Back
 

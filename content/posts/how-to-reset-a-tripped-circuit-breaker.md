@@ -23,7 +23,7 @@ faqs:
   - q: "My breaker won't reset at all. What does that mean?"
     a: "Either there's still an active fault on the circuit (so disconnect everything and try again), or the breaker mechanism itself is damaged or seized. A breaker that won't move to OFF first before resetting to ON will never reset properly. If the handle feels stuck or won't click to OFF, stop and call an electrician."
   - q: "How do I know which breaker controls which room?"
-    a: "Most panels have a directory card on the inside of the door, though in my experience about 60% of them are incomplete or just wrong. The reliable way is a circuit tracer tool (Klein ET310 is the one I keep in my truck, around $45), or the old-fashioned approach: plug a lamp or radio into each outlet and flip breakers one at a time. Budget about 45 minutes to map a whole house properly."
+    a: "Most panels have a directory card on the inside of the door, but these cards are often incomplete or wrong, especially in older homes or after remodels, so treat it as a starting point and verify it. The reliable way is a circuit tracer tool, which costs roughly $45 and up for a consumer model, or the old-fashioned approach: plug a lamp or radio into each outlet and flip breakers one at a time. Budget about 45 minutes to map a whole house properly, then write the verified labels on the card."
 ---
 
 About 2,400 house fires per year trace back to electrical failures that started with an overloaded circuit. That's not a scare statistic I'm throwing at you to pad an opener. It's from the U.S. Fire Administration's residential fire data, and it matters because most homeowners treat a tripped breaker like a minor inconvenience rather than a diagnostic moment. Reset it, move on, repeat. That's exactly the pattern that turns a fixable problem into an insurance claim.
@@ -40,7 +40,7 @@ Before you touch anything: if you smell burning plastic or see scorch marks near
 
 ## The Actual Reset Sequence
 
-Step one is one I got wrong for embarrassingly long into my career: you cannot just push a tripped breaker back to ON. The mechanism won't let you, or if it seems to, it'll trip right back. You have to push it firmly to the full OFF position first, until you feel and hear it click. Then push it to ON.
+Step one is where many people go wrong: you cannot just push a tripped breaker back to ON. The mechanism won't let you, or if it seems to, it'll trip right back. You have to push it firmly to the full OFF position first, until you feel and hear it click. Then push it to ON.
 
 Walk through it this way:
 
@@ -106,7 +106,7 @@ Call an electrician if any of these apply:
 - Multiple breakers are tripping, or you're losing circuits across different areas of the house
 - Your panel is Federal Pacific, Zinsco, or Pushmatic
 
-One thing I see constantly: homeowners call an electrician for a tripped breaker on a GFCI circuit, pay a service call fee, and then watch the electrician press the RESET button on the [GFCI outlet](/how-to-reset-a-tripped-gfci-outlet/) itself (not the breaker panel) and call it done. That's a $150 lesson. Check every GFCI outlet on the affected circuit before you make that call. The outlets in your bathroom might protect outlets in your garage. Press TEST, then RESET, on every GFCI outlet you can find on that circuit.
+One avoidable expense: a tripped circuit that involves a GFCI often just needs the RESET button pressed on the [GFCI outlet](/how-to-reset-a-tripped-gfci-outlet/) itself (not the breaker panel). Paying a service call fee, say $150 as an example, for someone to press that button is money wasted. Check every GFCI outlet on the affected circuit before you make that call. The outlets in your bathroom might protect outlets in your garage. Press TEST, then RESET, on every GFCI outlet you can find on that circuit.
 
 ## Sources
 

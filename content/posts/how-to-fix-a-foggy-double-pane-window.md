@@ -46,11 +46,11 @@ The fog itself is mineral deposits. Water vapor comes in, moisture evaporates, l
 | Defogging Service | $75-$150 | N/A | Yes | No | Aesthetics priority; mild climates |
 | Full Window Replacement | $350-$600+ | Installation labor | Yes | Yes | Rotted frame, unusual size, hardware failure, 20+ years old |
 
-**Replace just the IGU.** This is the right answer for most situations. A glass shop orders a replacement IGU cut to your exact dimensions, you or they pop out the old unit, drop in the new one, re-glaze or re-bead, done. Cost is typically $75-$200 for the glass depending on size and glass type, plus an hour of labor if you hire it out. For a standard 24x36 double pane unit, I've paid $90 for the glass and done the swap myself in 45 minutes. This restores full clarity and the insulating gas layer.
+**Replace just the IGU.** This is the right answer for most situations. A glass shop orders a replacement IGU cut to your exact dimensions, you or they pop out the old unit, drop in the new one, re-glaze or re-bead, done. Cost is typically $75-$200 for the glass depending on size and glass type, plus an hour of labor if you hire it out. For example, a standard 24x36 double pane unit might run around $90 for the glass, and a DIYer working from a removed sash can plan on roughly 45 minutes for the swap. This restores full clarity and the insulating gas layer.
 
 The catch: you need a window where the frame and the IGU are separate components. Most vinyl and aluminum windows work this way. Some older wood windows have the glass set directly into a routed channel and re-glazed with compound, which is a different process. Look at the edge of your glass. If you see a rubber or vinyl bead running around the perimeter, the IGU is likely replaceable. If you see putty or glazing compound painted over, you're looking at a traditional glazed sash.
 
-**The defogging service.** A handful of companies will drill small holes through one pane, inject a cleaning solution, blow it dry, then plug the holes and install a vent plug to prevent future pressure buildup. Companies like RestorationGlass and local equivalents charge $75-$150 per window. It removes the haze and can look remarkably good. What it doesn't do is restore the gas fill or re-seal the unit to original spec. You're trading clarity for insulation value. If aesthetics are your main concern and you're not in a brutal climate, this is a legitimate option, and I say that even though my first instinct was to dismiss it. Done properly, results hold for years.
+**The defogging service.** A handful of companies will drill small holes through one pane, inject a cleaning solution, blow it dry, then plug the holes and install a vent plug to prevent future pressure buildup. Companies like RestorationGlass and local equivalents charge $75-$150 per window. It removes the haze and can look remarkably good. What it doesn't do is restore the gas fill or re-seal the unit to original spec. You're trading clarity for insulation value. If aesthetics are your main concern and you're not in a brutal climate, this is a legitimate option, even though it's easy to dismiss at first glance. Done properly, results hold for years.
 
 **Full window replacement.** Right call when: the frame is rotted or damaged, the window is an unusual size that makes IGU ordering expensive, the operation hardware is failing anyway, or the window is older than 20 years and you're planning to upgrade. A new Andersen 400 series double-hung runs $350-$600 for the unit, then installation labor on top. Don't let anyone sell you full replacement just because the IGU fogged.
 
@@ -68,7 +68,7 @@ Clean the channel. Remove old glazing tape residue, dry it completely. Apply new
 
 Reinstall the sash. Test operation. You're done.
 
-One thing I'd tell you from my own experience: the first IGU swap I ever watched, the homeowner cracked the new unit trying to muscle a bead back on while the glass was slightly cocked in the frame. Patience on that last step.
+One common way this job goes wrong: forcing a bead back on while the glass is slightly cocked in the frame can crack the new unit. If a bead won't snap in, stop and check that the glass sits flat and fully seated on the setting block, then try again with gentle pressure. Patience on that last step.
 
 ## The DIY Line
 

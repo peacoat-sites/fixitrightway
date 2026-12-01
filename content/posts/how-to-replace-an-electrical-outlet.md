@@ -48,7 +48,7 @@ Tools first. You don't need much, but what you need, you actually need.
 - [Wire stripper](https://www.amazon.com/s?k=wire+stripper+tool&tag=contentportfo-20) (if your wires need fresh ends)
 - [Outlet tester](https://www.amazon.com/s?k=outlet+tester+plug&tag=contentportfo-20) (a $6 plug-in device that tells you if the outlet is wired correctly afterward)
 
-The voltage tester is the one item where "I'll skip it this time" isn't an option. It's not a formality. Breakers are mislabeled in probably 30% of the homes I've walked into. Panel labels get written in pencil by guys who retired fifteen years ago. You verify with the tester, not the label.
+The voltage tester is the one item where "I'll skip it this time" isn't an option. It's not a formality. Breaker labels are often wrong. Panels get relabeled after remodels, circuits get added or rerouted, and the original labels may have been written in pencil by someone who has long since moved on. Never trust the label. Flip the breaker, then confirm with the tester at the outlet slots and again on the wires themselves.
 
 On materials: a standard 15-amp duplex outlet costs about $1.50. A 20-amp outlet runs $3 to $6. GFCI outlets (more on those shortly) range from $15 to $25. Grab a wall plate while you're at it, roughly $1, because the old one is probably cracked or painted over anyway.
 

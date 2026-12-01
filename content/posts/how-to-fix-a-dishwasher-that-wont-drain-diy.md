@@ -40,7 +40,7 @@ Sometime around 2010, manufacturers stopped putting self-cleaning grinders in mo
 
 Pull out the lower rack. Look at the bottom of the tub. You'll see a cylindrical mesh filter assembly, usually with a flat screen surrounding it. Most twist counterclockwise to unlock, Bosch, KitchenAid, Whirlpool, and GE all use some version of this. Pull the cylinder out, then lift the flat screen beneath it.
 
-Run both pieces under hot water. Use an old toothbrush on the mesh. What you're looking for: packed grease, bits of food, or that distinctly gross gray film that builds up when the filter hasn't been touched in a year. I pulled one out of a client's Bosch 500 series last spring that was so compacted it looked like a lint screen from a dryer. Cycle had been leaving three inches of water for two weeks.
+Run both pieces under hot water. Use an old toothbrush on the mesh. What you're looking for: packed grease, bits of food, or that distinctly gross gray film that builds up when the filter hasn't been touched in a year. A neglected filter can get so compacted that it looks like a lint screen from a dryer, and that is enough to leave standing water after every cycle. If the mesh looks matted or the water barely passes through it when you hold it under the tap, that is your clog.
 
 Reinstall the filter tight (you'll hear or feel it click into place if you've seated it correctly), run a short hot wash cycle, and check the result.
 
@@ -50,7 +50,7 @@ If it doesn't: keep going.
 
 ## The Sump, the Drain Area, and What Else Gets Stuck There
 
-With the filter out, look down into the sump opening, that's the cavity the filter sits in. Shine a flashlight in there. You're looking for broken glass, a small piece of plastic, a pit from a fruit, a twist tie. I've found all of these. Any solid object sitting on the drain impeller will block it completely.
+With the filter out, look down into the sump opening, that's the cavity the filter sits in. Shine a flashlight in there. You're looking for broken glass, a small piece of plastic, a pit from a fruit, a twist tie. These are the usual things that slip past a filter or get in when it's been left out. Any solid object sitting on the drain impeller will block it completely.
 
 If you can see something, use [needle-nose pliers](https://www.amazon.com/s?k=needle-nose+pliers&tag=contentportfo-20) or your fingers to pull it out. Don't stick your hand in without looking first, broken glass is the reason.
 
@@ -64,7 +64,7 @@ The drain hose runs from the pump, up and over (ideally in a high loop), and con
 
 First, check whether the hose is kinked behind the machine. This requires pulling the dishwasher out a few inches, kill the power at the breaker first, disconnect it from the countertop screws, and slide it forward carefully. A kinked hose is obvious once you can see it. Straighten it, reroute it with a zip tie to the underside of the counter to hold the high loop, and you're done.
 
-Second, and this trips people up, if you recently installed a new garbage disposal, there's a knockout plug inside the disposal's dishwasher inlet. It's there for units that don't have a dishwasher. If you didn't knock it out before connecting the drain hose, you've got a solid plastic wall where the water should go. This is so common that every disposal installation guide mentions it, and homeowners still miss it constantly. I missed it myself the first time I installed a disposal, and spent 40 minutes diagnosing the "wrong" problem before I caught it.
+Second, and this trips people up, if you recently installed a new garbage disposal, there's a knockout plug inside the disposal's dishwasher inlet. It's there for units that don't have a dishwasher. If you didn't knock it out before connecting the drain hose, you've got a solid plastic wall where the water should go. This is so common that every disposal installation guide mentions it, and homeowners still miss it constantly. The giveaway is timing: if the drain trouble started right after a disposal was installed or replaced, check the plug before you spend time on the filter, hose, or pump.
 
 Knock it out with a screwdriver and hammer (from inside the inlet, with the disposal disconnected), fish the plug out of the disposal chamber before you run it, and reconnect.
 
@@ -89,7 +89,7 @@ Find your model number (usually on the door jamb inside the tub), search "[brand
 
 One thing nobody tells you: when you disconnect the pump, brace for residual water in the drain line to spill. Have a towel shoved in there before you pull the hose clamp. A shallow baking pan underneath helps too.
 
-A drain pump replacement start to finish usually takes me about 45 minutes on a machine I've done before. Give yourself 90 minutes the first time, maybe two hours on a Bosch.
+A drain pump replacement usually takes about 45 minutes once you know the machine's layout. Give yourself 90 minutes the first time, maybe two hours on a Bosch.
 
 ## When DIY Stops Making Sense
 

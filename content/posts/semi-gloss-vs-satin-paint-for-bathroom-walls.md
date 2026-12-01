@@ -46,9 +46,9 @@ But here's the part most people don't hear: modern satin paints from the last se
 
 ---
 
-## The Imperfection Problem (This One Bit Me)
+## The Imperfection Problem (This One Bites)
 
-I want to spend real time here because this is where I see the most regret.
+This is the part of the decision people most often regret, so it deserves a closer look.
 
 Semi-gloss shows wall imperfections with brutal honesty. Every skim coat ridge, every drywall screw dimple, every spot where the tape joint is slightly proud of the surface, semi-gloss light will find it and announce it. Semi-gloss can create an unwelcome surprise under vanity or direct lighting. Walls that appear smooth while rolling may reveal every ridge, screw dimple, and tape joint when light hits them at certain angles.
 
@@ -56,9 +56,9 @@ Satin is genuinely more forgiving. That softer sheen diffuses light rather than 
 
 The practical takeaway: if your bathroom walls have been mudded and patched multiple times, if the drywall isn't professionally skim-coated, if you're working with older walls that have texture variations from decades of painting, satin is going to look better. Noticeably better. This is especially true in smaller bathrooms where you're inches from the walls constantly.
 
-Here's a worked example from a project I ran two years ago:
+Here is a hypothetical worked example of how a test patch can settle the question:
 
-Older 1960s ranch home, master bath, walls had five layers of old paint and a couple of skim-coat patches from where the homeowner had previously hung a mirror → We tested a section of semi-gloss (Sherwin-Williams Pro Classic) and a section of satin (Benjamin Moore Regal Select) on adjacent walls before the full paint → The semi-gloss section showed seven visible imperfections under the vanity lights. The satin section showed two → Homeowner chose satin for the full room, saved themselves what would've been an additional $300-400 skim-coat job.
+Say you have an older 1960s ranch home with a master bath. The walls have five layers of old paint and a couple of skim-coat patches from where a mirror used to hang → Before painting the whole room, you roll a section of semi-gloss (Sherwin-Williams Pro Classic) and a section of satin (Benjamin Moore Regal Select) on adjacent walls → Under the vanity lights, the semi-gloss section shows more visible imperfections than the satin section does → You choose satin for the full room and skip what could have been an additional $300-400 skim-coat job. The cost figure is an example, so get a local quote before you count on that saving.
 
 The "more durable" finish sometimes ends up requiring more prep work to look acceptable.
 
@@ -82,7 +82,7 @@ I'd put it this way: a satin paint with a strong mildewcide additive will outper
 
 Check the can before you buy. You want to see "mold and mildew resistant" explicitly on the label. Sherwin-Williams Duration, Benjamin Moore Aura Bath & Spa, Behr Premium Plus Ultra in the bathroom-rated version, and KILZ Tribute all have this built in. A basic contractor-grade semi-gloss from a home center might not, and you'll know it in 18 months when you start seeing dark spots in the grout lines and along the ceiling corners.
 
-Ventilation is the other half of this equation, and no paint compensates for a [bathroom fan](https://www.amazon.com/s?k=bathroom+exhaust+fan&tag=contentportfo-20) that's too weak or that you never turn on. I know that's obvious, but I can't count how many "paint failure" calls I've gotten that were actually ventilation failures.
+Ventilation is the other half of this equation, and no paint compensates for a [bathroom fan](https://www.amazon.com/s?k=bathroom+exhaust+fan&tag=contentportfo-20) that's too weak or that you never turn on. It sounds obvious, but many paint failures that look like a bad product are really ventilation failures. If paint is peeling or spotting with mildew, check the fan first. Run it during every shower and for a while afterward so the walls can dry.
 
 ---
 
@@ -94,11 +94,11 @@ If your walls are in good shape (smooth, properly primed, no significant patches
 
 If your walls have any significant imperfections, or if you just don't love the shiny, hospital-adjacent look of semi-gloss, go with a bathroom-specific satin. The performance difference from five years ago has largely disappeared in the premium lines.
 
-There's one scenario where I'll still push semi-gloss pretty firmly: powder rooms with high-end finishes where you want a lacquer-like appearance, and situations where the client specifically wants that reflective quality to bounce light in a dark space. Semi-gloss in a well-prepped, well-lit bathroom can look genuinely luxurious. It just requires more prep work to get there.
+There's one scenario where semi-gloss is still the stronger pick: powder rooms with high-end finishes where you want a lacquer-like appearance, and dark spaces where you want a reflective surface to bounce light around. Semi-gloss in a well-prepped, well-lit bathroom can look genuinely luxurious. It just requires more prep work to get there.
 
 A second worked example, different situation:
 
-New construction guest bath, fresh drywall properly skim-coated, good ventilation, client wanted a bright white that "popped" → Applied two coats of Benjamin Moore Aura Bath & Spa in semi-gloss, Chantilly Lace → Result: clean, sharp, zero visible imperfections, room feels significantly larger and brighter. Client still sends me photos of it.
+For example, picture a new construction guest bath with fresh drywall that has been properly skim-coated, good ventilation, and a goal of a bright white that pops → Apply two coats of Benjamin Moore Aura Bath & Spa in semi-gloss, Chantilly Lace → Expected result: a clean, sharp surface with no visible imperfections, and a room that feels larger and brighter.
 
 The prep work made that possible. Without the skim coat, same paint would have looked rough.
 
@@ -110,7 +110,7 @@ Budget paint in either finish runs $30-45 per gallon at box stores currently. Mi
 
 An average full bathroom (roughly 150-200 square feet of wall space after subtracting the vanity, door, and fixtures) takes about 1.5 to 2 gallons for two coats. So the cost difference between going budget and going premium is $60-100 at most. Given that you're looking at a 5-7 year lifespan on a good bathroom paint job versus 2-3 years on a cheap one in a humid space, I'd spend the extra money without a second thought.
 
-One thing I don't have great data on: how regional humidity (Gulf Coast versus the Mountain West, say) affects the longevity difference between these finishes. My experience is primarily mid-Atlantic and Northeast. If you're in a consistently high-humidity climate, I'd lean harder toward the premium mold-resistant formulas regardless of finish.
+One open question is how regional humidity (Gulf Coast versus the Mountain West, say) affects the longevity difference between these finishes. There is no solid data to settle it here. If you're in a consistently high-humidity climate, lean harder toward the premium mold-resistant formulas regardless of finish.
 
 ---
 

@@ -152,7 +152,6 @@ Install your door per kit instructions, or hang your curtain rod. Step back and 
 - [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
 - [jordi pujadas](https://unsplash.com/@jordipbu?utm_source=seniorstrength&utm_medium=referral)
 - [Alex Tyson](https://unsplash.com/@alextyson195?utm_source=seniorstrength&utm_medium=referral)
-- manufacturer's depth specs
 
 
 Installing a new shower is one of the most rewarding home projects you can tackle. It improves safety, comfort, and home value all in a single weekend.

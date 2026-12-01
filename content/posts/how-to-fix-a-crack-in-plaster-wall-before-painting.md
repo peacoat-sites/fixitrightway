@@ -28,7 +28,7 @@ lastmod: 2026-11-16T16:00:00Z
 
 Hairline cracks are lying to you.
 
-Most homeowners look at a thin crack in their plaster wall and think: a little spackling, some paint, done in 20 minutes. I thought the same thing the first time I dealt with old plaster in a 1940s colonial I was renovating outside of Hartford. Two coats of paint later, the crack was back, darker than before, laughing at me through the finish. That's when I actually learned how plaster cracks work, and why the quick fix almost always fails.
+Most homeowners look at a thin crack in their plaster wall and think: a little spackling, some paint, done in 20 minutes. Then two coats of paint later, the crack is back, often darker than before, showing through the finish. That happens because the crack was caused by movement in the wall, and a thin surface patch does nothing to handle that movement. Understanding how plaster cracks is the key to why the quick fix almost always fails.
 
 Here's what's actually happening in most plaster walls: there's movement. Thermal expansion, house settling, humidity changes, the occasional door slam. Plaster is rigid. It doesn't want to move, and when it's forced to, it cracks. If you don't address the cause of the movement, or at minimum give the repair some flexibility, paint alone will re-crack within months. Sometimes weeks.
 
@@ -65,17 +65,17 @@ The other thing to check: is the surrounding plaster still bonded to the lath? T
 
 Walk into any hardware store and you'll see about a dozen products that claim to fix cracks. Most of them are fine for drywall. Plaster is a different animal.
 
-What surprised me, after years of using standard vinyl spackling on old plaster repairs, is how much better the results are with the right material. Here's the breakdown:
+Standard vinyl spackling is the default choice for old plaster repairs, but the results are much better when the material matches the crack. Here's the breakdown:
 
 **Standard vinyl spackling** (like DAP Spackling or Red Devil One Time) works fine for tiny hairline cracks, but it shrinks as it dries. On anything wider than 1/16 inch, you'll get a slight depression that shows through paint.
 
-**[Setting-type joint compound](https://www.amazon.com/s?k=durabond+setting+type+joint+compound&tag=contentportfo-20)** (the powder you mix with water, like DAP Durabond 45 or Durabond 90) is what I reach for on medium to wide cracks. It doesn't shrink, it's hard as a rock when it cures, and it bonds well to old plaster. The number refers to working time in minutes, so Durabond 45 gives you about 45 minutes before it starts to harden. For repair work, I usually use the 90 for more control.
+**[Setting-type joint compound](https://www.amazon.com/s?k=durabond+setting+type+joint+compound&tag=contentportfo-20)** (the powder you mix with water, like DAP Durabond 45 or Durabond 90) is the best choice for medium to wide cracks. It doesn't shrink, it's hard as a rock when it cures, and it bonds well to old plaster. The number refers to working time in minutes, so Durabond 45 gives you about 45 minutes before it starts to harden. For repair work, the 90 gives you more control, especially if you're new to mixing and troweling it.
 
 **Lightweight all-purpose joint compound** (pre-mixed, in the bucket) is great for feathering and final coats. Do not use it as your base fill, though. It shrinks too much.
 
-**Plaster of Paris** is fast and hard, but it's brittle and has almost no forgiveness for movement. I use it occasionally when I need to match a textured plaster surface or fill a deep void before finishing, but it's not my first choice for crack repair.
+**Plaster of Paris** is fast and hard, but it's brittle and has almost no forgiveness for movement. It's useful when you need to match a textured plaster surface or fill a deep void before finishing, but it's not the best first choice for crack repair.
 
-For cracks that keep coming back, the product that genuinely changed my approach is [fiberglass mesh tape](https://www.amazon.com/s?k=fiberglass+mesh+tape+2+inch&tag=contentportfo-20) combined with setting compound. Mesh tape bridges the crack and gives the repair material something to key into, which dramatically reduces re-cracking. I'll show you how to use it below.
+For cracks that keep coming back, the upgrade that makes the biggest difference is [fiberglass mesh tape](https://www.amazon.com/s?k=fiberglass+mesh+tape+2+inch&tag=contentportfo-20) combined with setting compound. Mesh tape bridges the crack and gives the repair material something to key into, which dramatically reduces re-cracking. The steps below show how to use it.
 
 Current material costs (June 2026): a 4.5-lb box of Durabond 45 runs about $12-15 at Home Depot or Lowe's. A roll of 2-inch fiberglass mesh tape is around $5-8. Pre-mixed all-purpose compound in a one-gallon bucket is about $14-18. You don't need much for most crack repairs.
 
@@ -89,7 +89,7 @@ I'm going to walk through a medium-width crack repair (1/8 inch or so), because 
 
 **Step 2: Dampen the area.** Old plaster is thirsty. If you apply compound to dry plaster, it'll suck the moisture out of your filler too fast and you'll get a weak bond. Mist the crack and the surrounding 6 inches with water from a spray bottle. Not soaking wet, just damp.
 
-**Step 3: Apply setting compound as your base.** Mix your Durabond to a peanut-butter consistency (not too thick, not runny). Force it into the crack with a 4- or 6-inch putty knife, overfilling slightly. Let it cure completely. With Durabond 90, that's at least 90 minutes, but I let it go 2-3 hours to be safe.
+**Step 3: Apply setting compound as your base.** Mix your Durabond to a peanut-butter consistency (not too thick, not runny). Force it into the crack with a 4- or 6-inch putty knife, overfilling slightly. Let it cure completely. With Durabond 90, that's at least 90 minutes, and waiting 2-3 hours is a safe margin if the room is cool or humid.
 
 **Step 4: Apply mesh tape.** Once the base coat is firm, embed fiberglass mesh tape centered over the crack. Press it firmly into position.
 
@@ -111,7 +111,7 @@ I want to spend a minute on this because it is genuinely the most skipped and mo
 
 Joint compound and plaster repair material are extremely porous. When you paint over them without priming, the paint absorbs unevenly and the repaired area shows through as a flat or shiny spot, even if the texture is perfectly matched. Pros call this "flashing." It's maddening because it doesn't show up until the paint is dry, and sometimes not until the second coat.
 
-The fix is PVA primer applied specifically to the repaired area before your final paint coat. Gardz by Zinsser is my go-to because it also consolidates and seals soft or damaged plaster surfaces. A quart runs about $18-22 and goes a long way.
+The fix is PVA primer applied specifically to the repaired area before your final paint coat. Gardz by Zinsser is a good pick because it also consolidates and seals soft or damaged plaster surfaces. A quart runs about $18-22 and goes a long way.
 
 If you're painting the entire wall (which I'd recommend), you can prime the whole thing. But at minimum, spot-prime every repair. Let it dry per the label, then paint. The flashing problem will disappear.
 

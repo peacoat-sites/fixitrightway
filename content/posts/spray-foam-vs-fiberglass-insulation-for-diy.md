@@ -43,7 +43,7 @@ There's also spray foam in a can. [Great Stuff Pro](https://www.amazon.com/s?k=g
 
 For attic floors, fiberglass is hard to beat on cost. You're adding thermal resistance. It handles that fine. Same for interior partition walls where moisture isn't a concern and you want sound control.
 
-The real problem: installation quality kills it. A compressed batt, a torn one, gaps around the edges, loses 30 to 50 percent of its rated R-value. I've pulled batts out of walls stuffed in like old newspapers. Correct install means snug but not compressed, no gaps, no voids, vapor retarder facing the warm side. In a cold climate, that's toward the inside of your house.
+The real problem: installation quality kills it. A compressed batt, a torn one, gaps around the edges, loses 30 to 50 percent of its rated R-value. Batts jammed into a cavity like old newspapers are a common sight in wall tear-outs, and they perform far below their label. Check yours: if a batt is thinner than the cavity depth or has visible gaps, it needs to be replaced or trimmed to fit. Correct install means snug but not compressed, no gaps, no voids, vapor retarder facing the warm side. In a cold climate, that's toward the inside of your house.
 
 Fiberglass doesn't air seal. It's porous. Air moves through freely. If your house has leaks (and almost every house built before 2000 does), fiberglass alone won't fix it. You'll still feel drafts. Moisture issues will persist. This is the number one complaint from homeowners who did a full insulation job with fiberglass and still freeze in January.
 
