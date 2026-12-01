@@ -46,6 +46,7 @@
   {
     "label": "Material Price Tracker",
     "url": "/building-material-prices/",
+    "spotlight": true,
     "icon": "📊",
     "match": [
       "lumber",
