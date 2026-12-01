@@ -26,7 +26,7 @@ Average DIY project spend hit $5,368 in Q1 2026, up roughly 35% from Q1 2025, pe
 
 ## What the Tariff Actually Does to Your Material List
 
-The 35.9% figure sounds abstract until you start pricing a project. Canada supplies the majority of the softwood lumber used in U.S. residential construction, and that tariff doesn't land evenly across every product. Dimensional framing lumber, the 2x4s, 2x6s, 2x8s, 2x10s, and 2x12s you use for walls, floors, and decks, is where the hit is sharpest.
+The 35.9% figure sounds abstract until you start pricing a project. Canada supplies the majority of the softwood lumber used in U.S. residential construction, and that tariff doesn't land evenly across every product. Dimensional framing lumber, the 2x4s, 2x6s, 2x8s, 2x10s, and 2x12s you use for walls, floors, and decks, is where the hit is sharpest. For the latest monthly numbers on lumber and other materials, see our [building material price tracker](/building-material-prices/).
 
 Here's where prices stood heading into August, based on July 2026 reporting:
 

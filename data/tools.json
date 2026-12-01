@@ -42,5 +42,18 @@
       "winter"
     ],
     "desc": "Monthly and seasonal upkeep that prevents costly repairs, with a free PDF."
+  },
+  {
+    "label": "Material Price Tracker",
+    "url": "/building-material-prices/",
+    "icon": "📊",
+    "match": [
+      "lumber",
+      "tariff",
+      "price",
+      "material cost",
+      "drywall"
+    ],
+    "desc": "Monthly price changes for lumber, drywall, wire, steel, concrete and paint."
   }
 ]
