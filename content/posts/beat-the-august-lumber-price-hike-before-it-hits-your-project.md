@@ -38,7 +38,7 @@ Here's where prices stood heading into August, based on July 2026 reporting:
 | Imported Ipe / Cumaru | +15–25% year-over-year | Deck hardwoods, already priced in |
 | Overall commodity index | +1.8% monthly | RoMac index at $55,287 in July |
 
-The hardwood story is its own problem. Ipe and Cumaru aren't Canadian softwood, but tariff pressure across the global supply chain has pushed those exotic [deck boards](/should-you-replace-deck-boards-with-wood-or-composite-this-summer/) 15–25% above what you'd have paid in early 2025, according to LDN Decks. If you quoted a premium deck last year and haven't pulled the trigger, that quote is wrong.
+The hardwood story is its own problem. Ipe and Cumaru aren't Canadian softwood, but tariff pressure across the global supply chain has pushed those exotic deck boards 15–25% above what you'd have paid in early 2025, according to LDN Decks. If you quoted a premium deck last year and haven't pulled the trigger, that quote is wrong.
 
 ## Which Projects Feel the Most Pain
 

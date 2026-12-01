@@ -90,7 +90,7 @@ Ventilation is the other half of this equation, and no paint compensates for a [
 
 Here's my current recommendation, as of 2026:
 
-If your walls are in good shape (smooth, [properly primed](/best-primer-for-covering-dark-walls-in-one-coat/), no significant patches), you can go either way. Semi-gloss gives you a slightly easier surface to wipe down and a brighter look that some people love. It's the traditional choice for a reason.
+If your walls are in good shape (smooth, properly primed, no significant patches), you can go either way. Semi-gloss gives you a slightly easier surface to wipe down and a brighter look that some people love. It's the traditional choice for a reason.
 
 If your walls have any significant imperfections, or if you just don't love the shiny, hospital-adjacent look of semi-gloss, go with a bathroom-specific satin. The performance difference from five years ago has largely disappeared in the premium lines.
 

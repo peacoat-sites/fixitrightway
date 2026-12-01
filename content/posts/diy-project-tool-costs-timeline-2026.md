@@ -48,7 +48,7 @@ Low projects are always worth doing yourself.
 
 Buy [hand tools](https://www.amazon.com/s?k=hand+tools+set&tag=contentportfo-20). Rent specialty tools. Power tools depend on frequency.
 
-A [basic power drill](https://www.amazon.com/s?k=basic+power+drill+100&tag=contentportfo-20) ($100) pays for itself after 2-3 projects. A [circular saw? Rent unless](/how-2026-tariffs-are-changing-the-math-on-summer-diy-projects/) you are a regular builder.
+A [basic power drill](https://www.amazon.com/s?k=basic+power+drill+100&tag=contentportfo-20) ($100) pays for itself after 2-3 projects. A circular saw? Rent unless you are a regular builder.
 
 ## Sources
 

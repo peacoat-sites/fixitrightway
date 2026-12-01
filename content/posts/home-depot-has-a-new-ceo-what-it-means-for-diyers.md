@@ -51,7 +51,7 @@ Here's a rough look at how the current project environment compares to the peak 
 | Permit wait times (major metro avg.) | 8-14 weeks | 4-8 weeks |
 | DIY small project spending trend | Flat/declining | Up 2.1% YoY |
 
-The numbers on contractor wait times and lumber vary by region, but the directional trend is real. If you've been putting off a bathroom refresh, a deck repair, or a [kitchen backsplash](/how-to-install-a-kitchen-backsplash-yourself/) because you couldn't get anyone to show up, right now is a better window than it was two years ago.
+The numbers on contractor wait times and lumber vary by region, but the directional trend is real. If you've been putting off a bathroom refresh, a deck repair, or a kitchen backsplash because you couldn't get anyone to show up, right now is a better window than it was two years ago.
 
 ## When to DIY and When to Call a Pro, Given All This
 

@@ -70,7 +70,7 @@ The Drain Weasel often works, particularly when the clog sits right at or just b
 
 Slightly less commonly stocked but worth knowing about. A 12-foot, 1/4-inch cable with simple hand drill-style operation. More awkward to use than the Husky, but it gets the job done.
 
-**What to skip:** Any electric drum snake for a bathroom sink. A Ryobi or Milwaukee power snake is right for a [kitchen drain](/how-to-unclog-a-drain-without-chemicals/), a floor drain, or a main line. Running one into a bathroom sink P-trap is like using a sledgehammer to hang a picture. You can crack old chrome P-traps, strip out plastic fittings, and drive the clog deeper into the wall line where you've now created a bigger problem. Save the power snake for something that deserves it.
+**What to skip:** Any electric drum snake for a bathroom sink. A Ryobi or Milwaukee power snake is right for a kitchen drain, a floor drain, or a main line. Running one into a bathroom sink P-trap is like using a sledgehammer to hang a picture. You can crack old chrome P-traps, strip out plastic fittings, and drive the clog deeper into the wall line where you've now created a bigger problem. Save the power snake for something that deserves it.
 
 ## How to Actually Use a Hand Snake on a Bathroom Sink
 

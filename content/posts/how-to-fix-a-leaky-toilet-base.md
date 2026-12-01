@@ -25,7 +25,7 @@ faqs:
     a: "You can use it immediately. The wax seal forms through compression when you sit on the toilet, not through curing time. Flush it several times and check for leaks before calling the job done."
 ---
 
-Water pooling at the base of your toilet means one of three things: the [wax ring](/how-to-replace-a-toilet-wax-ring-step-by-step/) has failed, the toilet is loose on the floor, or there's condensation dripping down and collecting. The first two need a fix today. The third is mostly a nuisance. Knowing which problem you have changes everything about the repair.
+Water pooling at the base of your toilet means one of three things: the wax ring has failed, the toilet is loose on the floor, or there's condensation dripping down and collecting. The first two need a fix today. The third is mostly a nuisance. Knowing which problem you have changes everything about the repair.
 
 Here's the quick diagnosis. Press firmly on both sides of the toilet bowl near the floor. If the toilet rocks even slightly, that movement is the likely culprit. A toilet that shifts with use grinds away at the [wax ring](https://www.amazon.com/s?k=toilet+wax+ring&tag=contentportfo-20) over time, eventually breaking the seal. A stable toilet with water consistently appearing after a flush points more directly to a failed wax seal. And if the water appears even when the toilet hasn't been used recently, check whether the tank is cold to the touch, because condensation is the simpler explanation.
 

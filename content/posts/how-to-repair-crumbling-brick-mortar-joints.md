@@ -2,7 +2,7 @@
 title: "Fix Crumbling Mortar Joints Before They Cost You"
 date: 2026-06-04T12:21:39.962305+00:00
 googlebot_noindex: true
-draft: false
+draft: true
 description: "Learn how to repair crumbling brick mortar joints with our step-by-step guide. Restore your brickwork, prevent water damage, and extend the life of your walls."
 image: "/img/heroes/33673867.jpg"
 categories: ["Masonry & Concrete"]

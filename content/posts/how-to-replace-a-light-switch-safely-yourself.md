@@ -60,7 +60,7 @@ Before you buy a replacement switch, check what you've got:
 
 - Single-pole: two screw terminals on the side, plus a ground screw (usually green)
 - Three-way: two screw terminals plus one "common" terminal (usually a darker screw), plus a ground
-- [Dimmer switches](/how-to-install-a-dimmer-switch-step-by-step/): may require a neutral wire depending on the model, so check the specs before buying
+- Dimmer switches: may require a neutral wire depending on the model, so check the specs before buying
 
 Current as of July 2026, a basic single-pole switch runs $3 to $8. A quality three-way switch is $6 to $15. Dimmers range from $20 for a basic Leviton to $60+ for a Lutron Caseta if you want smart features. Don't let the hardware store upsell you on something you don't need.
 

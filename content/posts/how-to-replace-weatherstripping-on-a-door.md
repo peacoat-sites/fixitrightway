@@ -78,7 +78,7 @@ Work through the full perimeter, close the door, and run your hand along the edg
 
 If the door itself is badly warped, the frame is rotted, or the threshold has heaved (common in freeze-thaw climates), weatherstripping alone won't fix the problem. You're putting new seals on a bad frame, and the seals will fail again within a year. That's worth having a carpenter or door installer assess first.
 
-A properly spec'd contractor for a straightforward weatherstripping job runs $75-$175 per door [right now](/how-to-shop-for-materials-right-now-and-beat-tariff-price-hikes/), with most of that being labor. If they're quoting you over $200 for a single standard door with no frame damage, ask what's included. It might be legitimate if they're replacing the threshold too. It might not be.
+A properly spec'd contractor for a straightforward weatherstripping job runs $75-$175 per door right now, with most of that being labor. If they're quoting you over $200 for a single standard door with no frame damage, ask what's included. It might be legitimate if they're replacing the threshold too. It might not be.
 
 I'd also say: if you have a steel or fiberglass entry door with a compression seal in a factory-routed channel and that seal is damaged, sometimes it's easier to buy the manufacturer's OEM replacement seal than to figure out the third-party equivalent. Therma-Tru and Pella both sell replacement seals by door model. OEM seals tend to fit more tightly on newer doors.
 
