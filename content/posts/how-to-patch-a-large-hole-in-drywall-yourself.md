@@ -111,9 +111,7 @@ As of July 2026, you're looking at this for a single large patch: joint compound
 
 ## Sources
 
-- [USG Sheetrock Products Technical Data]: Manufacturer specifications for joint compound curing times and application methods for drywall repair.
-- [National Association of Home Builders (NAHB) Residential Construction Performance Guidelines]: Industry standards for drywall finishing and defect tolerance in residential work.
-- [Marshalltown Trowel Company Application Guides]: Best practices for putty knife selection and feathering techniques in drywall finishing.
+- [NAHB Residential Construction Performance Guidelines for Professional Builders & Remodelers](https://campbellhomes.com/wp-content/uploads/2018/08/Performance-Guidelines.pdf): Industry guidelines including drywall defect tolerances such as crack width.
 
 ---
 

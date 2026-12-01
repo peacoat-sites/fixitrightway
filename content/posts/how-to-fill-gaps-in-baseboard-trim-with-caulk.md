@@ -88,11 +88,9 @@ Paint applied too quickly over wet caulk can cause visible hairline cracks as th
 
 ## Sources
 
-- DAP Products Technical Data Sheet (current): Application and cure time guidelines for Alex Plus Acrylic Latex Caulk, available at dap.com
-- GE Siliconized Latex Sealant Product Specs: Paintability and flexibility ratings from GE Advanced silicone product line documentation
-- National Wood Flooring Association: Guidelines on expansion gaps near baseboards and why rigid fills can damage hardwood installations
-- Fine Homebuilding, "Caulking Basics for a Perfect Paint Job": Practical technique guidance from finish carpenters on bead sizing and smoothing methods
-- Building Science Corporation: Research on air sealing at interior trim lines and energy impact of gaps along baseboard penetrations
+- [GE Sealants, Siliconized Advanced Acrylic Kitchen & Bath Sealant Technical Data Sheet](https://gesealants.com/wp-content/uploads/2022/10/TD-GE-Siliconized-Advanced-Acrylic-Kitchen-and-Bath-Clear-and-White.pdf): Technical data sheet for a siliconized acrylic latex sealant, including paintability
+- [National Wood Flooring Association](https://nwfa.org/): Industry resources and guidance on wood flooring installation.
+- [Building Science Corporation](https://buildingscience.com/): Building science research and guidance, including air sealing and energy performance of homes.
 
 ---
 

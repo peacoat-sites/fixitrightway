@@ -104,8 +104,7 @@ Worked example: Contractor on a flip property skipped spot-priming on 40+ nail h
 - [DAP Products Technical Data Sheet for DAP Plastic Wood](https://www.dap.com): Application, dry time, and shrinkage guidance for solvent-based wood filler
 - [Zinsser/Rust-Oleum Bulls Eye 1-2-3 Primer product data](https://www.rustoleum.com): Adhesion and spot-prime application guidance
 - [Minwax Wood Filler product specifications](https://www.minwax.com): Data on two-part filler performance for deeper repairs
-- National Association of Home Builders (NAHB): Residential construction finish carpentry standards, referenced for nail hole sizing and filler compatibility guidance
-- Fine Homebuilding magazine, trim painting technique coverage: Industry-validated guidance on priming wood fillers before topcoating
+- [National Association of Home Builders (NAHB)](https://www.nahb.org/): Residential construction industry association with resources for home building.
 
 ---
 

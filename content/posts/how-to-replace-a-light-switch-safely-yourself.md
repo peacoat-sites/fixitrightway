@@ -120,11 +120,9 @@ And if anything makes you uncomfortable, call someone. An electrical service cal
 
 ## Sources
 
-- National Electrical Code (NEC) 2023 edition: Published by NFPA, the primary code governing electrical installation requirements in U.S. residential construction
-- U.S. Consumer Product Safety Commission (CPSC): Data on electrical fires and home electrical hazard statistics, available at cpsc.gov
-- Klein Tools product documentation: Specifications and usage guidelines for the NCVT-1 non-contact voltage tester
-- Leviton Manufacturing technical support documentation: Wiring diagrams and installation guides for single-pole and three-way switches
-- International Association of Certified Home Inspectors (InterNACHI): Guidance on identifying aluminum wiring and older electrical systems in residential inspections
+- [NFPA 70, National Electrical Code (NEC), 2023 Edition](https://www.nfpa.org/product/nfpa-70-national-electrical-code-nec/p0070code/nfpa-70-national-electrical-code-nec-2023/7023spl): NFPA's official product page for the 2023 NEC, the primary U.S. electrical installation code.
+- [U.S. Consumer Product Safety Commission (CPSC)](https://www.cpsc.gov): Federal agency site with consumer product safety information, including electrical hazards.
+- [InterNACHI: International Association of Certified Home Inspectors](https://www.nachi.org/): Home inspector association with educational resources on residential inspections and electrical systems.
 
 ---
 

@@ -97,11 +97,9 @@ If you're hiring out, get at least two quotes and ask each contractor which resu
 
 ## Sources
 
-- [Portland Cement Association (PCA)]: Technical guidance on concrete repair and surface preparation methods
-- [Quikrete Companies]: Product data sheets and application instructions for Concrete Resurfacer (#1131)
-- [Sakrete]: Product documentation for Flo-Coat Concrete Resurfacer, including mixing ratios and coverage data
-- [International Concrete Repair Institute (ICRI)]: Standards for concrete surface preparation (CSP profiles) and repair material selection
-- [U.S. Consumer Product Safety Commission (CPSC)]: Safety guidance for handling muriatic acid and cementitious materials
+- [American Cement Association (formerly Portland Cement Association)](https://www.cement.org/): Industry organization offering technical resources on cement and concrete.
+- [International Concrete Repair Institute (ICRI)](https://www.icri.org): Organization focused on concrete repair, including surface preparation and repair guidance.
+- [U.S. Consumer Product Safety Commission (CPSC)](https://www.cpsc.gov): Federal agency site with consumer product safety information and guidance.
 
 ---
 

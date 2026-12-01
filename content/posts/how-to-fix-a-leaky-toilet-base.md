@@ -104,11 +104,11 @@ You're not comfortable with the possibility that you'll need to make an unplanne
 
 ## Sources
 
-- U.S. Environmental Protection Agency (EPA): WaterSense program, with guidance on toilet efficiency and maintenance
-- Plumbing-Heating-Cooling Contractors Association (PHCC): Consumer education resources on residential plumbing repairs
-- International Plumbing Code (IPC), published by the International Code Council: Standards for toilet flange height and drain installation requirements
-- Fernco Inc.: Product documentation for wax-free toilet seals and flange repair components
-- Fluidmaster Inc.: Installation guides for toilet repair parts including wax ring alternatives
+- [US EPA: WaterSense](https://www.epa.gov/watersense): EPA program with water efficiency guidance, including toilets.
+- [PHCC](https://www.phccweb.org/): Plumbing-Heating-Cooling Contractors Association, with resources on plumbing.
+- [ICC, 2021 International Plumbing Code, Section 405.4: Floor flanges](https://codes.iccsafe.org/s/IPC2021P1/chapter-4-fixtures-faucets-and-fixture-fittings/IPC2021P1-Ch04-Sec405.4.1): Code requirements for water closet floor flanges and connections.
+- [Fernco](https://www.fernco.com/): Flexible couplings, shielded couplings, and pipe connectors, including product information.
+- [Fluidmaster](https://fluidmaster.com/): Toilet parts and solutions, with product and installation information.
 
 ---
 

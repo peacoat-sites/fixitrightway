@@ -92,10 +92,10 @@ A concrete contractor can assess structural issues and quote you on options like
 
 ## Sources
 
-- **Portland Cement Association (PCA):** Technical resources on concrete repair and surface preparation methods, available at cement.org.
-- **Quikrete:** Product data sheets and application guides for Concrete Resurfacer and other repair mortars, available at quikrete.com.
-- **American Concrete Institute (ACI):** ACI 546, "Concrete Repair Guide", the industry standard reference for repair procedures.
-- **U.S. Army Corps of Engineers:** Engineer Manual EM 1110-2-2002, "Evaluation and Repair of Concrete Structures", thorough on failure diagnosis even for residential applications.
+- [American Cement Association (formerly Portland Cement Association)](https://www.cement.org/): Cement and concrete industry resources.
+- [QUIKRETE](https://www.quikrete.com/): Packaged concrete and cement products, with product information and application guides.
+- [ACI 546R-14: Guide to Concrete Repair](https://www.concrete.org/publications/internationalconcreteabstractsportal/m/details/id/51687319): American Concrete Institute guide to concrete repair procedures.
+- [U.S. Army Corps of Engineers, EM 1110-2-2002: Evaluation and Repair of Concrete Structures (1995)](https://www.publications.usace.army.mil/portals/76/publications/engineermanuals/em_1110-2-2002.pdf): Engineer manual on concrete evaluation and repair.
 
 ---
 

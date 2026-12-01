@@ -113,11 +113,8 @@ If you're unsure which one you're dealing with, a professional inspection (most 
 
 ## Sources
 
-- Zinsser Product Data Sheet, BIN Shellac-Based Primer (current as of July 2026): Technical specs including application rate, dry time, and bleed-through test results across stain categories.
-- Rust-Oleum/Kilz Primer Technical Data Sheet (2025): Application and coverage specifications for Kilz Original oil-based and Kilz 2 latex primers.
-- EPA Indoor Air Quality Guidance: Recommendations on VOC exposure during interior painting, relevant to shellac and oil-based primer use indoors.
-- National Institute of Standards and Technology (NIST) Building and Fire Research: Data on smoke particulate penetration of porous surfaces, applicable to understanding why paint film doesn't seal smoke staining.
-- Paint Quality Institute (industry research body): Published guidance on primer selection by substrate condition, including stain-blocking chemistry.
+- [US EPA: Indoor Air Quality (IAQ)](https://www.epa.gov/indoor-air-quality-iaq): EPA guidance and resources on indoor air quality, including indoor pollutants such as VOCs.
+- [NIST, Fire Research Division](https://www.nist.gov/el/fire): NIST Engineering Laboratory page on fire research programs
 
 ---
 

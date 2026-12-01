@@ -95,7 +95,7 @@ For this area specifically, a film-forming finish or hardwax oil is worth the ex
 - [Howard Products](https://www.howardproducts.com): Manufacturer documentation for Butcher Block Conditioner and related wood care products
 - [Waterlox Coatings](https://www.waterlox.com): Application instructions and cure time specifications for Waterlox Original Sealer/Finish
 - [Rubio Monocoat](https://www.rubiomonocoat.com): Technical data sheets and application guides for Oil Plus 2C
-- [Osmo Wood Finishes](https://www.osmousa.com): Product documentation and coverage data for Polyx-Oil hardwax oil
+- [Osmo USA, Polyx-Oil Product Information](https://osmocolorusa.com/wp-content/uploads/2020/09/polyx-oil-3043-3031.pdf): Official product sheet for Polyx-Oil hardwax oil, including coverage data.
 
 ---
 

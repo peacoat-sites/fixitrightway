@@ -102,11 +102,7 @@ Also: if the room involves door and window casings that need to integrate with t
 
 ## Sources
 
-- HomeAdvisor (2025): National cost data for baseboard installation, labor and material ranges by project size
-- National Association of Home Builders, NAHB Cost of Construction Survey (2023): Breakdown of trim material vs. labor cost proportions in residential construction
-- Empire Level product specifications: Digital angle finder accuracy ratings for interior angle measurement
-- Benjamin Moore product documentation (current as of July 2026): Advance interior trim paint coverage and application specs
-- Fine Homebuilding Magazine, "Coping vs. Mitering Interior Trim" (2022): Technical comparison of joint methods for non-square interior corners
+- [HomeAdvisor: How Much Does Installing Trim Cost? (2025)](https://www.homeadvisor.com/cost/siding/install-trim/): Trim installation cost data, including baseboard molding cost per linear foot.
 
 ---
 

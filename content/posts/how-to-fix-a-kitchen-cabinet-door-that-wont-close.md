@@ -113,11 +113,9 @@ Warped doors are the other dead end. Hold the door on a flat surface and sight d
 
 ## Sources
 
-- Blum Inc. hinge adjustment and installation documentation (current): Official technical diagrams for Clip Top hinge series, available at blum.com/us
-- Wood Products Council / WoodWorks: Data on moisture-related dimensional movement in wood cabinetry; woodworks.org
-- National Kitchen and Bath Association (NKBA) 2025 Design Trends Report: Industry data on cabinet construction standards, hinge specifications, and replacement patterns
-- Rockler Woodworking and Hardware current retail pricing (2026): Reference for Blum Clip Top hinge pricing used in cost comparisons
-- KCMA (Kitchen Cabinet Manufacturers Association): Standards for cabinet box construction, face frame tolerances, and door clearance specs; kcma.org
+- [Blum: Hinge Assembly Instructions (CLIP top)](https://www.blum.com/us/en/products/instructions/hinges/): Official US assembly and adjustment instructions for CLIP top hinges.
+- [WoodWorks | Wood Products Council](https://www.woodworks.org/): Wood Products Council initiative providing resources on wood building design and construction
+- [Kitchen Cabinet Manufacturers Association](https://kcma.org/): Industry association for kitchen cabinet manufacturers, with cabinet standards and resources.
 
 ---
 

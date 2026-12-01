@@ -116,11 +116,9 @@ One open question is how regional humidity (Gulf Coast versus the Mountain West,
 
 ## Sources
 
-- Paint Quality Institute: Industry research on paint performance, washability, and sheen characteristics, including scrub cycle testing across finish categories.
-- Benjamin Moore Technical Data Sheets (Aura Bath & Spa): Product-specific formulation and performance specs for high-humidity interior applications.
-- Sherwin-Williams Emerald Bath Product Documentation: Mildew resistance ratings, application guidelines, and recommended surface preparation for bathroom use.
-- American Coatings Association (ACA): Industry standards for interior paint performance testing and classification of sheen levels.
-- U.S. Department of Housing and Urban Development (HUD) Healthy Homes Program: Guidelines on moisture control and surface finishes in residential construction.
+- [Paint Quality Institute](https://www.paintquality.com): Industry organization with information on paint quality and performance.
+- [American Coatings Association (ACA)](https://www.paint.org/): Trade association for the paint and coatings industry.
+- [HUD Healthy Homes Program](https://www.hud.gov/program_offices/healthy_homes): HUD Office of Lead Hazard Control and Healthy Homes resources on healthy housing.
 
 ---
 

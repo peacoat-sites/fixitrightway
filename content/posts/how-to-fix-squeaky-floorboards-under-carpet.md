@@ -113,10 +113,9 @@ For a rough sense of what professional repair might run where you live, the [Rep
 
 ## Sources
 
-- **U.S. Department of Housing and Urban Development**: HUD's "Residential Rehabilitation Inspection Guide" covers subfloor standards and common failure modes.
-- **American Plywood Association (APA, The Engineered Wood Association)**: Technical documentation on plywood and OSB subfloor installation, fastener schedules, and performance standards.
-- **O'Berry Enterprises**: Product documentation for the Counter-Snap and Squeeeeek No More systems, including correct usage for carpet applications.
-- **National Wood Flooring Association (NWFA)**: Guidelines on diagnosing and repairing squeaks in wood flooring systems, including subfloor interactions.
+- [HUD USER: Residential Rehabilitation Inspection Guide](https://www.huduser.gov/portal/publications/rehabinspect.pdf): HUD guide covering inspection of subfloors in kitchens, baths, and laundry areas.
+- [APA - The Engineered Wood Association](https://www.apawood.org/): Technical resources on engineered wood products such as plywood and OSB.
+- [National Wood Flooring Association (NWFA)](https://nwfa.org/): Industry association resources on wood flooring installation, maintenance, and repair.
 
 ---
 

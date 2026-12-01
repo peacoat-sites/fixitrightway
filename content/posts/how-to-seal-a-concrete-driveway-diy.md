@@ -105,11 +105,10 @@ For example, imagine a homeowner with a 650-square-foot driveway that has not be
 
 ## Sources
 
-- Portland Cement Association: Technical guidance on concrete durability, sealer selection, and freeze-thaw resistance mechanisms
-- American Concrete Institute (ACI 201.2R): Guide to Durable Concrete, covering surface treatments and environmental exposure categories
-- National Ready Mixed Concrete Association: Industry data on concrete service life and maintenance intervals
-- ASTM International (ASTM C309, C1315): Standard specifications for concrete curing compounds and sealers, referenced for product performance benchmarks
-- Ghostshield/Concrete Coatings Inc. product documentation: Application rates, coverage data, and compatibility guidance for penetrating sealers cited in this article
+- [American Cement Association (formerly Portland Cement Association)](https://www.cement.org/): Industry organization offering technical resources on cement and concrete.
+- [ACI 201.2R-16, Guide to Durable Concrete](https://www.concrete.org/Portals/0/Files/PDF/Previews/201.2R-16_preview.pdf): American Concrete Institute guide on concrete deterioration and durability.
+- [National Ready Mixed Concrete Association (NRMCA)](https://www.nrmca.org/): Industry association for the ready mixed concrete industry with technical resources.
+- [ASTM C309, Liquid Membrane-Forming Compounds for Curing Concrete](https://www.astm.org/Standards/C309.htm): ASTM standard specification for concrete curing compounds.
 
 ---
 

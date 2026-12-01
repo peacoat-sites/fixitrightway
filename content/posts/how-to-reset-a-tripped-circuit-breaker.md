@@ -111,7 +111,7 @@ One avoidable expense: a tripped circuit that involves a GFCI often just needs t
 ## Sources
 
 - [U.S. Fire Administration, Residential Building Fires Topical Report](https://www.usfa.fema.gov/): Data on electrical fire causes and frequency in residential structures.
-- [National Electrical Code (NEC) 2026, NFPA 70](https://www.nfpa.org/codes-and-standards/nfpa-70): Current code requirements for AFCI and GFCI protection locations.
+- [NFPA 70 (NEC) Code Development and Revision Cycle](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70): NFPA page on the development and revision cycle of the National Electrical Code
 - [Consumer Product Safety Commission, Federal Pacific Electric Stab-Lok Report](https://www.cpsc.gov/): Aronstein research and CPSC filings on Stab-Lok breaker failure rates.
 - [National Electrical Contractors Association (NECA) 2024 Residential Service Data](https://www.necanet.org/): Breakdown of residential electrical service call causes.
 - [International Association of Certified Home Inspectors (InterNACHI)](https://www.nachi.org/): Panel identification guides for Federal Pacific, Zinsco, and other flagged equipment.

@@ -136,11 +136,8 @@ Scenario 3: A homeowner in suburban Chicago DIY'd crack repairs on 6 medium crac
 
 ## Sources
 
-- Durabond Setting-Type Compound Technical Data Sheet, DAP Products Inc.: specifications, working times, and application guidance for setting compounds used in plaster and drywall repair.
-- Zinsser Gardz Problem Surface Sealer product documentation, Rust-Oleum Corporation: application guidelines for sealing porous and damaged plaster surfaces prior to painting.
-- Old-House Journal, "Patching and Repairing Plaster" (archived reference): practitioner guidance on traditional plaster repair techniques in historic homes.
-- National Park Service Preservation Brief #21, "Repairing Historic Flat Plaster, Walls and Ceilings": detailed technical guidance on plaster composition, failure modes, and repair approaches for pre-WWII construction.
-- Fine Homebuilding, various issues: contractor-level technique documentation for plaster repair and finishing in residential renovation contexts.
+- [Rust-Oleum: Zinsser GARDZ Problem Surface Sealer Technical Data Sheet](https://www.rustoleum.com/~/media/DigitalEncyclopedia/Documents/RustoleumUSA/TDS/English/CBG/Zinsser/GDZ-01_GARDZ_High_Performance_Sealer_TDS.ashx): Water-based sealer for damaged or porous interior surfaces including plaster.
+- [National Park Service, Preservation Brief 21: Repairing Historic Flat Plaster Walls and Ceilings](https://www.nps.gov/tps/how-to-preserve/briefs/21-flat-plaster.htm): Technical guidance on historic plaster repair.
 
 ---
 

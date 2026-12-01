@@ -84,11 +84,9 @@ I'd also say: if you have a steel or fiberglass entry door with a compression se
 
 ## Sources
 
-- [U.S. Department of Energy, Building Technologies Office](https://www.energy.gov/energysaver/weatherize/air-sealing-your-home): Air sealing guidance, including door and window infiltration data
-- [American Society of Heating, Refrigerating and Air-Conditioning Engineers (ASHRAE)]: Residential infiltration standards; basis for the 25-30% heat loss figure cited above
-- [M-D Building Products product specifications]: Technical data on door sweep gap coverage and material ratings
-- [Pemko commercial door hardware documentation]: Automatic door bottom installation specs and gap tolerances
-- [This Old House, technical library]: Field-tested installation guidance for residential weatherstripping types
+- [U.S. Department of Energy, Energy Saver: Consumer Guide to Air Sealing the Home](https://www.osti.gov/biblio/1812431): DOE Energy Saver air sealing fact sheet, hosted on OSTI
+- [ASHRAE](https://www.ashrae.org): Professional society publishing standards on building ventilation, infiltration, and energy performance.
+- [This Old House](https://www.thisoldhouse.com/): Home improvement and remodeling guidance, including installation how-tos.
 
 ---
 

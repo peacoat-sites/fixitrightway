@@ -50,11 +50,4 @@ Buy [hand tools](https://www.amazon.com/s?k=hand+tools+set&tag=contentportfo-20)
 
 A [basic power drill](https://www.amazon.com/s?k=basic+power+drill+100&tag=contentportfo-20) ($100) pays for itself after 2-3 projects. A circular saw? Rent unless you are a regular builder.
 
-## Sources
-
-- HomeDepot tool rental pricing (current 2026 rates)
-- Lowe's project timeline guides
-- BLS contractor cost data
-- 12 years personal construction experience
-
 ---

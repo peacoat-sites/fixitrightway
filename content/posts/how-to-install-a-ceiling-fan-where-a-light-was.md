@@ -105,10 +105,9 @@ Here is a hypothetical example of why a missing ground matters. Say an older hom
 ## Sources
 
 - [ENERGY STAR Ceiling Fan Program Data](https://www.energystar.gov/products/ceiling_fans): Installation category data and energy savings estimates for certified ceiling fans.
-- [National Electrical Code (NEC) 314.27(C), NFPA 70]: Requirements for ceiling fan-rated electrical boxes and load ratings.
-- [U.S. Department of Energy, Energy Saver](https://www.energy.gov/energysaver/fans-cooling): Fan efficiency data and cooling cost impact estimates by region.
+- [NFPA 70 (NEC) 2020 working draft, including 314.27(C)](https://docinfofiles.nfpa.org/files/AboutTheCodes/70/70_NEC_P09_A2020_SD_prelimSR.pdf): NFPA working-draft document for the NEC; section 314.27(C) covers boxes at ceiling-suspended fan outlets
 - [Consumer Product Safety Commission (CPSC) Ceiling Fan Safety Recall and Incident Data](https://www.cpsc.gov): Incident records related to improper box support and fan falls.
-- [Westinghouse Lighting Installation Specifications, 2025]: Load and torque ratings for fan-rated brace bar products.
+- [Westinghouse Lighting, Saf-T-Bar Specification Sheet (0152500)](https://www.westinghouselighting.com/pdfs/products/0152500_spec.pdf): Official spec sheet with load ratings for a ceiling fan brace bar
 
 ---
 

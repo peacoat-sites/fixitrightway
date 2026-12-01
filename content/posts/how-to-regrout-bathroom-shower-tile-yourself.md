@@ -105,11 +105,8 @@ How often to reseal depends heavily on shower traffic and cleaning products used
 
 ## Sources
 
-- Tile Council of North America (TCNA) Handbook for Ceramic, Glass, and Stone Tile Installation: Industry standard reference for grout joint sizing, product selection, and waterproofing requirements.
-- Laticrete International Technical Data Sheets: Manufacturer specifications for grout working times, cure schedules, and substrate compatibility.
-- Mapei Technical Support Documentation: Product-specific guidance for Ultracolor Plus FA including mix ratios, working time, and sealing recommendations.
-- Portland Cement Association (PCA): Technical data on cement-based grout chemistry, water-cement ratios, and shrinkage behavior.
-- Custom Building Products Application Guides: Installation standards for caulk versus grout joint placement, particularly for corner and perimeter applications.
+- [Tile Council of North America (TCNA)](https://www.tcnatile.com): Industry organization behind the TCNA Handbook for ceramic, glass, and stone tile installation.
+- [American Cement Association (formerly Portland Cement Association)](https://www.cement.org/): Industry organization offering technical resources on cement and concrete.
 
 ---
 

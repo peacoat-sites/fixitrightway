@@ -105,11 +105,8 @@ Save yourself a ruined piece by test-cutting in pine or MDF scraps that match yo
 
 ## Sources
 
-- National Wood Flooring Association and AWI (Architectural Woodwork Institute): Industry standards for wood movement, joinery, and interior finish carpentry best practices.
-- Gary Katz, "Crown Molding & Trim: Install It Like a Pro" (Taunton Press): Widely regarded as one of the most thorough technical references for finish carpentry, covering spring angles, coping technique, and saw setup in detail.
-- Fine Homebuilding Magazine (Taunton Press): Multiple issues covering crown molding installation techniques, including coped vs. mitered inside corners in real project contexts.
-- Bosch Tools technical documentation for the DAF220 digital angle finder: Specifications and usage for measuring wall corner angles accurately.
-- BuildingAdvisor.com: Practical guidance on interior trim installation, including crown molding corner techniques for non-square walls.
+- [Fine Homebuilding](https://www.finehomebuilding.com/): Home construction tips, tool reviews, and remodeling advice, including trim carpentry.
+- [BuildingAdvisor](https://buildingadvisor.com/): Practical building and remodeling advice, including interior trim installation.
 
 ---
 
