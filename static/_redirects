@@ -44,3 +44,6 @@
 /categories/doors/ /categories/doors--windows/ 301
 /categories/floors/ /categories/flooring/ 301
 /categories/drywall/ /categories/drywall--walls/ 301
+# 2026-12-10: removed URLs that search engines still send visitors to
+/how-2026-tariffs-are-changing-the-cost-of-every-diy-project /diy-project-tool-costs-timeline-estimates-2026/ 301
+/how-2026-tariffs-are-changing-the-cost-of-every-diy-project/ /diy-project-tool-costs-timeline-estimates-2026/ 301
