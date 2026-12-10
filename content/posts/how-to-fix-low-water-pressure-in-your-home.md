@@ -2,7 +2,7 @@
 title: "How to fix low water pressure in your home"
 date: 2026-05-21T12:57:21.888586+00:00
 draft: false
-description: "Dealing with low water pressure in your house? Follow these 5 practical steps to diagnose and fix the problem yourself,  from cleaning aerators to adjusting"
+description: "Dealing with low water pressure in your house? Follow these 5 practical steps to diagnose and fix the problem yourself: from cleaning aerators to adjusting"
 image: "/img/heroes/35395545.jpg"
 categories: ["plumbing"]
 slug: "how-to-fix-low-water-pressure-in-your-home"

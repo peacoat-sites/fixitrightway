@@ -119,6 +119,6 @@ Permits matter too. Interior drain systems and sump pumps often need a plumbing 
 - [Federal Emergency Management Agency (FEMA)]: Publications on protecting homes from flood and groundwater damage, including basement flood-proofing guidance.
 - [Building Science Corporation]: Technical articles on foundation moisture, drainage, and vapor control in residential construction.
 - [International Residential Code (ICC)]: Model code requirements for foundation drainage and grading that many local building departments adopt.
-- [Your local building department]: Permit rules for sump pumps, drain tile, excavation, and electrical work in your area.
+- Your local building department: Permit rules for sump pumps, drain tile, excavation, and electrical work in your area.
 
 *Photo: [Pedro Dias](https://www.pexels.com/@pete79) via Pexels*

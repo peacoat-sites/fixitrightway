@@ -2,7 +2,7 @@
 title: "How to fix a kitchen drawer that falls off track"
 date: 2026-05-20T13:09:24.607028+00:00
 draft: false
-description: "Learn how to fix a kitchen drawer off track with this simple step-by-step guide. Covers cleaning, realigning, tightening screws, and replacing slides,  no ex"
+description: "Learn how to fix a kitchen drawer off track with this simple step-by-step guide. Covers cleaning, realigning, tightening screws, and replacing slides: no ex"
 image: "/img/heroes/28272327.jpg"
 categories: ["kitchen"]
 slug: "how-to-fix-a-kitchen-drawer-that-falls-off-track"

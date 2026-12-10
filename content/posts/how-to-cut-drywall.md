@@ -114,7 +114,7 @@ Finishing is where most people's patience runs out. Plan for it before you start
 
 - [OSHA]: Occupational safety guidance for handling and cutting building materials, including silica and dust exposure from drywall work.
 - [EPA]: Guidance on asbestos in older building materials and how to get a sample tested.
-- [Your local building department]: Permit requirements for wall removal, electrical, and plumbing work vary by jurisdiction.
+- Your local building department: Permit requirements for wall removal, electrical, and plumbing work vary by jurisdiction.
 - [USG (United States Gypsum)]: Manufacturer installation and cutting guidance for its gypsum board products.
 
 ### Do I need a permit to cut drywall?

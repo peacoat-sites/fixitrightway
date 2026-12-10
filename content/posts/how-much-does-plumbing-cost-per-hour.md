@@ -115,7 +115,7 @@ Watch for the classic upsell: a plumber shows up for a leaking faucet and "disco
 - [US Department of Labor, Bureau of Labor Statistics]: Occupational Outlook Handbook entry for plumbers, pipefitters, and steamfitters, with median wage data.
 - [International Association of Plumbing and Mechanical Officials (IAPMO)]: Uniform Plumbing Code, the model code many US jurisdictions adopt, which governs installation standards.
 - [International Code Council (ICC)]: International Plumbing Code, a widely adopted model code covering drainage, venting, and water supply.
-- [Your state licensing board for plumbing contractors]: Licensing requirements, scope of permitted homeowner work, and complaint records.
+- Your state licensing board for plumbing contractors: Licensing requirements, scope of permitted homeowner work, and complaint records.
 - [Local city or county building department]: Permit requirements, fees, and inspection rules for your specific address.
 
 *Photo: [Sergei Starostin](https://www.pexels.com/@sejio402) via Pexels*
