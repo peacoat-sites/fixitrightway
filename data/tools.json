@@ -1,8 +1,8 @@
 [
   {
-    "label": "DIY Vs Pro Calc",
+    "label": "DIY vs. Pro Calculator",
     "url": "/diy-vs-pro-calculator/",
-    "icon": "🧮",
+    "icon": "🛠️",
     "match": [
       "diy",
       "pro"
@@ -12,7 +12,7 @@
   {
     "label": "Repair Cost Guide",
     "url": "/home-repair-cost-guide/",
-    "icon": "🧮",
+    "icon": "💵",
     "match": [
       "repair",
       "cost"
@@ -20,9 +20,9 @@
     "desc": "Look up typical price ranges for common home repairs."
   },
   {
-    "label": "Material Calc",
+    "label": "Material Calculator",
     "url": "/material-calculator/",
-    "icon": "🧮",
+    "icon": "📏",
     "match": [
       "material"
     ],
