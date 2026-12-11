@@ -1,0 +1,106 @@
+{
+ "steps": {
+  "title": "Regrout a small section",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "Rake out damaged grout",
+   "Vacuum and wipe joints clean",
+   "Mix grout with correct water",
+   "Press grout in and wipe tile",
+   "Cure and seal the grout"
+  ],
+  "watch": {
+   "2": "If you can't rake out the old grout without loosening tile, stop. That's a sign the tile is bonded poorly and needs a closer look.",
+   "5": "A mismatched color is common, and a test patch on a hidden spot tells you more than the swatch does."
+  }
+ },
+ "ranges": {
+  "title": "Pros cost several times more than DIY for every job",
+  "cols": [
+   1,
+   2
+  ]
+ },
+ "decide": {
+  "title": "What should you do about your crack?",
+  "intro": "Answer two quick questions to see which repair fits.",
+  "start": "where",
+  "nodes": {
+   "where": {
+    "q": "Where is the crack?",
+    "hint": "Look at its location first.",
+    "options": [
+     {
+      "label": "Tub or shower-floor joint",
+      "next": "joint"
+     },
+     {
+      "label": "Middle of the grout field",
+      "next": "signs"
+     }
+    ]
+   },
+   "joint": {
+    "q": "Does the joint give or widen when you press it?",
+    "hint": "Press a finger firmly along the crack.",
+    "options": [
+     {
+      "label": "Yes, it gives or widens",
+      "next": "caulk"
+     },
+     {
+      "label": "No, it feels firm",
+      "next": "signs"
+     }
+    ]
+   },
+   "signs": {
+    "q": "Any signs of water behind the tile?",
+    "hint": "Soft spots, hollow tiles, stains, musty smell, moldy grout.",
+    "options": [
+     {
+      "label": "Yes, one or more",
+      "next": "pro"
+     },
+     {
+      "label": "No, only hairline cracks",
+      "next": "hairline"
+     },
+     {
+      "label": "No, but a few lines are damaged",
+      "next": "regrout"
+     }
+    ]
+   },
+   "caulk": {
+    "tone": "warn",
+    "tag": "Recaulk first",
+    "title": "Fix the joint with caulk",
+    "text": "The joint has likely failed. It needs caulk or joint repair before grout. Use a flexible silicone made for wet areas.",
+    "cost": "$10 to $25 DIY"
+   },
+   "pro": {
+    "tone": "stop",
+    "tag": "Call a pro",
+    "title": "Assume water is behind the tile",
+    "text": "Stop if you find rot or black, soft material. Call a pro who does tile and waterproofing.",
+    "cost": ""
+   },
+   "hairline": {
+    "tone": "ok",
+    "tag": "Cosmetic fix",
+    "title": "Seal the hairline cracks",
+    "text": "Fine cracks in a dry wall are usually cosmetic. You can seal them and move on.",
+    "cost": "$15 to $40 DIY"
+   },
+   "regrout": {
+    "tone": "ok",
+    "tag": "Weekend job",
+    "title": "Regrout the small area",
+    "text": "A few damaged lines in a stable, dry area are a reasonable DIY regrout. Follow the steps and mix the grout exactly to the bag.",
+    "cost": "$30 to $100 DIY"
+   }
+  }
+ }
+}

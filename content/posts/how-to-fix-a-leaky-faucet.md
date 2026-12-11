@@ -57,6 +57,8 @@ The location of the leak tells you almost everything.
 
 Knowing exactly where the water is coming from will tell you which parts to buy before you ever disassemble anything.
 
+{{< ib "decide" />}}
+
 ## How Much Does Fixing a Leaky Faucet Cost?
 
 | | DIY (parts only) | Professional |
@@ -79,6 +81,7 @@ I'll walk you through compression and cartridge repairs, since those cover the v
 
 **What you'll need:** [Adjustable wrench](https://www.amazon.com/s?k=adjustable+wrench&tag=contentportfo-20), Phillips and flathead screwdrivers, [replacement washers and O-rings](https://www.amazon.com/s?k=faucet+washer+o-ring+assortment+pack&tag=contentportfo-20) (get an assorted pack for $6-8), [plumber's grease](https://www.amazon.com/s?k=plumber%27s+grease&tag=contentportfo-20), and possibly a seat wrench if the valve seat is damaged.
 
+{{< ib "steps" >}}
 1. **Shut off the water supply.** There are shut-off valves under the sink, one for hot and one for cold. Turn them clockwise until they stop. Then open the faucet to release pressure and drain any remaining water.
 2. **Remove the handle.** Pry off the decorative cap on top of the handle with a flathead screwdriver. Underneath you'll find a screw, usually Phillips head. Remove it and pull the handle straight up.
 3. **Remove the packing nut.** Use your adjustable wrench to unscrew the large hexagonal nut underneath the handle. Turn counterclockwise.
@@ -88,6 +91,7 @@ I'll walk you through compression and cartridge repairs, since those cover the v
 7. **Inspect the valve seat.** Reach into the valve body with your finger and feel for roughness or pitting. A damaged seat will chew through new washers quickly. If it feels rough, you'll need a seat wrench to remove and replace it, or you can use a seat dresser tool to smooth it out. This is a $15 tool that saves you from repeat failures.
 8. **Reassemble in reverse order.** Put the new washer in, thread the stem back in, tighten the packing nut, reattach the handle.
 9. **Turn the water back on slowly.** Check for leaks at the supply valves, at the base of the faucet, and at the handle. Run the water for a minute, then shut it off and watch the spout.
+{{< /ib >}}
 
 ### Fixing a Cartridge Faucet
 
@@ -118,6 +122,7 @@ The honest truth is that if you can follow instructions and you're not intimidat
 
 Here's what you're actually looking at financially:
 
+{{< ib "ranges" >}}
 | Repair Type | DIY Parts Cost | Plumber Cost (Labor + Parts) |
 |---|---|---|
 | Compression washer replacement | $5-15 | $100-175 |
@@ -125,6 +130,7 @@ Here's what you're actually looking at financially:
 | Ball faucet repair kit | $15-25 | $150-200 |
 | Ceramic disc replacement | $20-50 | $150-250 |
 | Full faucet replacement (parts only) | $50-300 | $250-600 |
+{{< /ib >}}
 
 The plumber costs above assume a standard single-visit repair in a typical market. In major metro areas, add 30-50% to those numbers.
 

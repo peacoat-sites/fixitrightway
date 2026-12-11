@@ -28,7 +28,6 @@ faqs:
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Cutting drywall with a utility knife and a straightedge works for most patches and openings under about 4 feet.</li><li style="margin:5px 0">A 4-foot by 8-foot sheet of 1/2-inch drywall is sold at big-box stores and lumberyards, and local prices are listed on their websites.</li><li style="margin:5px 0">Score, snap, and cut the back paper before you cut a clean hole; always check for wires, pipes, and studs first.</li><li style="margin:5px 0">Never cut into a wall that might hold plumbing, gas, or electrical lines without shutting power or water off and confirming the path.</li><li style="margin:5px 0">Hire a pro for fire-rated assemblies, load-bearing walls, asbestos-era materials, or any cut that requires moving live wiring.</li></ul></div>
 
-
 Most drywall cuts are a two-tool job you can learn in an afternoon: a utility knife, a straightedge, and a drywall saw for the awkward bits. The hard part isn't the cutting. It's knowing what's behind the wall before you cut, and knowing when the job has grown past what a homeowner should touch.
 
 This guide covers the basic scoring-and-snapping method, the tools and what they cost, how to cut outlet and window openings, and the cases where a licensed trade or a permit is the smarter call. If you're deciding whether to tackle a patch yourself or call someone, skim the cost table and the "hire out" section first.
@@ -50,12 +49,14 @@ A standard 4-by-8 sheet of 1/2-inch regular drywall weighs roughly 50 to 60 poun
 
 This is the method for cutting a full sheet or a long strip down to size.
 
+{{< ib "steps" >}}
 1. Measure twice and mark the cut line on the paper face with a pencil. Make a light mark at both ends and connect them with the straightedge.
 2. Set the straightedge along the line, pressing it firmly so it doesn't shift.
 3. Run the utility knife along the line, cutting through the face paper and about 1/8 inch into the gypsum core. One firm pass usually works. Two passes is fine on thicker board. Don't saw back and forth.
 4. Flip the sheet or lift it so the scored line sits at the edge of a support, like a sawhorse or a table edge, with the waste side hanging free.
 5. Snap the waste piece downward and sharply. The gypsum breaks along the score line.
 6. Cut the back paper by running the knife along the break, from the back. Bend the waste piece back toward the front to help the paper tear cleanly.
+{{< /ib >}}
 
 What goes wrong: the board snaps off ragged, or the paper tears past your line. That usually means the score was too shallow, the knife was dull, or the sheet wasn't fully supported under the cut. Fix the support first. Most "bad snaps" come from a sheet that's hanging unevenly.
 
@@ -79,12 +80,14 @@ Ceilings are harder than walls. Gravity is working against you, and the board is
 
 The table below shows rough numbers for typical cutting and related work in the US. Prices vary by region, board type, and how much patching follows. Use it to compare, and check local quotes before committing.
 
+{{< ib "ranges" >}}
 | Job | DIY materials and tools (approx.) | Typical pro cost (approx.) | Time for a homeowner |
 | --- | --- | --- | --- |
 | Single outlet or switch cutout | $10 to $25 (knife, saw, blades) | $75 to $200 (includes patch) | 30 to 60 minutes |
 | Small patch, 1 to 2 sq ft | $15 to $40 (board, mud, tape) | $150 to $350 | 2 to 4 hours plus drying |
 | Window or pass-through opening | $25 to $60 (board, framing lumber) | $400 to $1,200 | Half day to full weekend |
 | Full wall section replacement | $150 to $400 (boards, supplies) | $500 to $1,500 | 1 to 2 days |
+{{< /ib >}}
 
 These are rough ranges. A pro's price usually includes finishing, which is the expensive part for a novice. Cutting is cheap. Taping, mudding, and sanding are where DIYers lose time.
 
@@ -97,6 +100,8 @@ Cutting drywall itself is not a licensing issue in most places. Where it stops b
 Call a licensed electrician if the opening means relocating a box, touching live cable, or running new circuits. Call a licensed plumber if you're near supply or drain lines you can't trace with confidence. A fire-rated wall, such as one between a garage and living space, has specific repair rules, and patching it wrong defeats the rating. Load-bearing walls need engineering and often a permit before any cut. Older homes built before the 1980s may have asbestos in joint compound or textured finishes, and disturbing it without testing is a real health hazard. Testing is cheap, so do it before you start sanding or demolishing.
 
 Permits follow the scope of work, not the tool. Patching a small hole usually doesn't need one. Removing a full wall, moving a door, or changing electrical runs typically does. Check with your local building department before you start, since rules vary widely.
+
+{{< ib "decide" />}}
 
 ## Mistakes that cost you the most
 

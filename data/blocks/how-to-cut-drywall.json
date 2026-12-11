@@ -1,0 +1,92 @@
+{
+ "steps": {
+  "title": "Score and snap a straight cut",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "3": "That usually means the score was too shallow, the knife was dull, or the sheet wasn't fully supported under the cut.",
+   "4": "Most \"bad snaps\" come from a sheet that's hanging unevenly."
+  }
+ },
+ "ranges": {
+  "title": "Pros cost more than DIY materials for every job",
+  "cols": [
+   1,
+   2
+  ]
+ },
+ "decide": {
+  "title": "Can you cut this yourself?",
+  "intro": "Answer two quick questions to see whether this cut is a DIY job.",
+  "start": "wiring",
+  "nodes": {
+   "wiring": {
+    "q": "Does the cut involve live wiring, a new circuit, or pipes you can't trace?",
+    "hint": "Think about relocating boxes or working near supply and drain lines.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "pro_trades"
+     },
+     {
+      "label": "No",
+      "next": "wall_type"
+     }
+    ]
+   },
+   "wall_type": {
+    "q": "What kind of wall is it?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Fire-rated or load-bearing",
+      "next": "pro_wall"
+     },
+     {
+      "label": "Built before the 1980s",
+      "next": "asbestos"
+     },
+     {
+      "label": "Ordinary wall",
+      "next": "diy"
+     }
+    ]
+   },
+   "pro_trades": {
+    "tone": "stop",
+    "tag": "Call a pro",
+    "title": "Hire a licensed trade",
+    "text": "Call a licensed electrician for relocating a box, touching live cable, or new circuits. Call a licensed plumber near supply or drain lines you can't trace with confidence.",
+    "cost": ""
+   },
+   "pro_wall": {
+    "tone": "stop",
+    "tag": "Call a pro",
+    "title": "Get expert help first",
+    "text": "Fire-rated walls have specific repair rules, and patching one wrong defeats the rating. Load-bearing walls need engineering and often a permit before any cut.",
+    "cost": ""
+   },
+   "asbestos": {
+    "tone": "warn",
+    "tag": "Test first",
+    "title": "Test before you disturb it",
+    "text": "Older homes may have asbestos in joint compound or textured finishes. Disturbing it without testing is a real health hazard, and testing is cheap.",
+    "cost": ""
+   },
+   "diy": {
+    "tone": "ok",
+    "tag": "DIY job",
+    "title": "Go ahead yourself",
+    "text": "Cutting drywall itself is not a licensing issue in most places. Check for wires, pipes, and studs first, and check with your local building department if you are unsure about a permit.",
+    "cost": ""
+   }
+  }
+ }
+}

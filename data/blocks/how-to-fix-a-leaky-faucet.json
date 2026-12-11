@@ -1,0 +1,82 @@
+{
+ "steps": {
+  "title": "Fix a compression faucet",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {}
+ },
+ "ranges": {
+  "title": "Doing it yourself costs far less than hiring a plumber",
+  "cols": [
+   1,
+   2
+  ]
+ },
+ "decide": {
+  "title": "Find your likely fix",
+  "intro": "Answer one question to see what the article says about your leak.",
+  "start": "where",
+  "nodes": {
+   "where": {
+    "q": "Where is the faucet leaking from?",
+    "hint": "Check with the water off and then running.",
+    "options": [
+     {
+      "label": "Drip from the spout when off",
+      "next": "spout"
+     },
+     {
+      "label": "Base of the spout",
+      "next": "base"
+     },
+     {
+      "label": "Around the handle",
+      "next": "handle"
+     },
+     {
+      "label": "Under the sink at supply lines",
+      "next": "supply"
+     }
+    ]
+   },
+   "spout": {
+    "tone": "ok",
+    "tag": "Weekend job",
+    "title": "Internal valve or seal is worn",
+    "text": "This is the classic 2 a.m. drip. Most faucet repairs are DIY-able.",
+    "cost": "$5-$25"
+   },
+   "base": {
+    "tone": "ok",
+    "tag": "Replace O-rings",
+    "title": "Spout O-rings are shot",
+    "text": "Water pools around the base when the water is running. The O-rings around the spout body need replacing.",
+    "cost": ""
+   },
+   "handle": {
+    "tone": "ok",
+    "tag": "Check packing nut",
+    "title": "Packing nut or stem O-ring is worn",
+    "text": "You will see water seeping out from under or around the handle. Replace the worn part.",
+    "cost": ""
+   },
+   "supply": {
+    "tone": "warn",
+    "tag": "Check connections",
+    "title": "Likely a connection fitting issue",
+    "text": "Sometimes hand-tightening a nut a little more fixes it. If you see corrosion, green buildup, or damage to the braided line, call a plumber.",
+    "cost": ""
+   }
+  }
+ }
+}

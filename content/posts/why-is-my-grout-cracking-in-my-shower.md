@@ -28,7 +28,6 @@ faqs:
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Hairline cracks in grout are often cosmetic; wide or spreading cracks usually mean water is getting behind the tile.</li><li style="margin:5px 0">Cracks at corners, tub edges, and where tile meets the ceiling often come from movement, not bad grout.</li><li style="margin:5px 0">Regrouting a small area is usually a modest materials cost for DIYers; a full pro re-tile costs far more than a regrout.</li><li style="margin:5px 0">Cracked caulk at the tub or shower floor is a water-entry point; fix it before regrouting anything.</li><li style="margin:5px 0">Tile removal and waterproofing repairs are the points where DIY mistakes get expensive fast.</li></ul></div>
 
-
 Most cracked grout is a symptom, and the crack itself is rarely the real problem. The question you need to answer is whether water is getting through, because that decides whether you're looking at a weekend job or a bigger repair. Hairline cracks in a dry, stable area are a nuisance. Cracks that are wide, spreading, crumbling, or sitting over a wet wall can mean the water barrier behind the tile has failed, and that's a different category of work.
 
 ## Why grout cracks in the first place
@@ -62,6 +61,8 @@ If you see any of the higher-risk signs, assume water is moving behind the tile 
 
 Here's a quick test for the corner and tub joints: press a finger firmly along the crack. If it gives or the crack widens, the joint has likely failed, and you need caulk or joint repair before grout.
 
+{{< ib "decide" />}}
+
 ## Corner and tub joints: fix the caulk first
 
 A lot of "cracked grout" at a tub is really cracked or missing caulk, or grout that was used where caulk belongs. A flexible, 100% silicone caulk designed for wet areas is what belongs at those joints. Grout is the wrong material there because it can't flex.
@@ -81,12 +82,14 @@ If the damage is limited to a few grout lines in a stable area and water isn't g
 
 **Steps for a limited regrout:**
 
+{{< ib "steps" >}}
 1. Dry the area thoroughly. Run a fan or wait a day after showering.
 2. Rake out the damaged grout to about two-thirds of the tile depth. A carbide oscillating tool or a grout saw is faster than hand tools, but it throws fine dust, so wear a respirator and use a shop vac.
 3. Vacuum and wipe the joints clean. Remove all dust, because it stops the new grout from bonding.
 4. Mix only what you can use before it starts to stiffen, following the bag's working-time instructions. Follow the bag's water ratio exactly; extra water is the most common cause of weak, cracking grout.
 5. Press the grout into the joints with a rubber float at a diagonal, then wipe the tile face with a damp sponge after the grout firms up, usually 15 to 30 minutes.
 6. Keep the area dry and cure it per the manufacturer. Seal cementitious grout after it cures, following the grout and sealer manufacturers' timing.
+{{< /ib >}}
 
 What can go wrong: a mismatched color is common, and a test patch on a hidden spot tells you more than the swatch does. Also, if you can't rake out the old grout without loosening tile, stop. That's a sign the tile is bonded poorly and needs a closer look.
 
@@ -94,6 +97,7 @@ What can go wrong: a mismatched color is common, and a test patch on a hidden sp
 
 Some jobs are beyond a weekend project. Here's roughly how they break down.
 
+{{< ib "ranges" >}}
 | Scenario | Typical DIY cost | Typical pro cost | Notes |
 | --- | --- | --- | --- |
 | Sealing hairline cracks, dry wall | $15 to $40 | $150 to $300 | Sealer and caulk only |
@@ -101,6 +105,7 @@ Some jobs are beyond a weekend project. Here's roughly how they break down.
 | Recaulking tub and shower joints | $10 to $25 | $150 to $400 | Silicone and a plastic blade |
 | Regrouting a full shower | $75 to $200 | $500 to $1,500 | Labor is the big variable |
 | Replacing failed tile and waterproofing | $300 to $800 in materials and tools | $1,500 to $4,000+ | Depends on size, wall type, and membrane |
+{{< /ib >}}
 
 These ranges vary by region, tile type, and whether you need a membrane system. Treat them as rough planning figures and get written quotes for anything over a few hundred dollars.
 
@@ -125,6 +130,5 @@ Once the repair is done, reduce the stress that caused the crack. Run the exhaus
 - [ANSI A108 / A118 / A136.1 (TCNA)](https://tcnatile.com/publication-type/ansi-a108-a118-a136-1/): Installation standards for ceramic tile, grout, and mortar, including the reference for tile-setting methods.
 - [TCNA Handbook for Ceramic, Glass, and Stone Tile Installation](https://webstore.ansi.org/standards/tca/2025tcnahandbookceramicglass): The industry reference for movement joints, substrate requirements, and grout selection.
 - [EPA guidance on mold and moisture in homes](https://www.epa.gov/mold): Background on identifying and handling water-damaged building materials.
-
 
 *Photo: [Curtis Adams](https://www.pexels.com/@curtis-adams-1694007) via Pexels*
