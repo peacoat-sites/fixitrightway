@@ -1,0 +1,79 @@
+{
+ "decide": {
+  "title": "What does your ceiling need?",
+  "intro": "Check the damage first. Answer two quick questions to see the next move.",
+  "start": "mold",
+  "nodes": {
+   "mold": {
+    "q": "Do you see black, green, or fuzzy patches?",
+    "hint": "Look closely at the stained area.",
+    "options": [
+     {
+      "label": "Yes, there is mold",
+      "next": "mold_out"
+     },
+     {
+      "label": "No mold",
+      "next": "press"
+     }
+    ]
+   },
+   "press": {
+    "q": "How does the area feel when you press it gently?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Hard, just a stain",
+      "next": "surface_out"
+     },
+     {
+      "label": "Soft, crumbly, or flexing",
+      "next": "leak"
+     }
+    ]
+   },
+   "leak": {
+    "q": "Has the source of the leak been fixed and the area dried?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, it is fixed and dry",
+      "next": "replace_out"
+     },
+     {
+      "label": "No or not sure",
+      "next": "leak_out"
+     }
+    ]
+   },
+   "mold_out": {
+    "tone": "warn",
+    "tag": "Handle mold first",
+    "title": "Deal with the mold before repairs",
+    "text": "Mold is a red flag that needs handling before repairs begin. Painting over it just traps it underneath, which is a worse problem later.",
+    "cost": ""
+   },
+   "surface_out": {
+    "tone": "ok",
+    "tag": "Light fix",
+    "title": "Clean, prime, and paint",
+    "text": "A hard surface with just a stain might only need cleaning, primer, and paint. Use an oil-based or shellac-based stain-blocking primer.",
+    "cost": ""
+   },
+   "replace_out": {
+    "tone": "ok",
+    "tag": "Patch the drywall",
+    "title": "Cut out and replace the drywall",
+    "text": "Soft or crumbling drywall has absorbed too much moisture and needs to come out entirely. Follow steps 2 to 5 to cut, patch, finish, and paint.",
+    "cost": ""
+   },
+   "leak_out": {
+    "tone": "stop",
+    "tag": "Fix the leak",
+    "title": "Stop the leak before repairing",
+    "text": "Repairing while moisture is still entering will make the new work fail within weeks. If you are unsure the leak is resolved, call a plumber or roofer first.",
+    "cost": ""
+   }
+  }
+ }
+}

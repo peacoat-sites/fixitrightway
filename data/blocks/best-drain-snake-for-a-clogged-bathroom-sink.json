@@ -1,0 +1,90 @@
+{
+ "decide": {
+  "title": "What should you do about your slow sink?",
+  "intro": "Answer two quick questions to find the next step.",
+  "start": "many_drains",
+  "nodes": {
+   "many_drains": {
+    "q": "Are multiple drains in the house slow at the same time?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, several drains are slow",
+      "next": "main_line"
+     },
+     {
+      "label": "No, just this sink",
+      "next": "after_snake"
+     }
+    ]
+   },
+   "after_snake": {
+    "q": "What happened when you snaked it with a hand snake?",
+    "hint": "Two or three good passes.",
+    "options": [
+     {
+      "label": "It cleared, then came back within a week",
+      "next": "recurs"
+     },
+     {
+      "label": "Still slow after two or three passes",
+      "next": "still_slow"
+     },
+     {
+      "label": "It cleared and stayed clear",
+      "next": "fixed"
+     }
+    ]
+   },
+   "still_slow": {
+    "q": "Is the P-trap blocked, or do you suspect the wall pipe?",
+    "hint": "A cap, toy or jewelry points to the trap. Older cast iron pipes point to the wall.",
+    "options": [
+     {
+      "label": "Hardened scale or a foreign object in the trap",
+      "next": "trap"
+     },
+     {
+      "label": "Snake passed the trap and it is still slow",
+      "next": "wall"
+     }
+    ]
+   },
+   "main_line": {
+    "tone": "stop",
+    "tag": "Call a plumber",
+    "title": "This is a main line issue",
+    "text": "No bathroom snake fixes a main line problem. Call a plumber.",
+    "cost": ""
+   },
+   "recurs": {
+    "tone": "warn",
+    "tag": "Fix the cause",
+    "title": "Stop it coming back",
+    "text": "Hair may be building up unusually fast, so a TubShroom drain catcher can help. If the pipe slope is off, water won't clear the drain fully, and that needs a professional eye.",
+    "cost": "$5 for a TubShroom"
+   },
+   "trap": {
+    "tone": "ok",
+    "tag": "Weekend job",
+    "title": "Remove the P-trap",
+    "text": "Undo the two slip-joint nuts and clean the trap out directly. It takes about five minutes. Have a bucket ready.",
+    "cost": ""
+   },
+   "wall": {
+    "tone": "warn",
+    "tag": "Go deeper",
+    "title": "Suspect the wall drain",
+    "text": "This is uncommon, but it happens in older homes with cast iron pipes where scale has narrowed the drain. A longer snake or a professional hydro-jet is the fix.",
+    "cost": ""
+   },
+   "fixed": {
+    "tone": "ok",
+    "tag": "All done",
+    "title": "You're done",
+    "text": "Clean the snake cable with a rag and a little dish soap. Let it air dry before coiling it back up.",
+    "cost": ""
+   }
+  }
+ }
+}

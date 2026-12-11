@@ -30,6 +30,8 @@ Press gently on the affected area. If the drywall feels soft, crumbles, or flexe
 
 Look for mold too. Black, green, or fuzzy patches are a huge red flag that need handling before repairs begin. Painting over mold just traps it underneath, which is a worse problem later.
 
+{{< ib "decide" />}}
+
 ## Tools and Materials You Will Need
 
 Grab everything before you start. This prevents multiple hardware store runs and keeps momentum going. Here's what you'll need for most ceiling jobs.
@@ -121,7 +123,6 @@ Finish with two coats of ceiling paint in a flat or matte finish to match your e
 - [Chandan Siddaramaia](https://unsplash.com/@chandan_siddu?utm_source=seniorstrength&utm_medium=referral)
 - [Jose Manuel Esp](https://unsplash.com/@jmespiga?utm_source=seniorstrength&utm_medium=referral)
 - [Brett Jordan](https://unsplash.com/@brett_jordan?utm_source=seniorstrength&utm_medium=referral)
-
 
 A water damaged ceiling looks intimidating until you break it into clear steps. It's a very achievable repair for most DIYers.
 

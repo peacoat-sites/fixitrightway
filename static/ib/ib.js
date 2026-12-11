@@ -20,6 +20,7 @@
       if (mp) {
         if (animate && !reduce) mp.style.transition = 'stroke-dasharray .7s ' + SPRING;
         mp.style.strokeDasharray = pct + ' 100';
+        mp.style.opacity = pct ? 1 : 0;
       }
       if (mc) mc.textContent = done.length + '/' + lis.length;
       if (reset) reset.hidden = !done.length;
@@ -56,7 +57,7 @@
     update(false);
   }
 
-  var NUM = /^\s*(?:about|around|approx\.?|~)?\s*(\$)?\s*(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d+))?\s*([kK])?\b(?:\s*(?:to|-|–|—)\s*(\$)?\s*(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d+))?\s*([kK])?)?\s*(\+)?/;
+  var NUM = /^\s*(?:about|around|approx\.?|~)?\s*(\$)?\s*(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d+))?(?!\d)\s*([kK](?![a-zA-Z]))?(?:\s*(?:to|-|–|—)\s*(\$)?\s*(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d+))?\s*([kK](?![a-zA-Z]))?)?\s*(\+)?/;
   function num(i, d, k) { var v = parseFloat(i.replace(/,/g, '') + (d ? '.' + d : '')); return k ? v * 1000 : v; }
   function parse(text) {
     var m = NUM.exec(text.replace(/\*\*/g, ''));

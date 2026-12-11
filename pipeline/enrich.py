@@ -173,9 +173,8 @@ def link_sources(content, title, api_key, log=print):
 
 # ── interactive blocks v1 (2026-12) ──────────────────────────────────────────
 BLOCK_MODEL = "claude-sonnet-5-5"
-DECIDE_SITES = {"fixitrightway", "chicken-keeper-guide", "rv-life-guide", "solar-home-planner", "home-insurance-guide",
-                "mortgage-advisor-guide", "small-biz-finance-guide", "gamedevproducer"}
-_NUM = re.compile(r"^\s*(?:about|around|approx\.?|~)?\s*(\$)?\s*(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d+))?\s*([kK])?\b(?:\s*(?:to|-|–|—)\s*(\$)?\s*(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d+))?\s*([kK])?)?\s*(\+)?")
+DECIDE_SITES = {"fixitrightway", "chicken-keeper-guide", "rv-life-guide", "solar-home-planner", "home-insurance-guide", "gamedevproducer"}
+_NUM = re.compile(r"^\s*(?:about|around|approx\.?|~)?\s*(\$)?\s*(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d+))?(?!\d)\s*([kK](?![a-zA-Z]))?(?:\s*(?:to|-|–|—)\s*(\$)?\s*(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d+))?\s*([kK](?![a-zA-Z]))?)?\s*(\+)?")
 _ITEM = re.compile(r"^\d+[.)]\s+\S")
 
 
@@ -281,7 +280,7 @@ Set use=false and leave other fields empty ("" or [] or 0) for any block that do
 ARTICLE:
 {article}"""
 
-_DECIDE_ON = """DECIDE (allowed for this site): use=true only when the article gives guidance that depends on the reader's situation (diagnosing a problem, or choosing between options). Build a short decision tree: 2 to 4 questions, each with 2 to 4 answer options, ending in 3 to 6 outcomes. Questions are things the reader can check or knows ("Where is the crack?"). Each outcome restates guidance the article actually gives, in 1 to 3 short sentences; never add a fact, number, cost, product or claim the article does not state. "cost" only when the article gives that figure for that outcome, otherwise "". Outcome "tone": ok (safe to handle yourself), warn (go carefully, or a specific fix), stop (get a professional or act urgently); questions use tone "". "tag" is a 2 to 4 word label for the outcome ("Weekend job", "Call a pro"). Ids: short lowercase words with underscores. "start" is the first question's id. "after_heading" is the exact text of the section heading the tree should follow (it is placed at the end of that section). Questions set q, hint (optional, one short line) and options; outcomes set tag, title, text, cost and have no options."""
+_DECIDE_ON = """DECIDE (allowed for this site): use=true only when the article gives guidance that depends on the reader's situation (diagnosing a problem, or choosing between options). Build a short decision tree: 2 to 4 questions, each with 2 to 4 answer options, ending in 3 to 6 outcomes. Questions are things the reader can check or knows ("Where is the crack?"). Each outcome restates guidance the article actually gives, in 1 to 3 short sentences; never add a fact, number, cost, product or claim the article does not state. "cost" only when the article gives that figure for that outcome, otherwise "". Outcome "tone": ok (safe to handle yourself), warn (go carefully, or a specific fix), stop (get a professional or act urgently); questions use tone "". "tag" is a 2 to 4 word label for the outcome ("Weekend job", "Call a pro"). Ids: short lowercase words with underscores. "start" is the first question's id. "after_heading" is the exact text of the section heading the tree should follow (it is placed at the end of that section). Questions set q (one short question, under 15 words), hint (optional, one short line for details such as a list of signs) and options; outcomes set tag, title, text, cost and have no options."""
 _DECIDE_OFF = "DECIDE: not used on this site. Set decide.use=false."
 
 
@@ -291,7 +290,10 @@ def _nums(s):
 
 def _clean(s, n):
     s = re.sub(r"\s*—\s*", ", ", str(s or "")).strip()
-    return s[:n]
+    if len(s) <= n:
+        return s
+    cut = s[:n].rsplit(". ", 1)[0]
+    return cut + "." if len(cut) > n // 3 else s[:n].rsplit(" ", 1)[0]
 
 
 def _norm(s):
@@ -344,7 +346,7 @@ def _check_decide(d, article, headings):
     out = {"title": _clean(d.get("title"), 90), "intro": _clean(d.get("intro"), 200), "start": start, "nodes": {}}
     for k, n in nodes.items():
         if n.get("options"):
-            out["nodes"][k] = {"q": _clean(n["q"], 140), "hint": _clean(n.get("hint"), 160), "options": [{"label": _clean(o["label"], 90), "next": o["next"]} for o in n["options"]]}
+            out["nodes"][k] = {"q": _clean(n["q"], 220), "hint": _clean(n.get("hint"), 240), "options": [{"label": _clean(o["label"], 90), "next": o["next"]} for o in n["options"]]}
         else:
             out["nodes"][k] = {"tone": n["tone"], "tag": _clean(n.get("tag"), 40), "title": _clean(n["title"], 120), "text": _clean(n["text"], 420), "cost": _clean(n.get("cost"), 140)}
     return (out, h), ""

@@ -98,6 +98,8 @@ Multiple drains in the house are slow at the same time. That's a main line issue
 
 You've snaked it, it cleared, and it came back within a week. This pattern usually means either hair is accumulating unusually fast (a $5 [TubShroom drain catcher](https://www.amazon.com/s?k=tubshroom+drain+catcher&tag=contentportfo-20) solves this going forward) or the pipe slope is off and water isn't self-clearing the drain fully after each use. The second cause needs a professional eye.
 
+{{< ib "decide" />}}
+
 ## What This Costs vs. Calling a Plumber
 
 ## Sources
