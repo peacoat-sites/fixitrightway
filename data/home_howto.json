@@ -1,0 +1,31 @@
+{
+ "title": "How to reset a tripped circuit breaker",
+ "steps": [
+  {
+   "icon": "search",
+   "title": "Find the tripped breaker",
+   "text": "Look for the handle sitting in the middle position between ON and OFF, or for a red indicator window."
+  },
+  {
+   "icon": "plug",
+   "title": "Unplug the heavy load",
+   "text": "Turn off or unplug whatever heavy load was on that circuit before you touch the breaker."
+  },
+  {
+   "icon": "power",
+   "title": "Push the handle to OFF",
+   "text": "Push the breaker handle firmly to the full OFF position until you feel and hear it click."
+  },
+  {
+   "icon": "zap",
+   "title": "Push the handle to ON",
+   "text": "Push the handle firmly to ON for a second click, and on a GFCI breaker also press TEST, then RESET."
+  },
+  {
+   "icon": "phone",
+   "title": "Call if it trips again",
+   "text": "If the breaker trips again immediately, stop resetting it and call an electrician because there is a fault on that circuit."
+  }
+ ],
+ "url": "/how-to-reset-a-tripped-circuit-breaker/"
+}
