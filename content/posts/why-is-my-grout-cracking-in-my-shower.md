@@ -122,11 +122,9 @@ Once the repair is done, reduce the stress that caused the crack. Run the exhaus
 
 ## Sources
 
-- [ANSI A108 and A118 series (Tile Council of North America)]: Installation standards for ceramic tile, grout, and mortar, including the reference for tile-setting methods.
-- [Tile Council of North America (TCNA) Handbook for Ceramic, Glass, and Stone Tile Installation]: The industry reference for movement joints, substrate requirements, and grout selection.
-- [Manufacturer technical data sheets for your grout and caulk]: Mixing ratios, cure times, and sealing intervals. Always follow the product label for your specific material.
-- [Your local building department]: Permit requirements for tile, wall, and plumbing work in your area.
-- [EPA guidance on mold and moisture in homes]: Background on identifying and handling water-damaged building materials.
+- [ANSI A108 / A118 / A136.1 (TCNA)](https://tcnatile.com/publication-type/ansi-a108-a118-a136-1/): Installation standards for ceramic tile, grout, and mortar, including the reference for tile-setting methods.
+- [TCNA Handbook for Ceramic, Glass, and Stone Tile Installation](https://webstore.ansi.org/standards/tca/2025tcnahandbookceramicglass): The industry reference for movement joints, substrate requirements, and grout selection.
+- [EPA guidance on mold and moisture in homes](https://www.epa.gov/mold): Background on identifying and handling water-damaged building materials.
 
 
 *Photo: [Curtis Adams](https://www.pexels.com/@curtis-adams-1694007) via Pexels*

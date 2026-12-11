@@ -115,10 +115,9 @@ Permits matter too. Interior drain systems and sump pumps often need a plumbing 
 
 ## Sources
 
-- [U.S. Environmental Protection Agency]: Guidance on mold and moisture control in homes, including basement humidity and cleanup.
-- [Federal Emergency Management Agency (FEMA)]: Publications on protecting homes from flood and groundwater damage, including basement flood-proofing guidance.
-- [Building Science Corporation]: Technical articles on foundation moisture, drainage, and vapor control in residential construction.
-- [International Residential Code (ICC)]: Model code requirements for foundation drainage and grading that many local building departments adopt.
-- Your local building department: Permit rules for sump pumps, drain tile, excavation, and electrical work in your area.
+- [U.S. EPA: Mold and Moisture](https://www.epa.gov/mold): Guidance on mold and moisture control in homes, including basement humidity and cleanup.
+- [FEMA P-259 Retrofitting Flood-Prone Residential Structures](https://www.fema.gov/sites/default/files/2026-07/fema_building-science_p-259_072026.pdf): Publications on protecting homes from flood and groundwater damage, including basement flood-proofing guidance.
+- [Building Science Corporation](https://www.buildingscience.com): Technical articles on foundation moisture, drainage, and vapor control in residential construction.
+- [2021 International Residential Code (IRC) - R401.3 Drainage](https://codes.iccsafe.org/s/IRC2021P2/part-iii-building-planning-and-construction/IRC2021P2-Pt03-Ch04-SecR401.3): Model code requirements for foundation drainage and grading that many local building departments adopt.
 
 *Photo: [Pedro Dias](https://www.pexels.com/@pete79) via Pexels*

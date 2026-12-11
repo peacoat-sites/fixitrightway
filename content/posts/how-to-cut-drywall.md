@@ -112,10 +112,9 @@ Finishing is where most people's patience runs out. Plan for it before you start
 
 ## Sources
 
-- [OSHA]: Occupational safety guidance for handling and cutting building materials, including silica and dust exposure from drywall work.
-- [EPA]: Guidance on asbestos in older building materials and how to get a sample tested.
-- Your local building department: Permit requirements for wall removal, electrical, and plumbing work vary by jurisdiction.
-- [USG (United States Gypsum)]: Manufacturer installation and cutting guidance for its gypsum board products.
+- [OSHA](https://www.osha.gov): Occupational safety guidance for handling and cutting building materials, including silica and dust exposure from drywall work.
+- [EPA asbestos guidance](https://www.epa.gov/asbestos): Guidance on asbestos in older building materials and how to get a sample tested.
+- [USG Sheetrock Brand Installation and Finishing Guide](https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/sheetrock-gypsum-panels-installation-guide-en-J371.pdf): Manufacturer installation and cutting guidance for its gypsum board products.
 
 ### Do I need a permit to cut drywall?
 
