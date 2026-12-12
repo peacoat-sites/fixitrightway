@@ -1,0 +1,66 @@
+{
+ "decide": {
+  "title": "Is the cartridge the problem?",
+  "intro": "Check the faucet with the handle off, then answer these questions to see which guidance applies.",
+  "start": "where_leak",
+  "nodes": {
+   "where_leak": {
+    "q": "Where do you see the water leaking?",
+    "hint": "Check with the handle off. Look at the spout, the base, and the handle.",
+    "options": [
+     {
+      "label": "Dripping from the spout, base is dry",
+      "next": "cartridge_likely"
+     },
+     {
+      "label": "Leaking at the base of the spout or the handle",
+      "next": "seal_problem"
+     },
+     {
+      "label": "No drip, but the handle or water temperature is off",
+      "next": "symptom_check"
+     }
+    ]
+   },
+   "symptom_check": {
+    "q": "Which symptom do you notice?",
+    "hint": "A worn cartridge often causes these.",
+    "options": [
+     {
+      "label": "Handle feels loose or stiff",
+      "next": "cartridge_wear"
+     },
+     {
+      "label": "Water is hot when it should be cold, or the reverse",
+      "next": "cartridge_wear"
+     },
+     {
+      "label": "Handle moves but won't shut the water off fully",
+      "next": "cartridge_wear"
+     }
+    ]
+   },
+   "cartridge_likely": {
+    "tone": "ok",
+    "tag": "Likely the cartridge",
+    "title": "The cartridge is the likely cause",
+    "text": "If the spout drips and the base is dry, the cartridge is the likely cause. It's worth fixing soon.",
+    "cost": ""
+   },
+   "seal_problem": {
+    "tone": "warn",
+    "tag": "Check O-rings or seals",
+    "title": "Look at seals, not the cartridge",
+    "text": "Leaks from the base of the spout or from around the handle usually point to O-rings or a worn seal elsewhere. A new cartridge may not fix them.",
+    "cost": ""
+   },
+   "cartridge_wear": {
+    "tone": "warn",
+    "tag": "Confirm before buying",
+    "title": "Likely a worn cartridge",
+    "text": "A loose or stiff handle, wrong temperature, or a handle that won't fully shut off can all point to a worn cartridge. Confirm the cartridge is the culprit before you buy anything.",
+    "cost": ""
+   }
+  }
+ }
+}
