@@ -7,7 +7,7 @@ draft: true
 description: "Learn why your garbage disposal hums without grinding, common causes like jams and motor issues, and how to fix it fast."
 image: "/img/heroes/4756922.jpg"
 categories: ["Why Is My"]
-tags: ["garbage", "disposal", "humming"]
+tags: ["plumbing", "electrical"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

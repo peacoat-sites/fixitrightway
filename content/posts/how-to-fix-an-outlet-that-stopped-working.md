@@ -6,7 +6,7 @@ draft: false
 description: "An outlet that stopped working is usually an easy fix. Learn how to reset tripped GFCIs, check breakers, and safely replace a faulty outlet yourself."
 image: "/img/heroes/14319099.jpg"
 categories: ["Electrical"]
-tags: ["outlet", "that", "stopped", "working"]
+tags: ["outlets and switches", "circuit breakers", "electrical"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

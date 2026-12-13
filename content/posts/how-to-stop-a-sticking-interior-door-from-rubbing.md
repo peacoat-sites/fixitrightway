@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to stop a sticking interior door from rubbing with our simple fixes. Identify the cause, adjust hinges, sand problem areas and get a perfectly fitting"
 image: "/img/heroes/12700466.jpg"
 categories: ["Doors & Windows"]
-tags: ["stop", "sticking", "interior", "door", "from"]
+tags: ["doors", "carpentry"]
 slug: "how-to-stop-a-sticking-interior-door-from-rubbing"
 affiliate_disclosure: true
 faqs:

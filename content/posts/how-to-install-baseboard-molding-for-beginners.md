@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to install baseboard molding yourself with simple tools, step-by-step cuts, and pro tips that save time and deliver clean, professional results."
 image: "/img/heroes/19866428.jpg"
 categories: ["Trim & Molding"]
-tags: ["install", "baseboard", "molding", "beginners"]
+tags: ["trim and molding", "carpentry"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

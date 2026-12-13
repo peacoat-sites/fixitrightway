@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to replace a damaged laminate floor plank with our simple step-by-step guide. Save money on repairs and restore your floor to perfect condition fast."
 image: "/img/heroes/269063.jpg"
 categories: ["Flooring"]
-tags: ["replace", "damaged", "laminate", "floor", "plank"]
+tags: ["vinyl and laminate", "flooring"]
 slug: "how-to-replace-a-damaged-laminate-floor-plank"
 affiliate_disclosure: true
 faqs:

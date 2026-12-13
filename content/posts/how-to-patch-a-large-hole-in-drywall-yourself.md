@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to patch large drywall holes yourself with this step-by-step guide. Discover the tools, materials, and techniques needed for professional-looking repa"
 image: "/img/heroes/28380061.jpg"
 categories: ["Drywall & Walls"]
-tags: ["patch", "large", "hole", "drywall", "yourself"]
+tags: ["drywall", "wall repair"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

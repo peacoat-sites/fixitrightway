@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to resurface your damaged concrete porch with practical steps, material options, and cost-effective solutions to restore its appearance."
 image: "/img/heroes/9990203.jpg"
 categories: ["Masonry & Concrete"]
-tags: ["resurface", "worn", "concrete", "porch"]
+tags: ["concrete", "repair costs"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

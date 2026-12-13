@@ -7,7 +7,7 @@ draft: true
 description: "The Deferred Repair Backlog: Which Fixes to Tackle First - Prioritize your maintenance queue with expert strategies for addressing urgent repairs efficiently an"
 image: "/img/heroes/4567374.jpg"
 categories: ["trending"]
-tags: ["deferred", "repair", "backlog:", "which", "fixes"]
+tags: ["project planning", "repair costs"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

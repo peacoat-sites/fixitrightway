@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to seal your concrete driveway yourself and avoid expensive professional costs. Step-by-step guide for homeowners."
 image: "/img/heroes/11301816.jpg"
 categories: ["Masonry & Concrete"]
-tags: ["seal", "concrete", "driveway"]
+tags: ["concrete", "sealing", "repair costs"]
 author: "Dana Morrison"
 author_slug: "dana-morrison"
 author_title: "Home Repair"

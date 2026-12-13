@@ -4,7 +4,7 @@ title: "DIY or Call a Pro? Find Your Fix-It Style (7-Question Quiz)"
 description: "Take this fun 7-question quiz to discover whether you're a confident DIYer or better off calling a pro for home repairs. Know your fix-it style in 2 minutes."
 slug: "diy-or-call-a-pro-fix-it-style"
 date: 2026-05-27T10:00:00+00:00
-tags: ["diy", "home repair", "quiz", "fix-it", "homeowner tips"]
+tags: ["project planning", "repair costs"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to repair drywall water damage step by step. Fix stains, soft spots, and holes with simple tools and restore your walls to perfect condition fast."
 image: "/img/heroes/27728635.jpg"
 categories: ["Drywall & Walls"]
-tags: ["repair", "drywall", "water", "damage"]
+tags: ["water damage", "drywall"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

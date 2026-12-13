@@ -5,7 +5,7 @@ draft: false
 description: "Beat rising lumber costs this August! Learn expert strategies to lock in lower prices, source materials early, and keep your project budget on track."
 image: "/img/heroes/6835308.jpg"
 categories: ["trending"]
-tags: ["beat", "august", "lumber", "price", "hike"]
+tags: ["repair costs", "industry news", "project planning"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

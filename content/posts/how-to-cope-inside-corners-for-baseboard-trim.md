@@ -7,7 +7,7 @@ draft: true
 description: "Master inside corner baseboard coping with step-by-step techniques. Learn the best methods for seamless, professional-looking trim joints."
 image: "/img/heroes/8089087.jpg"
 categories: ["Trim & Molding"]
-tags: ["cope", "inside", "corners", "baseboard", "trim"]
+tags: ["trim and molding", "carpentry"]
 author: "Dana Morrison"
 author_slug: "dana-morrison"
 author_title: "Home Repair"

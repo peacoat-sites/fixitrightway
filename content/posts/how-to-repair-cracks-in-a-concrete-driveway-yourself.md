@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to repair cracks in your concrete driveway yourself with simple tools and step-by-step instructions to restore a smooth, durable surface fast."
 image: "/img/heroes/28713288.jpg"
 categories: ["Masonry & Concrete"]
-tags: ["repair", "cracks", "concrete", "driveway", "yourself"]
+tags: ["concrete", "masonry"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

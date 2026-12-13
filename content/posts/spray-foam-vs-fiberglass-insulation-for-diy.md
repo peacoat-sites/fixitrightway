@@ -5,7 +5,7 @@ draft: false
 description: "Compare spray foam vs fiberglass insulation for DIY projects. Discover costs, R-values, ease of installation, and which option best suits your home and budget."
 image: "/img/heroes/8488031.jpg"
 categories: ["Energy & Insulation"]
-tags: ["spray", "foam", "fiberglass", "insulation"]
+tags: ["insulation", "energy savings"]
 slug: "spray-foam-vs-fiberglass-insulation-for-diy"
 affiliate_disclosure: true
 faqs:

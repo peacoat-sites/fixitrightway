@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to replace a ceiling light fixture yourself with this simple step-by-step guide. Save money on electrician fees and upgrade your home lighting safely."
 image: "/img/heroes/8469950.jpg"
 categories: ["Electrical"]
-tags: ["replace", "ceiling", "light", "fixture", "yourself"]
+tags: ["electrical", "project planning"]
 slug: "how-to-replace-a-ceiling-light-fixture-yourself"
 affiliate_disclosure: true
 faqs:

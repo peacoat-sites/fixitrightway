@@ -5,7 +5,7 @@ draft: false
 description: "Learn what plumbers charge per hour, what affects pricing, and how to get fair rates for your repair or installation needs."
 image: "/img/heroes/27354189.jpg"
 categories: ["Plumbing"]
-tags: ["much", "does", "plumbing", "cost", "hour"]
+tags: ["plumbing", "repair costs"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

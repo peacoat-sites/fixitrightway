@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to fix a garbage disposal that won't turn on with our step-by-step guide covering reset buttons, circuit breakers, jams, and wiring issues."
 image: "/img/heroes/8544015.jpg"
 categories: ["Kitchen"]
-tags: ["garbage", "disposal", "that", "wont", "turn"]
+tags: ["electrical", "circuit breakers"]
 slug: "how-to-fix-a-garbage-disposal-that-wont-turn-on"
 affiliate_disclosure: true
 faqs:

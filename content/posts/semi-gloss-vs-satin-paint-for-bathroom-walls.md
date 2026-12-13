@@ -5,7 +5,7 @@ draft: false
 description: "Compare semi gloss vs satin paint for bathroom walls to choose the best finish for moisture resistance, durability, and a clean stylish look."
 image: "/img/heroes/7509753.jpg"
 categories: ["Painting"]
-tags: ["semi", "gloss", "satin", "paint", "bathroom"]
+tags: ["painting", "bathrooms"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

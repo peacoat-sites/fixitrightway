@@ -5,7 +5,7 @@ draft: false
 description: "Discover how AI repair apps help homeowners quickly diagnose household problems, save money on service calls, and tackle fixes with confidence using smart techn"
 image: "/img/heroes/9242887.jpg"
 categories: ["trending"]
-tags: ["repair", "apps", "changing", "homeowners", "diagnose"]
+tags: ["ai tools", "project planning", "repair costs"]
 author: "Dana Morrison"
 author_slug: "dana-morrison"
 author_title: "Home Repair"

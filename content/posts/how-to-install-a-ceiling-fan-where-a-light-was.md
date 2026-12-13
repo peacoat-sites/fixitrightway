@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to replace a light fixture with a ceiling fan in 35 steps. Covers wiring, bracing, and what to do when your box only has 2 wires."
 image: "/img/heroes/7286937.jpg"
 categories: ["Electrical"]
-tags: ["install", "ceiling", "where", "light"]
+tags: ["electrical", "project planning"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

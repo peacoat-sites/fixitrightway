@@ -5,7 +5,7 @@ draft: false
 description: "Learn the best methods for cutting drywall cleanly and safely. Discover which tools work best and expert tips for straight cuts, openings, and angles."
 image: "/img/heroes/4506241.jpg"
 categories: ["Drywall & Walls"]
-tags: ["drywall"]
+tags: ["drywall", "carpentry"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

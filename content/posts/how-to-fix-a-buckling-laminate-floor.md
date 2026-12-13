@@ -7,7 +7,7 @@ draft: true
 description: "Learn what causes laminate floor buckling and discover proven methods to repair, replace, or prevent damage before it spreads."
 image: "/img/heroes/4554338.jpg"
 categories: ["Flooring"]
-tags: ["buckling", "laminate", "floor"]
+tags: ["vinyl and laminate", "flooring"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

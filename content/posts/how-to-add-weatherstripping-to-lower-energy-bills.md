@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to add weatherstripping to reduce heating and cooling costs. Simple DIY steps to lower energy bills and improve home comfort."
 image: "/img/heroes/10519850.jpg"
 categories: ["Energy & Insulation"]
-tags: ["weatherstripping", "lower", "energy", "bills"]
+tags: ["energy savings", "air leaks", "sealing"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

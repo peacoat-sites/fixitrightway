@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to find studs behind drywall without a stud finder using simple tricks like knocking, measuring, and using a magnet to locate nails fast and accuratel"
 image: "/img/heroes/3614763.jpg"
 categories: ["Drywall & Walls"]
-tags: ["find", "studs", "behind", "drywall", "without"]
+tags: ["drywall", "carpentry"]
 slug: "how-to-find-studs-behind-drywall-without-a-stud-finder"
 affiliate_disclosure: true
 faqs:

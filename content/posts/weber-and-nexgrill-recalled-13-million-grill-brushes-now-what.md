@@ -6,7 +6,7 @@ draft: true
 description: "Weber and Nexgrill recalled 13 million grill brushes due to safety hazards. Learn what to do if you own one, how to get a refund, and safer alternatives for cle"
 image: "/img/heroes/10917524.jpg"
 categories: ["trending"]
-tags: ["weber", "nexgrill", "recalled", "million", "grill"]
+tags: ["product recalls", "industry news"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

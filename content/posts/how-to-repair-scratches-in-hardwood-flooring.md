@@ -7,7 +7,7 @@ draft: true
 description: "Learn proven techniques to repair shallow and deep scratches in hardwood flooring, from DIY touch-ups to professional solutions."
 image: "/img/heroes/4022121.jpg"
 categories: ["Flooring"]
-tags: ["repair", "scratches", "hardwood", "flooring"]
+tags: ["hardwood floors", "flooring"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

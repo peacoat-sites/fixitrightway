@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to replace a single cracked floor tile affordably. Step-by-step instructions for removing and installing replacement tiles without disturbing your ent"
 image: "/img/heroes/4915849.jpg"
 categories: ["Flooring"]
-tags: ["replace", "cracked", "floor", "tile", "without"]
+tags: ["tile and grout", "flooring"]
 author: "Dana Morrison"
 author_slug: "dana-morrison"
 author_title: "Home Repair"

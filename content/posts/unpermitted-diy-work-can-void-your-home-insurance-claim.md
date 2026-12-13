@@ -6,7 +6,7 @@ draft: true
 description: "Discover how unpermitted DIY work can void your home insurance claim, leaving you financially exposed. Learn what to do before starting any home improvement pro"
 image: "/img/heroes/10699353.jpg"
 categories: ["trending"]
-tags: ["unpermitted", "work", "void", "your", "home"]
+tags: ["project planning", "repair costs"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

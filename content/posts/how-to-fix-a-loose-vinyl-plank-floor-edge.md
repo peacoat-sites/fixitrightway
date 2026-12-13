@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to repair loose vinyl plank edges with adhesive, fasteners, and trim solutions. Step-by-step methods to prevent buckling and gaps."
 image: "/img/heroes/314073.jpg"
 categories: ["Flooring"]
-tags: ["loose", "vinyl", "plank", "floor", "edge"]
+tags: ["vinyl and laminate", "flooring"]
 author: "Dana Morrison"
 author_slug: "dana-morrison"
 author_title: "Home Repair"

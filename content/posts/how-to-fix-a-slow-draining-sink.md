@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to fix a slow draining sink fast with simple DIY methods including cleaning the drain, removing clogs, and using basic household tools."
 image: "/img/heroes/4194980.jpg"
 categories: ["Plumbing"]
-tags: ["slow", "draining", "sink"]
+tags: ["drain clogs", "plumbing"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

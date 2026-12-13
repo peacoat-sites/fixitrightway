@@ -6,7 +6,7 @@ draft: true
 description: "Discover how 2026 tariffs are raising material costs for summer DIY projects and learn smart strategies to budget wisely, source smarter, and still get results."
 image: "/img/heroes/12142000.jpg"
 categories: ["trending"]
-tags: ["2026", "tariffs", "changing", "math", "summer"]
+tags: ["tariffs", "repair costs", "project planning"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

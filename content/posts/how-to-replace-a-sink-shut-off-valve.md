@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to replace a sink shut off valve yourself. Step-by-step instructions, tools needed, and cost breakdown for this easy DIY plumbing fix."
 image: "/img/heroes/34295405.jpg"
 categories: ["Plumbing"]
-tags: ["replace", "sink", "shut", "valve"]
+tags: ["plumbing", "repair costs"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

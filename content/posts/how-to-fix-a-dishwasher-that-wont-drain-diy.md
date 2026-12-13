@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to unclog your dishwasher drain with simple troubleshooting steps. Clear filters, hoses, and standing water without calling a repair tech."
 image: "/img/heroes/87299.jpg"
 categories: ["Kitchen"]
-tags: ["dishwasher", "that", "won't", "drain"]
+tags: ["drain clogs", "plumbing"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

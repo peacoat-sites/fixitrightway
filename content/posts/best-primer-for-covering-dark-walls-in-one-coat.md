@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best primers for covering dark walls in one coat. Save time and money with our top picks that guarantee full coverage and a flawless finish."
 image: "/img/heroes/12036093.jpg"
 categories: ["Painting"]
-tags: ["best", "primer", "covering", "dark", "walls"]
+tags: ["painting", "drywall"]
 slug: "best-primer-for-covering-dark-walls-in-one-coat"
 affiliate_disclosure: true
 faqs:

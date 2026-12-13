@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to replace a kitchen faucet without hiring a plumber. Simple steps to save money and complete the job in under an hour."
 image: "/img/heroes/37771020.jpg"
 categories: ["Plumbing"]
-tags: ["replace", "kitchen", "faucet", "without", "plumber"]
+tags: ["faucets", "plumbing"]
 author: "Dana Morrison"
 author_slug: "dana-morrison"
 author_title: "Home Repair"

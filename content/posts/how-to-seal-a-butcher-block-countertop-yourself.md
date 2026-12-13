@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to seal butcher block countertops yourself with step-by-step instructions, product recommendations, and maintenance tips to extend their lifespan."
 image: "/img/heroes/12673981.jpg"
 categories: ["Kitchen"]
-tags: ["seal", "butcher", "block", "countertop", "yourself"]
+tags: ["cabinets", "sealing"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

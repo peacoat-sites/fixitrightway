@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to safely thaw frozen pipes under a sink using gentle heat methods that prevent bursting and water damage in your home."
 image: "/img/heroes/28887606.jpg"
 categories: ["Plumbing"]
-tags: ["thaw", "frozen", "pipes", "under", "sink"]
+tags: ["plumbing", "water damage"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

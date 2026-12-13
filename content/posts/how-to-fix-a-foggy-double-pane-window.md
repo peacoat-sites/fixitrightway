@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to fix a foggy double pane window with simple DIY methods or when to call a pro. Stop condensation and restore clarity fast."
 image: "/img/heroes/35201510.jpg"
 categories: ["Doors & Windows"]
-tags: ["foggy", "double", "pane", "window"]
+tags: ["sealing", "energy savings"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

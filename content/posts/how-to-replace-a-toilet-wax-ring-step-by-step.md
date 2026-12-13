@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to replace a toilet wax ring step by step with this easy DIY guide. Stop leaks and odors fast with the right tools and simple instructions."
 image: "/img/heroes/36041890.jpg"
 categories: ["Bathroom"]
-tags: ["replace", "toilet", "ring", "step", "step"]
+tags: ["toilets", "plumbing", "sealing"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

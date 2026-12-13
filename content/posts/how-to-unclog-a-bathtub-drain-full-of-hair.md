@@ -7,7 +7,7 @@ draft: true
 description: "Remove hair clogs from your bathtub drain with proven methods. Learn which tools and techniques work best for stubborn buildup."
 image: "/img/heroes/7278917.jpg"
 categories: ["Bathroom"]
-tags: ["unclog", "bathtub", "drain", "full", "hair"]
+tags: ["drain clogs", "bathrooms"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

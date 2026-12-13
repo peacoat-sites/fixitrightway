@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to replace your kitchen faucet cartridge yourself. This guide covers tools needed, removal steps, and installation tips to fix leaks and restore water"
 image: "/img/heroes/34295401.jpg"
 categories: ["Kitchen"]
-tags: ["replace", "kitchen", "faucet", "cartridge"]
+tags: ["faucets", "plumbing"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to recaulk a bathtub like a pro with our step-by-step guide. Remove old caulk, prep the surface, and apply fresh caulk for a watertight seal."
 image: "/img/heroes/4405007.jpg"
 categories: ["Bathroom"]
-tags: ["recaulk", "bathtub", "like"]
+tags: ["caulking", "bathrooms", "sealing"]
 slug: "how-to-recaulk-a-bathtub-like-a-pro"
 affiliate_disclosure: true
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Is Your Shower Valve Quote Fair? What to DIY vs. Pay For. Learn when to tackle plumbing yourself and when professional help is worth the investment."
 image: "/img/heroes/6419128.jpg"
 categories: ["trending"]
-tags: ["your", "shower", "valve", "quote", "fair?"]
+tags: ["plumbing", "repair costs", "project planning"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

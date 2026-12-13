@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to patch a hole in a concrete garage floor with our step-by-step guide. We cover the tools, materials, and techniques needed for a lasting repair."
 image: "/img/heroes/10451018.jpg"
 categories: ["Masonry & Concrete"]
-tags: ["patch", "hole", "concrete", "garage", "floor"]
+tags: ["concrete", "masonry"]
 slug: "how-to-patch-a-hole-in-a-concrete-garage-floor"
 affiliate_disclosure: true
 faqs:

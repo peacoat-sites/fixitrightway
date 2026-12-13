@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to touch up wall paint without it showing using expert blending techniques, the right tools, and colour-matching tips for a flawless, invisible finish"
 image: "/img/heroes/7218037.jpg"
 categories: ["Painting"]
-tags: ["touch", "wall", "paint", "without", "showing"]
+tags: ["painting", "wall repair"]
 slug: "how-to-touch-up-wall-paint-without-it-showing"
 affiliate_disclosure: true
 faqs:

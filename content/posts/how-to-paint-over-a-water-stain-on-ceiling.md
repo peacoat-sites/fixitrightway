@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to paint over a water stain on your ceiling with our simple step-by-step guide. Get a flawless finish and stop stains from bleeding through for good."
 image: "/img/heroes/6961.jpg"
 categories: ["Painting"]
-tags: ["paint", "over", "water", "stain", "ceiling"]
+tags: ["water damage", "painting"]
 slug: "how-to-paint-over-a-water-stain-on-ceiling"
 affiliate_disclosure: true
 faqs:

@@ -6,7 +6,7 @@ draft: true
 description: "Stop drafts and cut energy bills by sealing air leaks around electrical outlets with simple foam gaskets, caulk, and weatherstripping in minutes."
 image: "/img/heroes/7937307.jpg"
 categories: ["Energy & Insulation"]
-tags: ["seal", "leaks", "around", "electrical", "outlets"]
+tags: ["air leaks", "sealing", "energy savings"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

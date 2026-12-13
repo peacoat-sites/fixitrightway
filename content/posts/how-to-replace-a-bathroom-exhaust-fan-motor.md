@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to replace your bathroom exhaust fan motor with our detailed guide. Save money and restore proper ventilation with these clear instructions."
 image: "/img/heroes/35666722.jpg"
 categories: ["Bathroom"]
-tags: ["replace", "bathroom", "exhaust", "motor"]
+tags: ["hvac", "bathrooms", "electrical"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

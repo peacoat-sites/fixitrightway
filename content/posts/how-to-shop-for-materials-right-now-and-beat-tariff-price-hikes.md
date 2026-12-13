@@ -6,7 +6,7 @@ draft: true
 description: "Discover smart shopping strategies to purchase materials before tariff increases take effect. Learn timing, bulk buying tips, and cost-saving tactics to protect"
 image: "/img/heroes/4395554.jpg"
 categories: ["trending"]
-tags: ["shop", "materials", "right", "beat", "tariff"]
+tags: ["tariffs", "repair costs", "project planning"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

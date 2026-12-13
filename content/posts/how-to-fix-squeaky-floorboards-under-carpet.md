@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to eliminate annoying squeaks in carpeted floors with simple fixes you can do yourself. No removal needed."
 image: "/img/heroes/28101647.jpg"
 categories: ["Flooring"]
-tags: ["squeaky", "floorboards", "under", "carpet"]
+tags: ["squeaks", "flooring"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

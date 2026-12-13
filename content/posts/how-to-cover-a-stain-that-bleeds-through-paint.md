@@ -5,7 +5,7 @@ draft: false
 description: "Stop bleed-through stains ruining your paint job. Learn which primers and techniques permanently block tough stains like water damage, smoke, and grease."
 image: "/img/heroes/13778011.jpg"
 categories: ["Painting"]
-tags: ["cover", "stain", "that", "bleeds", "through"]
+tags: ["painting", "water damage"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

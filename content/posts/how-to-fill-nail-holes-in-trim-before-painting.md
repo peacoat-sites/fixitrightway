@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to fill nail holes in trim before painting with simple tools and techniques for a smooth, professional finish every time."
 image: "/img/heroes/6654031.jpg"
 categories: ["Trim & Molding"]
-tags: ["fill", "nail", "holes", "trim", "before"]
+tags: ["trim and molding", "painting"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

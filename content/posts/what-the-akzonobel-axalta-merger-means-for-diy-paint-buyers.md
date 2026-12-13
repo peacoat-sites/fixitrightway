@@ -5,7 +5,7 @@ draft: false
 description: "AkzoNobel and Axalta merger impacts DIY paint market. Learn how this acquisition affects paint quality, pricing, and consumer choices for home improvement proje"
 image: "/img/heroes/15013713.jpg"
 categories: ["trending"]
-tags: ["what", "akzonobel-axalta", "merger", "means", "paint"]
+tags: ["painting", "industry news"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to repair crumbling brick mortar joints with our step-by-step guide. Restore your brickwork, prevent water damage, and extend the life of your walls."
 image: "/img/heroes/33673867.jpg"
 categories: ["Masonry & Concrete"]
-tags: ["repair", "crumbling", "brick", "mortar", "joints"]
+tags: ["masonry", "wall repair"]
 slug: "how-to-repair-crumbling-brick-mortar-joints"
 affiliate_disclosure: true
 faqs:

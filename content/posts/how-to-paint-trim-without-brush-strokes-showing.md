@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to paint trim without brush strokes showing using the right tools, techniques, and paint prep tips for a smooth, professional finish every time."
 image: "/img/heroes/9036949.jpg"
 categories: ["Painting"]
-tags: ["paint", "trim", "without", "brush", "strokes"]
+tags: ["painting", "trim and molding"]
 slug: "how-to-paint-trim-without-brush-strokes-showing"
 affiliate_disclosure: true
 faqs:

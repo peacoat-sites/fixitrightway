@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to install a dimmer switch safely with our easy step-by-step guide. Save energy, enhance ambiance, and upgrade your home lighting in under an hour."
 image: "/img/heroes/927546.jpg"
 categories: ["Electrical"]
-tags: ["install", "dimmer", "switch", "step", "step"]
+tags: ["outlets and switches", "electrical", "energy savings"]
 slug: "how-to-install-a-dimmer-switch-step-by-step"
 affiliate_disclosure: true
 faqs:

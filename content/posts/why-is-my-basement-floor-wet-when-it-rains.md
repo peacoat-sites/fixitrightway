@@ -5,7 +5,7 @@ draft: false
 description: "Discover why water enters your basement during rainstorms and learn practical solutions to stop leaks, seepage, and flooding before they damage your home."
 image: "/img/heroes/21374999.jpg"
 categories: ["Masonry & Concrete"]
-tags: ["basement", "floor", "when", "rains"]
+tags: ["water damage", "sealing"]
 author: "Dana Morrison"
 author_slug: "dana-morrison"
 author_title: "Home Repair"

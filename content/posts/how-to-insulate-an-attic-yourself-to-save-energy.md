@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to insulate your attic yourself with our step-by-step guide. Cut energy bills, boost comfort, and choose the right materials for maximum savings."
 image: "/img/heroes/29356271.jpg"
 categories: ["Energy & Insulation"]
-tags: ["insulate", "attic", "yourself", "save", "energy"]
+tags: ["insulation", "energy savings"]
 slug: "how-to-insulate-an-attic-yourself-to-save-energy"
 affiliate_disclosure: true
 faqs:

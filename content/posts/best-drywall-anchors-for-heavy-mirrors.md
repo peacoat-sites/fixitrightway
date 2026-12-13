@@ -6,7 +6,7 @@ draft: true
 description: "Discover the best drywall anchors for heavy mirrors to keep your walls safe and secure. We review top-rated options for strength, ease of installation, and reli"
 image: "/img/heroes/28266787.jpg"
 categories: ["Drywall & Walls"]
-tags: ["best", "drywall", "anchors", "heavy", "mirrors"]
+tags: ["drywall", "wall repair"]
 slug: "best-drywall-anchors-for-heavy-mirrors"
 affiliate_disclosure: true
 faqs:

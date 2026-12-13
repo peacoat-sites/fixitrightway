@@ -5,7 +5,7 @@ draft: false
 description: "Compare PEX vs copper pipe for your DIY repipe project. Learn costs, durability, installation ease, and which material suits your home best."
 image: "/img/heroes/3324442.jpg"
 categories: ["Plumbing"]
-tags: ["copper", "pipe", "repipe"]
+tags: ["plumbing", "repair costs"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

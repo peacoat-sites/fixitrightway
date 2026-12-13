@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to replace your worn kitchen sink sprayer yourself. This guide covers removal, installation, and troubleshooting common issues."
 image: "/img/heroes/6956117.jpg"
 categories: ["Kitchen"]
-tags: ["replace", "worn", "kitchen", "sink", "sprayer"]
+tags: ["faucets", "plumbing"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

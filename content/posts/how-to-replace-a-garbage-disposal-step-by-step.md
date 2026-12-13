@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to replace a garbage disposal step by step with this easy guide covering tools needed, removal, installation, and testing for a leak-free result."
 image: "/img/heroes/33929670.jpg"
 categories: ["Plumbing"]
-tags: ["replace", "garbage", "disposal", "step", "step"]
+tags: ["plumbing", "project planning"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

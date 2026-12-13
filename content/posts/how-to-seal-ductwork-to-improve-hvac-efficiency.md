@@ -7,7 +7,7 @@ draft: true
 description: "Learn why duct sealing matters for efficiency and discover the best methods to seal leaks yourself. Improve airflow and lower energy bills."
 image: "/img/heroes/24702725.jpg"
 categories: ["Energy & Insulation"]
-tags: ["seal", "ductwork", "improve", "hvac", "efficiency"]
+tags: ["hvac", "air leaks", "energy savings"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

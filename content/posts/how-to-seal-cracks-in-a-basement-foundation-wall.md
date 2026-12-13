@@ -7,7 +7,7 @@ draft: true
 description: "Learn cost-effective methods to seal foundation wall cracks yourself or hire professionals. Compare DIY solutions starting at $50 versus repairs up to $12,000."
 image: "/img/heroes/5497876.jpg"
 categories: ["Masonry & Concrete"]
-tags: ["seal", "cracks", "basement", "foundation", "wall"]
+tags: ["concrete", "repair costs", "water damage"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

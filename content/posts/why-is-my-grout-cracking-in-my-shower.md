@@ -5,7 +5,7 @@ draft: false
 description: "Learn what causes grout cracking in showers, from moisture and settling to improper installation, and how to prevent it."
 image: "/img/heroes/10486084.jpg"
 categories: ["Bathroom"]
-tags: ["grout", "cracking", "shower"]
+tags: ["tile and grout", "bathrooms", "water damage"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

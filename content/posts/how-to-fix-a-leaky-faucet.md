@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to fix a leaky faucet with our simple step-by-step guide. Save water, cut costs, and stop that drip today with basic tools and no plumber needed."
 image: "/img/heroes/16227875.jpg"
 categories: ["Plumbing"]
-tags: ["leaky", "faucet"]
+tags: ["faucets", "plumbing"]
 slug: "how-to-fix-a-leaky-faucet"
 affiliate_disclosure: true
 faqs:

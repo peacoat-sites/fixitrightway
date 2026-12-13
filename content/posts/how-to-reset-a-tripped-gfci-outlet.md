@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to reset a tripped GFCI outlet in minutes with our simple step-by-step guide. Restore power safely and prevent future electrical issues at home."
 image: "/img/heroes/27523028.jpg"
 categories: ["Electrical"]
-tags: ["reset", "tripped", "gfci", "outlet"]
+tags: ["outlets and switches", "electrical", "circuit breakers"]
 author: "Dana Morrison"
 author_slug: "dana-morrison"
 author_title: "Home Repair"

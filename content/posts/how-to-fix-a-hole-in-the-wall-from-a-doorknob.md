@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to fix a hole in the wall from a doorknob with our easy step-by-step guide. Repair drywall damage quickly using simple tools and materials."
 image: "/img/heroes/35452995.jpg"
 categories: ["Drywall & Walls"]
-tags: ["hole", "wall", "from", "doorknob"]
+tags: ["wall repair", "drywall"]
 slug: "how-to-fix-a-hole-in-the-wall-from-a-doorknob"
 affiliate_disclosure: true
 faqs:

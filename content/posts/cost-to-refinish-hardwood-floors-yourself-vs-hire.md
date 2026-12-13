@@ -6,7 +6,7 @@ draft: true
 description: "Compare DIY hardwood floor refinishing costs vs hiring a pro. See average prices, what affects cost, and which option saves you more money."
 image: "/img/heroes/6364752.jpg"
 categories: ["Flooring"]
-tags: ["cost", "refinish", "hardwood", "floors", "yourself"]
+tags: ["hardwood floors", "repair costs"]
 author: "Dana Morrison"
 author_slug: "dana-morrison"
 author_title: "Home Repair"

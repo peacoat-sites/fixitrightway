@@ -6,7 +6,7 @@ draft: true
 description: "How to DIY Fix Your AC Before a Heat Wave Swamps HVAC Techs. Learn simple maintenance tips and troubleshooting steps to keep your air conditioner running effici"
 image: "/img/heroes/24828656.jpg"
 categories: ["trending"]
-tags: ["your", "before", "heat", "wave", "swamps"]
+tags: ["hvac", "energy savings"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

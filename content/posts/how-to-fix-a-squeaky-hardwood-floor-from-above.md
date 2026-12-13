@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to fix a squeaky hardwood floor from above with simple DIY methods that stop annoying creaks without removing your flooring or subfloor."
 image: "/img/heroes/218535.jpg"
 categories: ["Flooring"]
-tags: ["squeaky", "hardwood", "floor", "from", "above"]
+tags: ["squeaks", "hardwood floors"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

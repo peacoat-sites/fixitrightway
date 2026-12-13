@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to adjust soft close cabinet hinges in minutes with simple tools. Fix slow, loud, or misaligned doors using these easy step-by-step instructions."
 image: "/img/heroes/8089082.jpg"
 categories: ["Kitchen"]
-tags: ["adjust", "soft", "close", "cabinet", "hinges"]
+tags: ["cabinets", "doors"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

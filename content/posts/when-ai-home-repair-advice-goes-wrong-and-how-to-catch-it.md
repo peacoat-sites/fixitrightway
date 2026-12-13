@@ -7,7 +7,7 @@ draft: true
 description: "When AI Home Repair Advice Goes Wrong and How to Catch It: Learn to spot dangerous AI errors, verify recommendations with professionals, and protect your home s"
 image: "/img/heroes/9241758.jpg"
 categories: ["trending"]
-tags: ["when", "home", "repair", "advice", "goes"]
+tags: ["ai tools", "project planning"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

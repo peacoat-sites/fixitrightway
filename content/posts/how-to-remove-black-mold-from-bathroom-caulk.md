@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to remove black mold from bathroom caulk using simple household solutions. Restore your caulk to pristine condition and prevent future mold growth eff"
 image: "/img/heroes/8583820.jpg"
 categories: ["Bathroom"]
-tags: ["remove", "black", "mold", "from", "bathroom"]
+tags: ["caulking", "bathrooms"]
 slug: "how-to-remove-black-mold-from-bathroom-caulk"
 affiliate_disclosure: true
 faqs:

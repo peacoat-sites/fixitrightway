@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to fix a running toilet that won't stop with simple DIY steps. Identify the cause and repair your flapper, fill valve, or float today."
 image: "/img/heroes/3935352.jpg"
 categories: ["Plumbing"]
-tags: ["running", "toilet", "that", "won't", "stop"]
+tags: ["toilets", "plumbing"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

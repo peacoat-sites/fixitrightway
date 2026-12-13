@@ -6,7 +6,7 @@ draft: true
 description: "Save money and improve energy efficiency by learning how to insulate your garage door yourself with our easy step-by-step guide covering materials, tools, and t"
 image: "/img/heroes/18335929.jpg"
 categories: ["Energy & Insulation"]
-tags: ["insulate", "garage", "door", "yourself"]
+tags: ["insulation", "energy savings"]
 slug: "how-to-insulate-a-garage-door-yourself"
 affiliate_disclosure: true
 faqs:

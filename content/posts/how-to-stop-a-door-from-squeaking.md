@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to stop a door from squeaking with simple fixes using household items. Discover quick lubrication tips and hinge solutions to silence noisy doors for "
 image: "/img/heroes/20883103.jpg"
 categories: ["Doors & Windows"]
-tags: ["stop", "door", "from", "squeaking"]
+tags: ["doors", "squeaks"]
 slug: "how-to-stop-a-door-from-squeaking"
 affiliate_disclosure: true
 faqs:

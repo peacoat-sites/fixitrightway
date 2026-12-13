@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to fix a leaking kitchen faucet base with simple tools and step-by-step instructions. Stop water damage and save money on plumber costs today."
 image: "/img/heroes/7166562.jpg"
 categories: ["Kitchen"]
-tags: ["leaking", "kitchen", "faucet", "base"]
+tags: ["faucets", "plumbing"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

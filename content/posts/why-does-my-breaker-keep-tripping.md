@@ -7,7 +7,7 @@ draft: true
 description: "Discover the 20 most common reasons your circuit breaker trips repeatedly and how to fix them safely without calling an electrician."
 image: "/img/heroes/12996907.jpg"
 categories: ["Why Is My"]
-tags: ["does", "breaker", "keep", "tripping"]
+tags: ["circuit breakers", "electrical"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

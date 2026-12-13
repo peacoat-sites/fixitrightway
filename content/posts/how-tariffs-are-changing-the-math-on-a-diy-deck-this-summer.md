@@ -7,7 +7,7 @@ draft: true
 description: "Thinking about building a deck this summer? Rising tariffs are pushing lumber and hardware costs higher. Learn how to budget smart and decide if DIY still makes"
 image: "/img/heroes/8829889.jpg"
 categories: ["trending"]
-tags: ["tariffs", "changing", "math", "deck", "this"]
+tags: ["tariffs", "carpentry", "project planning"]
 author: "Dana Morrison"
 author_slug: "dana-morrison"
 author_title: "Home Repair"

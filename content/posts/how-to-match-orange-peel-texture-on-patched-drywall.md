@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to match orange peel texture on patched drywall. Step-by-step guide to blending repairs seamlessly with your existing wall texture."
 image: "/img/heroes/12326419.jpg"
 categories: ["Drywall & Walls"]
-tags: ["match", "orange", "peel", "texture", "patched"]
+tags: ["drywall", "wall repair"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to safely reset a tripped circuit breaker yourself. Simple steps to restore power without calling an electrician."
 image: "/img/heroes/10065200.jpg"
 categories: ["Electrical"]
-tags: ["reset", "tripped", "circuit", "breaker"]
+tags: ["circuit breakers", "electrical"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

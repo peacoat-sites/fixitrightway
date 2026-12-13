@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to stop toilet base leaks with simple DIY repairs. We'll show you the tools and steps to fix the problem without calling a plumber."
 image: "/img/heroes/127726.jpg"
 categories: ["Plumbing"]
-tags: ["leaky", "toilet", "base"]
+tags: ["toilets", "plumbing"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

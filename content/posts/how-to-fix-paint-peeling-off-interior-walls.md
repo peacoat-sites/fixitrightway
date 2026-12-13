@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to fix paint peeling off interior walls with simple steps. Discover causes, prep tips, and the best way to repaint for lasting results."
 image: "/img/heroes/35931006.jpg"
 categories: ["Painting"]
-tags: ["paint", "peeling", "interior", "walls"]
+tags: ["painting", "wall repair"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

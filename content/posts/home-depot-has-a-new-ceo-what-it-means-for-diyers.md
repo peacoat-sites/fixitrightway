@@ -5,7 +5,7 @@ draft: false
 description: "Home Depot appoints new CEO. Learn what leadership changes mean for DIY enthusiasts, store policies, product selection, and the future of your favorite home imp"
 image: "/img/heroes/36880517.jpg"
 categories: ["trending"]
-tags: ["home", "depot", "ceo:", "what", "means"]
+tags: ["industry news", "project planning"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

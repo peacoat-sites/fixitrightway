@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to repair gaps in baseboard trim with affordable materials and basic tools. Step-by-step instructions for a professional-looking finish."
 image: "/img/heroes/6124242.jpg"
 categories: ["Trim & Molding"]
-tags: ["baseboard", "trim"]
+tags: ["trim and molding", "caulking"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

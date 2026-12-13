@@ -7,7 +7,7 @@ draft: true
 description: "AI tools can streamline home repair planning, but they have real limitations. We tested popular options to see if they're worth using for your next project."
 image: "/img/heroes/30479283.jpg"
 categories: ["trending"]
-tags: ["actually", "help", "plan", "home", "repair?"]
+tags: ["ai tools", "project planning"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

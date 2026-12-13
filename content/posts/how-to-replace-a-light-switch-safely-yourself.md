@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to replace a light switch safely yourself with this step-by-step guide covering tools needed, wiring tips, and important safety precautions."
 image: "/img/heroes/13963756.jpg"
 categories: ["Electrical"]
-tags: ["replace", "light", "switch", "safely", "yourself"]
+tags: ["outlets and switches", "electrical"]
 author: "Dana Morrison"
 author_slug: "dana-morrison"
 author_title: "Home Repair"

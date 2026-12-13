@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to replace worn weatherstripping on your door to reduce drafts and energy costs. Simple DIY steps for any homeowner."
 image: "/img/heroes/5691540.jpg"
 categories: ["Doors & Windows"]
-tags: ["replace", "weatherstripping", "door"]
+tags: ["doors", "sealing", "energy savings"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

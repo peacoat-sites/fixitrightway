@@ -7,7 +7,7 @@ draft: true
 description: "Learn why your toilet handle sticks and how to fix it yourself with simple tools. Solutions for both mechanical and fill valve problems."
 image: "/img/heroes/5622366.jpg"
 categories: ["Plumbing"]
-tags: ["toilet", "handle", "that", "sticks"]
+tags: ["toilets", "plumbing"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

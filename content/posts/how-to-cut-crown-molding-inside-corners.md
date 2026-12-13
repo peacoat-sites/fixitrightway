@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to cut crown molding inside corners perfectly using a miter saw or coping method with step-by-step instructions for a flawless finish."
 image: "/img/heroes/3615726.jpg"
 categories: ["Trim & Molding"]
-tags: ["crown", "molding", "inside", "corners"]
+tags: ["trim and molding", "carpentry"]
 author: "Dana Morrison"
 author_slug: "dana-morrison"
 author_title: "Home Repair"

@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to find hidden drafts in an old house and seal them effectively to improve comfort and lower your energy bills year-round."
 image: "/img/heroes/10608219.jpg"
 categories: ["Energy & Insulation"]
-tags: ["find", "seal", "drafts", "house"]
+tags: ["air leaks", "sealing", "energy savings"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

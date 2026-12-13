@@ -7,7 +7,7 @@ draft: true
 description: "A dripping faucet wastes thousands of gallons yearly. Learn the common causes and affordable fixes to stop the leak today."
 image: "/img/heroes/35137859.jpg"
 categories: ["Why Is My"]
-tags: ["faucet", "dripping"]
+tags: ["faucets", "plumbing"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

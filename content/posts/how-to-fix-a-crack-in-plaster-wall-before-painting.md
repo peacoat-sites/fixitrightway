@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to fix a crack in a plaster wall before painting with simple tools and steps to get a smooth, professional finish every time."
 image: "/img/heroes/7794439.jpg"
 categories: ["Drywall & Walls"]
-tags: ["crack", "plaster", "wall", "before", "painting"]
+tags: ["wall repair", "painting"]
 author: "Dana Morrison"
 author_slug: "dana-morrison"
 author_title: "Home Repair"

@@ -6,7 +6,7 @@ draft: true
 description: "Discover how to claim IRA rebates before they expire. Learn which energy upgrades qualify, how to apply, and maximize your savings with available tax credits to"
 image: "https://images.pexels.com/photos/15780902/pexels-photo-15780902.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 categories: ["trending"]
-tags: ["rebates", "still", "table:", "claim", "them"]
+tags: ["energy savings", "repair costs"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

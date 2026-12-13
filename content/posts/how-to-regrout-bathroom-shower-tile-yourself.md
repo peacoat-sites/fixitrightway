@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to regrout bathroom shower tile yourself with our detailed instructions, tools needed, and pro tips for a lasting finish."
 image: "/img/heroes/4933253.jpg"
 categories: ["Bathroom"]
-tags: ["regrout", "bathroom", "shower", "tile", "yourself"]
+tags: ["tile and grout", "bathrooms"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

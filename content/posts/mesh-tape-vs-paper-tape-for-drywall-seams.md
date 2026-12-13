@@ -5,7 +5,7 @@ draft: false
 description: "Compare mesh tape vs paper tape for drywall seams to choose the best option for your project based on strength, ease of use, and crack resistance."
 image: "/img/heroes/4981797.jpg"
 categories: ["Drywall & Walls"]
-tags: ["mesh", "tape", "paper", "tape", "drywall"]
+tags: ["drywall", "wall repair"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

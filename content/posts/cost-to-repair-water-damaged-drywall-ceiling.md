@@ -6,7 +6,7 @@ draft: true
 description: "Find out what it costs to fix a water damaged drywall ceiling, from small stains to full replacement, plus what drives your final repair bill."
 image: "/img/heroes/9998140.jpg"
 categories: ["Drywall & Walls"]
-tags: ["cost", "repair", "water", "damaged", "drywall"]
+tags: ["water damage", "drywall", "repair costs"]
 author: "Dana Morrison"
 author_slug: "dana-morrison"
 author_title: "Home Repair"

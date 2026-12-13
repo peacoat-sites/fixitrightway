@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to repaint kitchen cabinets without sanding using simple prep steps, the right primer, and paint for a smooth, lasting finish."
 image: "/img/heroes/19980216.jpg"
 categories: ["Kitchen"]
-tags: ["repaint", "kitchen", "cabinets", "without", "sanding"]
+tags: ["cabinets", "painting"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to wire a three way switch safely with this beginner-friendly guide. Step-by-step instructions, diagrams, and tips make the process simple and stress-"
 image: "/img/heroes/16888160.jpg"
 categories: ["Electrical"]
-tags: ["wire", "three", "switch", "beginners"]
+tags: ["electrical", "outlets and switches"]
 slug: "how-to-wire-a-three-way-switch-for-beginners"
 affiliate_disclosure: true
 faqs:

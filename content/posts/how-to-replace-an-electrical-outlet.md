@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to safely replace an electrical outlet with our step-by-step guide. We cover the tools needed, wiring tips, and safety precautions for a smooth DIY jo"
 image: "/img/heroes/4981793.jpg"
 categories: ["Electrical"]
-tags: ["replace", "electrical", "outlet"]
+tags: ["outlets and switches", "electrical"]
 slug: "how-to-replace-an-electrical-outlet"
 affiliate_disclosure: true
 faqs:

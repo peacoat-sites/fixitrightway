@@ -6,7 +6,7 @@ draft: false
 description: "Learn how to fill gaps between baseboards and walls with caulk. We cover material selection, application techniques, and finishing for seamless results."
 image: "/img/heroes/8583904.jpg"
 categories: ["Trim & Molding"]
-tags: ["fill", "gaps", "baseboard", "trim", "with"]
+tags: ["caulking", "trim and molding"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

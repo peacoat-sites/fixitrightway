@@ -6,7 +6,7 @@ draft: false
 description: "Learn why kitchen cabinet doors won't close and discover quick fixes you can do yourself. Most problems solve in under 30 minutes."
 image: "/img/heroes/6312078.jpg"
 categories: ["Kitchen"]
-tags: ["kitchen", "cabinet", "door", "that", "won't"]
+tags: ["cabinets", "doors"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

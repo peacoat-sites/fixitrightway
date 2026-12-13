@@ -7,7 +7,7 @@ draft: true
 description: "Should You DIY a Home Sauna? What It Really Costs in 2026. Learn sauna installation expenses, maintenance fees, and whether building your own saves money."
 image: "/img/heroes/36420273.jpg"
 categories: ["trending"]
-tags: ["should", "home", "sauna?", "what", "really"]
+tags: ["repair costs", "project planning"]
 author: "Paul Zhang"
 author_slug: "paul-zhang"
 author_title: "Electrical"

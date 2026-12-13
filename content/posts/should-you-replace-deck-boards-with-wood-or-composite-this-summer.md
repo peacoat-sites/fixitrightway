@@ -6,7 +6,7 @@ draft: true
 description: "Torn between wood and composite deck boards this summer? Compare costs, durability, maintenance, and appearance to find the best material for your outdoor space"
 image: "/img/heroes/10118262.jpg"
 categories: ["trending"]
-tags: ["should", "replace", "deck", "boards", "with"]
+tags: ["carpentry", "repair costs"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

@@ -5,7 +5,7 @@ draft: false
 description: "Learn how to repair spalling concrete patios with proven methods. Stop surface damage from spreading with our step-by-step repair guide."
 image: "/img/heroes/5684822.jpg"
 categories: ["Masonry & Concrete"]
-tags: ["spalling", "concrete", "patio", "surface"]
+tags: ["concrete", "masonry"]
 author: "Dana Morrison"
 author_slug: "dana-morrison"
 author_title: "Home Repair"

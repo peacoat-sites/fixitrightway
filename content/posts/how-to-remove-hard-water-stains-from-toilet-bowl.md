@@ -5,7 +5,7 @@ draft: false
 description: "Discover the best methods to remove stubborn hard water stains from your toilet bowl using simple household products like vinegar, baking soda, and pumice stone"
 image: "/img/heroes/127726.jpg"
 categories: ["Bathroom"]
-tags: ["remove", "hard", "water", "stains", "from"]
+tags: ["toilets", "bathrooms"]
 slug: "how-to-remove-hard-water-stains-from-toilet-bowl"
 affiliate_disclosure: true
 faqs:

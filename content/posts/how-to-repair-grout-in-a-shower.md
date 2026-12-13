@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to repair grout in a shower step by step. Remove damaged grout, apply fresh grout, and seal it properly for a clean, waterproof finish."
 image: "/img/heroes/7587289.jpg"
 categories: ["Bathroom"]
-tags: ["repair", "grout", "shower"]
+tags: ["tile and grout", "water damage", "bathrooms"]
 author: "Dana Morrison"
 author_slug: "dana-morrison"
 author_title: "Home Repair"

@@ -6,7 +6,7 @@ draft: true
 description: "Struggling with weak shower pressure? Learn how to diagnose the cause and fix low water pressure in your shower head with simple DIY steps."
 image: "/img/heroes/5241026.jpg"
 categories: ["Plumbing"]
-tags: ["increase", "water", "pressure", "shower", "head"]
+tags: ["faucets", "plumbing", "bathrooms"]
 author: "Maria Gonzalez"
 author_slug: "maria-gonzalez"
 author_title: "Plumbing"

@@ -7,7 +7,7 @@ draft: true
 description: "Learn how to repoint old brick yourself with this step-by-step guide. Save money, stop water damage, and restore your mortar joints like a pro."
 image: "https://images.pexels.com/photos/12769720/pexels-photo-12769720.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 categories: ["Masonry & Concrete"]
-tags: ["repoint", "brick", "yourself", "step", "step"]
+tags: ["masonry", "sealing", "water damage"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"

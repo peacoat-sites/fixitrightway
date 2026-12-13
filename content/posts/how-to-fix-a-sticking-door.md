@@ -6,7 +6,7 @@ draft: true
 description: "Learn how to fix a sticking door with our simple step-by-step guide. Discover common causes and easy solutions to get your door opening smoothly again."
 image: "/img/heroes/2937800.jpg"
 categories: ["Doors & Windows"]
-tags: ["sticking", "door"]
+tags: ["doors", "carpentry"]
 slug: "how-to-fix-a-sticking-door"
 affiliate_disclosure: true
 faqs:

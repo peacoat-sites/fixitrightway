@@ -6,7 +6,7 @@ draft: true
 description: "Thinking about installing a mini-split yourself this weekend? Discover what it really takes, the tools you need, and whether DIY is safe and worth the effort."
 image: "/img/heroes/8478354.jpg"
 categories: ["trending"]
-tags: ["really", "install", "mini-split", "this", "weekend?"]
+tags: ["hvac", "project planning"]
 author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"

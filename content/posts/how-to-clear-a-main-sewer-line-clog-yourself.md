@@ -7,7 +7,7 @@ draft: true
 description: "Learn proven DIY techniques to clear main sewer line clogs yourself, including tools, steps, and when to call a professional plumber."
 image: "/img/heroes/4494655.jpg"
 categories: ["Plumbing"]
-tags: ["clear", "main", "sewer", "line", "clog"]
+tags: ["drain clogs", "plumbing"]
 author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"
