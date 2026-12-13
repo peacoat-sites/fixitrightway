@@ -1,0 +1,116 @@
+{
+  "kicker": "Plan it with Claude",
+  "title": "Get a step-by-step repair plan in two minutes",
+  "intro": "Pick a goal, add a few details, and open a ready-made prompt in Claude. You get a plan built around your house and your skill level, laid out the way an experienced contractor would walk you through it.",
+  "note": "Electrical work can cause shock or fire. Turn off the breaker, confirm the circuit is dead with a tester, and stop if the wiring looks damaged, scorched, or unfamiliar.",
+  "plans": [
+    {
+      "key": "faucet",
+      "label": "Fix a leaky faucet",
+      "fields": [
+        {
+          "k": "type",
+          "l": "Faucet type",
+          "ph": "single handle cartridge, double handle compression, not sure"
+        },
+        {
+          "k": "age",
+          "l": "Age of the faucet",
+          "ph": "about 10 years, original to the house"
+        },
+        {
+          "k": "leak",
+          "l": "Where the leak shows",
+          "ph": "drips from the spout, leaks at the base, drips when off"
+        },
+        {
+          "k": "tools",
+          "l": "Tools you have",
+          "ph": "adjustable wrench, screwdriver, plumber's grease"
+        }
+      ],
+      "prompt": "Act as an experienced plumber coaching a homeowner through a faucet repair. Walk me through fixing my leaky faucet.\n\nFaucet type: {type}\nAge of faucet: {age}\nWhere the leak shows: {leak}\nTools I have: {tools}\n\nGive me:\n1. How to identify the exact faucet mechanism from the type and leak location, and the parts I most likely need.\n2. A shopping list of parts to match by brand and model number, with where to find that number on the faucet or under the sink.\n3. A step-by-step repair sequence: shutting off the water, the order of disassembly, what to photograph before I take anything apart, reassembly, and a test for leaks.\n4. The mistakes that cause a repeat leak, and how to avoid each one.\n5. Signs that mean I should stop and call a plumber, such as corroded shutoff valves, damaged supply lines, or a leak inside the wall.\n\nAsk me up to 3 questions first if something important is missing. Do not invent part numbers, prices, or code rules. Tell me where to check them, such as the manufacturer's website, a parts supplier's catalog, or my local building department."
+    },
+    {
+      "key": "drywall",
+      "label": "Patch a hole in drywall",
+      "fields": [
+        {
+          "k": "size",
+          "l": "Hole size",
+          "ph": "doorknob size, fist size, bigger than a fist"
+        },
+        {
+          "k": "wall",
+          "l": "Wall and location",
+          "ph": "interior bedroom wall, hallway ceiling, bathroom wall"
+        },
+        {
+          "k": "behind",
+          "l": "What might be behind it",
+          "ph": "stud, pipe, wiring, not sure"
+        },
+        {
+          "k": "finish",
+          "l": "Finish you want",
+          "ph": "match existing paint, smooth wall, textured wall"
+        }
+      ],
+      "prompt": "Act as an experienced drywall finisher coaching a homeowner through a hole repair. Help me patch my wall so the repair does not show.\n\nHole size: {size}\nWall and location: {wall}\nWhat might be behind it: {behind}\nFinish I want: {finish}\n\nGive me:\n1. A repair method matched to the hole size, such as a patch kit, a mesh patch, a cut-in patch with backing, or a full sheet replacement, and why that method fits.\n2. A materials list with the items to buy, including joint compound, tape, primer, and sanding supplies, and what to check on the labels.\n3. A step-by-step sequence: preparing the hole, setting the patch, applying coats, sanding, priming, and matching the texture or paint sheen. Tell me what to look for at each stage instead of guessing drying times.\n4. A checklist to run before I cut or press anything: stud finder, pipe and wire checks, and how to tell if a hidden line is present.\n5. The most common finishing mistakes, such as visible ridges or flashing paint, and how to fix each one.\n\nAsk me up to 3 questions first if something important is missing. Do not invent prices, drying times, or building code rules. Tell me where to check them, such as product labels, the manufacturer's data sheet, or my local building department."
+    },
+    {
+      "key": "outlet",
+      "label": "Replace an electrical outlet",
+      "fields": [
+        {
+          "k": "outlet",
+          "l": "Outlet type",
+          "ph": "standard 15A duplex, GFCI, outlet with no ground wire"
+        },
+        {
+          "k": "problem",
+          "l": "What is wrong",
+          "ph": "dead, loose, buzzing, warm, cracked cover"
+        },
+        {
+          "k": "wiring",
+          "l": "Wiring you can see",
+          "ph": "two wires, three wires with bare copper, aluminum wires, not sure"
+        },
+        {
+          "k": "skill",
+          "l": "Your experience",
+          "ph": "I have a multimeter, no electrical experience"
+        }
+      ],
+      "prompt": "Act as a licensed electrician coaching a homeowner through a basic outlet replacement. Be direct about safety.\n\nOutlet type: {outlet}\nWhat is wrong: {problem}\nWiring I can see: {wiring}\nMy experience: {skill}\n\nGive me:\n1. A check of whether this job suits a DIY attempt, based on the outlet type, the problem, and the wiring I describe. If anything suggests aluminum wiring, scorching, a missing ground, a shared circuit problem, or a bad panel, say so clearly and tell me to call a licensed electrician.\n2. The tools and the tester I need, and how to confirm the circuit is dead before I touch any wire.\n3. A step-by-step replacement sequence: breaker shutoff, removing the cover and device, wire identification by color and terminal, connecting the new outlet, and securing it in the box.\n4. A final safety check before power is restored, including how to test the new outlet with a plug-in tester.\n5. The conditions that mean I should stop partway through and call a licensed electrician.\n\nNever tell me to work on live wires. Ask me up to 3 questions first if something important is missing. Do not invent code rules, prices, or wire ratings. Tell me where to check them, such as the outlet's rating label, the National Electrical Code edition my area uses, or my local permit office."
+    },
+    {
+      "key": "basement",
+      "label": "Track down basement moisture",
+      "fields": [
+        {
+          "k": "symptom",
+          "l": "What you see",
+          "ph": "damp floor after rain, musty smell, condensation on walls"
+        },
+        {
+          "k": "basement",
+          "l": "Basement type",
+          "ph": "finished, unfinished concrete, stone walls"
+        },
+        {
+          "k": "when",
+          "l": "When it happens",
+          "ph": "after heavy rain, all summer, winter only"
+        },
+        {
+          "k": "outside",
+          "l": "Outside drainage",
+          "ph": "gutters dump near the foundation, ground slopes toward house, not sure"
+        }
+      ],
+      "prompt": "Act as a building inspector who specializes in basements. Help me find the most likely source of moisture in my basement and plan the fix.\n\nWhat I see: {symptom}\nBasement type: {basement}\nWhen it happens: {when}\nOutside drainage: {outside}\n\nGive me:\n1. A ranked list of the most likely moisture sources for these symptoms, from the cheapest and easiest to check to the most costly, with why each one fits.\n2. A two-week observation log to fill in: rainfall, where water appears, humidity readings, and the time of day, so I can confirm the source before spending money.\n3. Simple checks I can do myself, such as a plastic sheet test on the slab, outside grading checks, and gutter flow checks, with what each result means.\n4. Fixes matched to each likely cause, marked as DIY or call a pro, and the signs that mean the problem is structural.\n5. Questions to ask a waterproofing contractor before hiring, and what a written quote should include.\n\nAsk me up to 3 questions first if something important is missing. Do not invent prices, humidity targets, or local rules. Tell me where to check them, such as my local building department, a licensed contractor, or my area's guidance on basement moisture and radon testing."
+    }
+  ]
+}
