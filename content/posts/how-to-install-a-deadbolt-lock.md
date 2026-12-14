@@ -1,8 +1,8 @@
 ---
-title: "Install a Deadbolt Lock in 30 Minutes or Less"
+title: "How to Install a Deadbolt Lock Step by Step for Beginners"
 date: 2026-05-20T21:42:56.098210+00:00
 draft: false
-description: "Learn how to install a deadbolt step by step with this beginner-friendly guide. Includes tools list, drilling tips, strike plate installation, and a helpful"
+description: "Deadbolt installation is a DIY job that takes about one to two hours. Learn the tools, drilling steps, strike plate setup and testing for a secure door."
 image: "/img/heroes/30996086.jpg"
 categories: ["Doors & Windows"]
 slug: "how-to-install-a-deadbolt-lock"
@@ -18,11 +18,11 @@ author: "Kim Reeves"
 author_slug: "kim-reeves"
 author_title: "Interior Projects"
 author_bio: "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-07-08
+lastmod: 2026-12-14T16:00:00Z
 ---
-Your front door feels a little less secure than it used to. Time to upgrade that old lock. Installing a deadbolt is one of the smartest home security improvements you can make, and learning **how to install a deadbolt** yourself can save you money while giving you real peace of mind. The good news: this is a manageable DIY project, even if you're not especially handy around the house.
+**Deadbolt installation is a manageable DIY project for most standard doors, and it typically takes about one to two hours.** The job comes down to drilling a main bore and an edge bore, chiseling a recess for the faceplate, fitting the lock, and mounting a strike plate on the door frame. A paper template in most kits handles the measuring, though results depend on the door and your comfort with a drill.
 
-Most deadbolt installations take about one to two hours from start to finish. With the right tools, a little patience, and this step-by-step guide, you'll have a sturdy new lock on your door before dinner.
+The rest of this guide lists the tools and materials, explains how to choose an ANSI Grade 1 or Grade 2 lock, and walks through each step from marking the door to testing the bolt. It also covers wearing safety glasses and gloves, and why long screws in the strike plate matter.
 
 ## Why Installing a Deadbolt Is Worth It
 

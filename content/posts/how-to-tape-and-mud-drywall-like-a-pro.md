@@ -1,9 +1,9 @@
 ---
-title: "How to tape and mud drywall like a pro"
+title: "How to Mud Drywall and Tape Seams Step by Step"
 date: 2026-05-28T11:09:31.036669+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Learn how to tape and mud drywall like a pro with this complete step-by-step guide. Covers tools, tape types, coat-by-coat instructions, sanding, and FAQs fo"
+description: "Mud drywall by embedding tape in a thin first coat, then adding wider second and finish coats, drying fully between each, and sanding before primer."
 image: "/img/heroes/36035072.jpg"
 categories: ["Drywall & Walls"]
 slug: "how-to-tape-and-mud-drywall-like-a-pro"
@@ -21,9 +21,9 @@ author_title: "Interior Projects"
 author_bio: "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
 
 ---
-You've patched a hole, installed new drywall, or finished a renovation, and now you're staring at bare seams, screw dimples, and rough edges. Learning **how to tape and mud drywall** is one of the most rewarding skills you can pick up as a DIY person. With the right tools, patience, and the steps in this article, you'll get results that look professional without paying a contractor.
+**To mud drywall, embed tape in a thin first coat of joint compound over each seam, then add two wider coats, letting each dry fully before the next.** The first coat is about 1/8 inch thick and goes on with a 6-inch knife. Drying typically takes 24 hours, depending on humidity and temperature. Each later coat is wider and thinner, feathered out past the tape with a 10- to 12-inch knife.
 
-This process is forgiving. Beginners routinely nail it by taking their time between coats and not rushing the drying. Let's walk through everything.
+The rest of this article lists the tools and materials, then walks through prepping the panels, the first, second and finish coats, and sanding and priming. It also covers dust safety, including wearing an N95 mask while sanding.
 
 ## What Is Taping and Mudding, and Why Does It Matter?
 

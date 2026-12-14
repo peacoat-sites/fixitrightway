@@ -1,9 +1,9 @@
 ---
-title: "Caulking Baseboard Gaps: A Step-by-Step Repair Guide"
+title: "How to Seal Baseboard Gaps With Caulk and Backer Rod"
 date: 2026-07-14T08:54:25.797492+00:00
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 draft: false
-description: "Learn how to fill gaps between baseboards and walls with caulk. We cover material selection, application techniques, and finishing for seamless results."
+description: "Seal baseboard gaps with paintable caulk at the wall and corners, flexible sealant at the floor, and backer rod for wide gaps. Steps, products and mistakes."
 image: "/img/heroes/8583904.jpg"
 categories: ["Trim & Molding"]
 tags: ["caulking", "trim and molding"]
@@ -26,11 +26,9 @@ faqs:
     a: "The three most common reasons: you painted too soon, the gap was too wide without backer rod, or you used the wrong product (painter's putty or a rigid caulk in a high-movement area). Check all three before redoing the job."
 ---
 
-Most people who plan to caulk baseboards are thinking about it all wrong. They treat it like a finishing touch when it's actually a functional repair, one that determines whether your paint holds, whether drafts sneak through, and whether your trim looks professionally installed or like someone hoped nobody would look too close.
+**Seal baseboard gaps with paintable caulk, but the right product depends on where the gap is.** Paintable caulk such as DAP Alex Plus suits the gap between trim and wall and the inside corners. At the floor, a flexible paintable sealant is safer, because hardwood or tile may need room to move. Gaps wider than about a quarter inch need backer rod first. The job takes roughly forty minutes for an average room and costs under $15 in materials.
 
-Caulking is easy to treat as an afterthought: slap some caulk on it and move on. That shortcut is a common reason paint cracks along the trim line within months. Most of those failures trace back to rushing the caulk step, using the wrong product, or skipping it entirely on gaps that were just a little too wide. If paint is already cracking along your trim, check those three things first.
-
-Here's the payoff for doing it right: caulking baseboard gaps takes roughly forty minutes for an average room and costs under $15 in materials. Done wrong, you're repainting within a year.
+The rest of the article explains why gaps form, compares caulks and sealants, and walks through prep, application and drying time. It also covers common mistakes, such as using silicone on painted trim or skipping backer rod on wide gaps.
 
 ## Why Gaps Form (And Why It Matters Which Kind You Have)
 

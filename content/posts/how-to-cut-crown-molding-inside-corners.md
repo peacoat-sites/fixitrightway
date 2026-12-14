@@ -1,8 +1,8 @@
 ---
-title: "Master Inside Corner Crown Molding Cuts"
+title: "How to Cut Crown Moulding Inside Corners Step by Step"
 date: 2026-06-28T09:47:35.388016+00:00
 draft: false
-description: "Learn how to cut crown molding inside corners perfectly using a miter saw or coping method with step-by-step instructions for a flawless finish."
+description: "Cope the second piece to cut inside corner moulding: 45-degree miter, then trace the profile with a coping saw. Compound miters need a measured angle."
 image: "/img/heroes/3615726.jpg"
 categories: ["Trim & Molding"]
 tags: ["trim and molding", "carpentry"]
@@ -23,14 +23,12 @@ faqs:
    a: "Spring angle is the angle at which the crown tilts between the wall and ceiling. Most standard crown is 38 degrees; some is 45 degrees. It affects every miter and bevel angle you'll cut. If you set up your saw for a 38-degree spring profile and your molding is actually 45 degrees, none of your angles will be right."
  - q: "Can I cope polyurethane or MDF crown molding the same way as wood?"
    a: "MDF copes very well, often better than wood because it doesn't have grain to fight. Polyurethane foam crown is trickier: it's soft enough that a coping saw will tear it. For urethane crown, a fine-tooth handsaw works better for the cope cut, followed by careful cleanup with a utility knife and sandpaper."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-14T16:00:00Z
 ---
 
-Most people assume the coped joint is some ancient dark art that only finish carpenters can pull off. Beginners can often pick it up in a single afternoon. The compound miter cut, though? That one trips up experienced DIYers every single time, and there's a specific reason why.
+**Cut an inside corner in crown molding by coping: run the first piece square into the corner, then miter the second piece at 45 degrees and follow the profile with a coping saw.** Coping stays tight when walls are out of square and when the wood moves with the seasons. A compound miter can work too, but only if the corner angle is measured first rather than assumed to be 90 degrees.
 
-Let's talk about crown molding inside corners, because this is where most crown molding projects go sideways. You get 80% of the room done, everything looks sharp, and then you hit an inside corner and suddenly the whole thing looks like it was installed by someone in a hurry. Gaps, open joints, molding that cups away from the wall. It's demoralizing, and it's almost always a technique problem, not a skill problem.
-
-There are two ways to cut an inside corner in crown molding: the coped joint and the compound miter. Each has its place. I'll tell you exactly when to use which, and I'll walk you through both.
+The sections below explain why inside corners are difficult, how spring angle affects every cut, the coping steps, when a compound miter makes sense, and how to set up the saw.
 
 ## Why Inside Corners Are the Hardest Part
 

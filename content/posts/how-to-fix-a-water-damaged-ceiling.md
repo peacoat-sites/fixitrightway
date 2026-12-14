@@ -1,8 +1,8 @@
 ---
-title: "Water Damaged Ceiling? Here's How to Fix It"
+title: "Water Damaged Ceiling Repair: How to Fix It Step by Step"
 date: 2026-05-24T14:05:46.590722+00:00
 draft: false
-description: "Ceiling water damage repair in five steps: fix the leak, cut out wet drywall, install a patch, then tape, mud, sand, prime and paint to match."
+description: "Water damaged ceiling repair depends on the damage: stained but hard drywall needs primer and paint, soft or crumbling drywall must be cut out and patched."
 image: "/img/heroes/10252682.jpg"
 categories: ["Drywall & Walls"]
 slug: "how-to-fix-a-water-damaged-ceiling"
@@ -18,9 +18,11 @@ author: "Steve Adams"
 author_slug: "steve-adams"
 author_title: "Home Maintenance"
 author_bio: "Steve Adams is the byline used at Fix It Right Way for articles on seasonal home maintenance and inspection checklists. It is a pen name, not a home inspector; how articles are researched and checked is explained in our editorial standards."
-lastmod: 2026-07-08
+lastmod: 2026-12-14T16:00:00Z
 ---
-You're staring up at a brownish stain spreading across your ceiling, or maybe paint's bubbling up, or worse, there's a [soft, sagging spot](/how-to-fix-a-sagging-ceiling/) that tells you water's been sitting there way too long. Water damaged ceilings are one of those home repairs that feels like a disaster until you actually start fixing it. The thing is, it's totally DIY-friendly if you follow the steps and don't cut corners. This guide walks you through the whole process, from figuring out how bad it really is to painting the final coat.
+**Water damaged ceiling repair depends on how far the moisture has gone:** a hard surface with only a stain may need just cleaning, primer and paint, while drywall that feels soft, crumbles or flexes has to be cut out and patched. Either way, the leak must be fixed first and the area allowed to dry, usually 24 to 48 hours, or the repair will fail within weeks. Black, green or fuzzy mold needs handling before any repair, and soft or rotted joists call for a contractor.
+
+The rest of the article covers assessing the damage, the tools and materials needed, removing the damaged drywall, installing a patch, taping, mudding and sanding, and priming and painting to match the existing ceiling.
 
 ## Understanding the Extent of the Damage
 
