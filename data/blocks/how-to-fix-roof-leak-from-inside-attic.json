@@ -1,0 +1,80 @@
+{
+ "steps": {
+  "title": "Replace a damaged shingle",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Confirm and mark the leak",
+   "Lift the damaged shingle tabs",
+   "Pry out the damaged shingle",
+   "Slide in and nail the replacement",
+   "Seal nail heads with cement",
+   "Check tabs and course alignment"
+  ],
+  "watch": {
+   "2": "A wet shingle will slide right out from under your boot.",
+   "4": "Don't reuse old roofing nails if they're corroded. Use galvanized roofing nails, not ordinary wood nails."
+  }
+ },
+ "ranges": {
+  "title": "Professional fees run well above typical DIY material costs",
+  "cols": [
+   2
+  ]
+ },
+ "decide": {
+  "title": "Is a DIY patch enough?",
+  "intro": "Answer two quick checks from the attic and the roof.",
+  "start": "leak_count",
+  "nodes": {
+   "leak_count": {
+    "q": "How many places is water coming in?",
+    "hint": "",
+    "options": [
+     {
+      "label": "One spot",
+      "next": "decking_check"
+     },
+     {
+      "label": "Several places or slopes",
+      "next": "multi_spot"
+     }
+    ]
+   },
+   "decking_check": {
+    "q": "Is the decking under the leak solid?",
+    "hint": "Press on it from the attic side.",
+    "options": [
+     {
+      "label": "Yes, it is solid",
+      "next": "patch_ok"
+     },
+     {
+      "label": "No, it is soft, black, or sagging",
+      "next": "decking_pro"
+     }
+    ]
+   },
+   "patch_ok": {
+    "tone": "ok",
+    "tag": "Weekend job",
+    "title": "A DIY patch may be enough",
+    "text": "If the leak is one spot, the decking is solid, and only the shingles are damaged, a homeowner with basic tools can usually handle it.",
+    "cost": ""
+   },
+   "multi_spot": {
+    "tone": "stop",
+    "tag": "Call a pro",
+    "title": "Get a professional",
+    "text": "If water is coming in at several places along the same slope, you're past a patch and into a bigger job that needs a pro.",
+    "cost": ""
+   },
+   "decking_pro": {
+    "tone": "stop",
+    "tag": "Call a pro",
+    "title": "Bring in a roofer",
+    "text": "If the decking is soft, black, or sagging, you're past a patch and into a bigger job that needs a pro.",
+    "cost": ""
+   }
+  }
+ }
+}
