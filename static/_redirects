@@ -168,3 +168,6 @@
 /tags/what / 301
 /tags/working/ / 301
 /tags/working / 301
+# 2026-12-16: old URLs still requested (GA4 404 report)
+/how-to-repair-cracks-in-a-concrete-driveway-yourself/ /how-to-seal-a-concrete-driveway-diy/ 301
+/how-to-repair-cracks-in-a-concrete-driveway-yourself /how-to-seal-a-concrete-driveway-diy/ 301
