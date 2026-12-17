@@ -1,0 +1,104 @@
+{
+ "steps": {
+  "title": "Replace a standard outlet",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "6": "The most common errors are reversed hot and neutral (the tester will often flag this), loose terminal screws (causing arcing over time), and a missing ground connection on a metal box",
+   "8": "For GFCIs, the most frequent problem is installing one on an ungrounded circuit without labeling it correctly, which means the device will trip but won't protect you the way it's supposed to."
+  }
+ },
+ "ranges": {
+  "title": "Pro work costs far more than DIY parts",
+  "cols": [
+   1,
+   2
+  ]
+ },
+ "decide": {
+  "title": "Can you DIY this outlet?",
+  "intro": "Answer a few checks about the outlet to see whether DIY is reasonable.",
+  "start": "hot_check",
+  "nodes": {
+   "hot_check": {
+    "q": "Is the outlet warm, discolored, or smelling of burning?",
+    "hint": "Signs include warmth, a burning plastic smell, or brown or black discoloration around the slots or face.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "hot_outlet"
+     },
+     {
+      "label": "No",
+      "next": "wiring_type"
+     }
+    ]
+   },
+   "wiring_type": {
+    "q": "What kind of wiring is behind the outlet?",
+    "hint": "Aluminum wire is often marked AL on the cable sheath.",
+    "options": [
+     {
+      "label": "Aluminum or cloth-insulated",
+      "next": "wiring_pro"
+     },
+     {
+      "label": "Copper, modern wire",
+      "next": "ground_check"
+     }
+    ]
+   },
+   "ground_check": {
+    "q": "Can you confirm the circuit is grounded?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, it's grounded",
+      "next": "diy_ok"
+     },
+     {
+      "label": "No, or I'm not sure",
+      "next": "check_ground"
+     }
+    ]
+   },
+   "hot_outlet": {
+    "tone": "stop",
+    "tag": "Call an electrician",
+    "title": "Warm or discolored outlet",
+    "text": "That usually means a bad connection or arcing. Turn off the breaker, stop using the outlet, and call an electrician.",
+    "cost": ""
+   },
+   "wiring_pro": {
+    "tone": "stop",
+    "tag": "Call a pro",
+    "title": "Aluminum or cloth wiring",
+    "text": "Aluminum connections need specific devices and techniques, and cloth-insulated wiring usually means the whole run is due for updating.",
+    "cost": ""
+   },
+   "check_ground": {
+    "tone": "warn",
+    "tag": "Confirm ground first",
+    "title": "Unknown ground",
+    "text": "A two-prong outlet doesn't automatically mean no ground, but it's a question you need answered before you put a GFCI on it.",
+    "cost": ""
+   },
+   "diy_ok": {
+    "tone": "ok",
+    "tag": "Weekend job",
+    "title": "Worn grounded outlet",
+    "text": "DIY is reasonable. You're swapping a device on a circuit that already works, in a box that's already sound.",
+    "cost": "$2 to $5 in parts"
+   }
+  }
+ }
+}
