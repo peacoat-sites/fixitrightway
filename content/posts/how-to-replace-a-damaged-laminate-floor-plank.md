@@ -20,10 +20,10 @@ faqs:
     a: "With a good match, the repair is nearly invisible. With a plank that's even slightly off in color or texture, it will stand out, especially in raking light (late afternoon sun hitting the floor at a low angle). The better the match, the better the result, this is where it's worth spending time before you start cutting."
   - q: "Can I replace a laminate plank if the floor is glued to the subfloor?"
     a: "Technically yes, but it's a much harder job. Glue-down laminate requires cutting the plank out, then scraping the adhesive residue from the subfloor before you can set the replacement. It's doable, but if you're not comfortable with that level of subfloor work, getting a quote from a flooring contractor first is reasonable."
-author: "Steve Adams"
-author_slug: "steve-adams"
-author_title: "Home Maintenance"
-author_bio: "Steve Adams is the byline used at Fix It Right Way for articles on seasonal home maintenance and inspection checklists. It is a pen name, not a home inspector; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You probably noticed the damaged plank weeks ago and have been stepping around it ever since. Maybe it's a bubble from a slow leak under the dishwasher, or a crack from something heavy getting dropped, or just that one high-traffic spot near the back door that finally gave up. Whatever caused it, here's what most people don't realize: replacing a single laminate plank is genuinely doable on a weekend afternoon, and it doesn't require tearing up your whole floor.

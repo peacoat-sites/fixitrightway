@@ -14,10 +14,10 @@ faqs:
     a: "Yes, absolutely. In most cases, you won’t need to remove the door at all. Tightening hinge screws, adjusting the strike plate, and lubricating the latch can all be done with the door in place. Only in cases of severe swelling or frame damage might removal become necessary."
   - q: "How do I know if the door frame itself is warped or damaged?"
     a: "Use a long straightedge or level along the door frame to check for bowing or twisting. If the frame is visibly warped or the door gap is uneven from top to bottom, the frame may need repair or replacement. This is a less common issue but does occur in older homes with significant settling, at that point, consulting a carpenter is a smart move."
-author: "Maria Gonzalez"
-author_slug: "maria-gonzalez"
-author_title: "Plumbing"
-author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your door won't latch. It clicks but swings open. Or maybe it pops open on its own. Or you have to shoulder-shove it every single time. Whatever's happening, it's annoying, it's a security issue, and you're sick of it. The good news: this is one of the easiest household fixes. Most of the time you can solve it yourself in under an hour without calling anyone.

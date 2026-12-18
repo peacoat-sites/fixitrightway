@@ -20,10 +20,10 @@ faqs:
    a: "Not necessarily. A smell without slow draining is often a biofilm issue, which is a thin layer of bacteria and soap scum coating the inside of the drain pipe. Try pouring a cup of baking soda followed by a cup of white vinegar, letting it sit for 30 minutes, then flushing with hot water. If the smell is sulfur-like or sewage-like, check that your P-trap hasn't dried out (common in guest bathrooms that don't get used often). Running the water for a minute will refill it. Persistent sewage smell warrants a closer look."
  - q: "What's the right way to maintain drains so they don't clog in the first place?"
    a: "The most effective habits are the simplest ones. Use a mesh drain cover in the shower to catch hair before it enters the drain. Never pour grease down the kitchen sink. Run hot water for 30 seconds after doing dishes. Once a month, flush your drains with hot water for a couple of minutes. That's genuinely it. Most of the enzyme-based maintenance products you'll see marketed are not harmful, but they're also not necessary if you're following the basics."
-author: "Steve Adams"
-author_slug: "steve-adams"
-author_title: "Home Maintenance"
-author_bio: "Steve Adams is the byline used at Fix It Right Way for articles on seasonal home maintenance and inspection checklists. It is a pen name, not a home inspector; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're standing there watching water pool around your ankles in the shower, or staring at a kitchen sink that's draining so slowly you can still see yesterday's dishwater sitting in it. Maybe you've already poured half a bottle of Drano down there with mixed results. Chemical drain cleaners are often the least effective solution for a real clog, and they can actually damage older pipes, corrode metal P-traps, and create a hazardous situation if you then need to snake the drain manually. The good news is that most household drain clogs can be cleared with tools you already own or can buy for under $30, and once you know the method, you'll never go back to the chemical stuff.

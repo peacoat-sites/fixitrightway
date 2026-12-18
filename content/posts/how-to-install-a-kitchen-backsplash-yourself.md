@@ -15,10 +15,10 @@ faqs:
     a: "Subway tiles and sheet-mounted mosaic tiles are both excellent choices for first-timers. Subway tiles are flat, uniform, and widely available. Sheet-mounted mosaics come pre-spaced on a mesh backing, which dramatically speeds up placement and keeps grout lines perfectly consistent without individual spacers."
   - q: "Do I need to remove the old backsplash before installing a new one?"
     a: "Ideally, yes, especially if the existing tiles are loose, cracked, or uneven. Tiling over old tile can work if the surface is completely solid and flat, but it does add thickness, which may affect how your outlets sit flush with the wall. If you are unsure, removing the old tile gives you the cleanest possible result."
-author: "Maria Gonzalez"
-author_slug: "maria-gonzalez"
-author_title: "Plumbing"
-author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your kitchen backsplash is cracked, stained, or stuck in 1987. Every time you cook, you stare at it. Installing a kitchen backsplash yourself is one of the most rewarding DIY projects you can tackle on a weekend, and it transforms your entire kitchen without the $15,000 full-renovation price tag.

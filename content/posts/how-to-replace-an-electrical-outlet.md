@@ -19,10 +19,10 @@ faqs:
    a: "The outlet box is either too deep for the wall thickness or the mounting tabs aren't catching properly. Outlet shims (thin plastic spacers, a few dollars at the hardware store) slip over the mounting screws and fill the gap. Stack them until the outlet sits flush. This isn't a code issue, it's a cosmetic and mechanical one, but a loose outlet that rocks back and forth can eventually loosen wire connections, so fix it."
  - q: "How long does this job actually take?"
    a: "For a straightforward swap in a modern home: 15 to 20 minutes including turning off the breaker and testing. If you're replacing multiple outlets in a room, figure 10 to 15 minutes each once you're in a rhythm. If you encounter aluminum wiring, no ground wire, or a crowded box with more than three cables, double that and consider whether to call in help."
-author: "Steve Adams"
-author_slug: "steve-adams"
-author_title: "Home Maintenance"
-author_bio: "Steve Adams is the byline used at Fix It Right Way for articles on seasonal home maintenance and inspection checklists. It is a pen name, not a home inspector; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most homeowners who get zapped replacing an outlet don't get zapped by the outlet. They get zapped because they turned off the wrong breaker, assumed the power was dead, and grabbed a wire. That single mistake sends a few thousand people to the ER every year. The good news: replacing an outlet is legitimately a beginner DIY job. The bad news: the margin for error is exactly zero, and most online tutorials skip straight to the screws without covering the part that actually matters.

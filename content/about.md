@@ -11,15 +11,9 @@ layout: "about-page"
 
 Fix It Right Way explains home repairs and maintenance for homeowners: what a job involves, what it costs, and when it makes sense to do it yourself.
 
-## Who writes here
+## Who writes here
 
-Articles are published under pen names, each covering one part of the site:
-
-- **[Dana Morrison](/dana-morrison/)**: home repair and renovation, and which jobs to do yourself versus hire out
-- **[Kim Reeves](/kim-reeves/)**: interior finish work: painting, trim, tile and drywall
-- **[Maria Gonzalez](/maria-gonzalez/)**: residential plumbing repairs and fixtures
-- **[Paul Zhang](/paul-zhang/)**: home electrical basics and safety, including which jobs need a licensed electrician or a permit
-- **[Steve Adams](/steve-adams/)**: seasonal home maintenance and inspection checklists
+Every article is published under one byline, the Fix It Right Way Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 
 ## How we work
 

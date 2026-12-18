@@ -6,10 +6,10 @@ description: "Locate and repair roof leaks from inside your attic with these pra
 image: ""
 categories: ["Drywall & Walls"]
 tags: ["water damage", "sealing", "wall repair"]
-author: "Paul Zhang"
-author_slug: "paul-zhang"
-author_title: "Electrical"
-author_bio: "Paul Zhang is the byline used at Fix It Right Way for articles on home electrical basics and safety, including which jobs need a licensed electrician or a permit. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-to-fix-roof-leak-from-inside-attic"
 affiliate_disclosure: true
 faqs:

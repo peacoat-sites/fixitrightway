@@ -19,10 +19,10 @@ faqs:
     a: "A 4-inch foam roller works well for patches under about 12 inches. For larger areas, use a standard 9-inch roller with the same nap as the original wall. Wooster and Purdy both make reliable small rollers in the $4 to $8 range. Avoid the cheapest foam rollers since they tend to leave bubbles."
   - q: "Should I prime before touching up paint?"
     a: "If you're covering raw joint compound or fresh drywall repair, yes, always prime first. On an intact painted surface that just needs color matched, priming isn't necessary and can actually make the sheen mismatch worse. The exception is if the damaged area has any staining from water, smoke, or marker, in which case a shellac-based primer like Zinsser BIN before your top coat is worth it."
-author: "Maria Gonzalez"
-author_slug: "maria-gonzalez"
-author_title: "Plumbing"
-author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most touch-up paint jobs look worse than the original damage. The usual advice, "just dab it on and feather the edges," produces ghostly patches and mismatched sheen on practically every wall it gets tried on. The problem isn't technique, at least not entirely. The problem is that most people don't know what they're actually fighting against.

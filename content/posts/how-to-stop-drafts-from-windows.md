@@ -14,10 +14,10 @@ faqs:
     a: "Yes, window insulation film is completely safe and designed to be temporary. It attaches using double-sided tape and peels away cleanly when the warmer weather arrives. Most kits leave no sticky residue and won’t damage painted frames when removed carefully."
   - q: "When should I call a professional instead of fixing drafts myself?"
     a: "If your window frame is visibly warped, rotted, or cracked, or if the glass pane itself is broken or fogged between double panes, it’s time to call a window professional. These issues go beyond simple sealing and may require frame repair or full window replacement to solve properly."
-author: "Dana Morrison"
-author_slug: "dana-morrison"
-author_title: "Home Repair"
-author_bio: "Dana Morrison is the byline used at Fix It Right Way for articles on home repair and renovation, and which jobs to do yourself versus hire out. It is a pen name, not a licensed contractor; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your windows feel like open holes in the wall every winter. Cold air seeps in. Your heating bills climb. You crank the thermostat higher and higher, but you just can't get comfortable.

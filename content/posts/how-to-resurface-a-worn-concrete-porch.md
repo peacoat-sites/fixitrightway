@@ -6,10 +6,10 @@ description: "Learn how to resurface your damaged concrete porch with practical 
 image: "/img/heroes/9990203.jpg"
 categories: ["Masonry & Concrete"]
 tags: ["concrete", "repair costs"]
-author: "Kim Reeves"
-author_slug: "kim-reeves"
-author_title: "Interior Projects"
-author_bio: "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-to-resurface-a-worn-concrete-porch"
 affiliate_disclosure: true
 faqs:

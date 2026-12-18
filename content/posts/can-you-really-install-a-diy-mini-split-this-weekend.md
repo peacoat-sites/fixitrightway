@@ -7,10 +7,10 @@ description: "Thinking about installing a mini-split yourself this weekend? Disc
 image: "/img/heroes/8478354.jpg"
 categories: ["trending"]
 tags: ["hvac", "project planning"]
-author: "Steve Adams"
-author_slug: "steve-adams"
-author_title: "Home Maintenance"
-author_bio: "Steve Adams is the byline used at Fix It Right Way for articles on seasonal home maintenance and inspection checklists. It is a pen name, not a home inspector; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "can-you-really-install-a-diy-mini-split-this-weekend"
 affiliate_disclosure: true
 lastmod: 2026-11-24T12:00:00Z

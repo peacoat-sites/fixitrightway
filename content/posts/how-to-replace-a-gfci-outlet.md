@@ -14,10 +14,10 @@ faqs:
     a: "A new GFCI outlet that trips repeatedly may indicate moisture in the electrical box, a wiring problem upstream on the circuit, or a faulty appliance plugged into the outlet or a downstream outlet. Try unplugging everything on the circuit and resetting. If the outlet still trips with nothing plugged in, there may be a wiring issue that requires an electrician to diagnose."
   - q: "Can one GFCI outlet protect multiple regular outlets?"
     a: "Yes, this is exactly what the LOAD terminals are designed for. When additional outlets are wired through the LOAD terminals of a GFCI outlet, those downstream outlets also receive GFCI protection. This is why you sometimes see regular-looking outlets in a bathroom labeled “GFCI Protected”, they’re being protected by a GFCI outlet elsewhere on the same circuit."
-author: "Dana Morrison"
-author_slug: "dana-morrison"
-author_title: "Home Repair"
-author_bio: "Dana Morrison is the byline used at Fix It Right Way for articles on home repair and renovation, and which jobs to do yourself versus hire out. It is a pen name, not a licensed contractor; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your GFCI outlet keeps tripping, won't reset, or simply stopped working. It's frustrating. The good news is that replacing one is genuinely doable for most homeowners, and you can have it working in about 30 minutes.

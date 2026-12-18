@@ -20,10 +20,10 @@ faqs:
    a: "Usually a hinge problem, specifically the top hinge. Check whether the top hinge screws are loose or stripped. Also check if the top hinge is set too deep in its mortise (which pulls the top of the door toward the jamb) or if the bottom hinge is sticking proud (which tilts the door and causes the same effect). Fix the hinge before reaching for any cutting tool."
  - q: "Will a door plane fix permanent warping?"
    a: "No. If a door has developed a significant warp or bow, no amount of planing will make it hang true again. You can sometimes compensate for a slight bow by adjusting the strike plate and hinge positions, but a badly warped door needs to be replaced. Solid-core doors warp less than hollow-core, which is one reason they're worth the extra cost in high-humidity rooms like bathrooms."
-author: "Steve Adams"
-author_slug: "steve-adams"
-author_title: "Home Maintenance"
-author_bio: "Steve Adams is the byline used at Fix It Right Way for articles on seasonal home maintenance and inspection checklists. It is a pen name, not a home inspector; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A sticking door is one of those problems that starts as a minor annoyance and somehow becomes the thing that breaks you. You shove it open with your shoulder every morning for six months, and then one day a houseguest uses that bathroom and you want to disappear into the floor. I've fixed hundreds of these, and the good news is that 90% of them cost nothing but an afternoon.

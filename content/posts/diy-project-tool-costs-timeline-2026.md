@@ -2,9 +2,9 @@
 title: "DIY Project Tool Costs & Timeline Estimates (2026)"
 image: "/img/heroes/5973976.jpg"
 description: "Home improvement tool costs and project timelines. Bathroom renovation 800 budget, 14 days. Deck repair 600, 5 days. Real cost data from HomeDepot + Lowe's."
-author: "Dana Morrison"
-author_slug: "dana-morrison"
-author_title: "Home Repair"
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 date: 2026-06-28
 featured_depth: true
 categories: ["trending"]
@@ -19,7 +19,7 @@ faqs:
  - q: "Are these costs complete?"
    a: "These include materials and tools. Not included: disposal/hauling, permits, rental of heavy equipment, inspection fees. Budget +20% for contingencies."
 lastmod: 2026-07-09
-author_bio: "Dana Morrison is the byline used at Fix It Right Way for articles on home repair and renovation, and which jobs to do yourself versus hire out. It is a pen name, not a licensed contractor; how articles are researched and checked is explained in our editorial standards."
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 ---
 
 Most DIY projects fail because people underestimate either **tool costs** or **timeline**.

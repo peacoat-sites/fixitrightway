@@ -14,10 +14,10 @@ faqs:
     a: "No problem, you simply drill the holes yourself using the hole saw sizes described above. Most solid wood and hollow-core doors can be drilled without any issues. If you have a steel or fiberglass door, use a hole saw specifically designed for those materials, which you can find at any hardware store."
   - q: "How do I know if my new deadbolt is installed correctly?"
     a: "A correctly installed deadbolt will operate smoothly with no stiffness or grinding, the bolt will fully extend and retract, and the door will close and lock without any forcing. The faceplate and strike plate should both sit flush with the wood surface. If anything feels off, revisit the alignment of the strike plate first, that’s the most common culprit."
-author: "Kim Reeves"
-author_slug: "kim-reeves"
-author_title: "Interior Projects"
-author_bio: "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Deadbolt installation is a manageable DIY project for most standard doors, and it typically takes about one to two hours.** The job comes down to drilling a main bore and an edge bore, chiseling a recess for the faceplate, fitting the lock, and mounting a strike plate on the door frame. A paper template in most kits handles the measuring, though results depend on the door and your comfort with a drill.

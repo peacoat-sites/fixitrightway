@@ -15,10 +15,10 @@ faqs:
     a: "It is best to avoid metal razor blades on fiberglass or acrylic tub surfaces, as they can leave scratches that are difficult to repair. Instead, use a plastic caulk removal tool or a nylon scraper, which are gentle enough for these surfaces. For porcelain or ceramic tile, a metal blade is generally safe when used at a low angle with light pressure."
   - q: "What is the best way to remove silicone caulk compared to latex caulk?"
     a: "Silicone caulk is significantly more flexible and resistant to standard caulk removers, so it typically requires a dedicated silicone remover product and a longer soaking time. Latex caulk is softer and easier to remove, often responding well to white vinegar or standard caulk remover after an hour or two. Both types benefit from the scoring step before you attempt to peel them away."
-author: "Steve Adams"
-author_slug: "steve-adams"
-author_title: "Home Maintenance"
-author_bio: "Steve Adams is the byline used at Fix It Right Way for articles on seasonal home maintenance and inspection checklists. It is a pen name, not a home inspector; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 That dark, cracked strip along your bathtub or kitchen sink has probably been bothering you for months. Old caulk that's turned black, peeled away, or grown mold is more than ugly, it lets moisture seep into walls and cause real damage. Learning **how to remove old caulk** cleanly is one of the most satisfying home maintenance tasks you can tackle. The best part? You don't need to be a handyman to do it right.

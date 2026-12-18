@@ -19,10 +19,10 @@ faqs:
    a: "Yes, in occupied spaces. The International Building Code requires spray polyurethane foam to be covered with a 15-minute thermal barrier, which standard 1/2-inch drywall satisfies. This is both a fire safety requirement and a practical one since UV light degrades uncovered foam over time. In crawl spaces and unoccupied attics, requirements vary by jurisdiction, so check with your local building department."
  - q: "Which insulation is better for soundproofing?"
    a: "Neither is primarily a soundproofing product, but if that's a secondary goal, open-cell spray foam outperforms fiberglass at reducing airborne sound transmission, and it significantly beats closed-cell. For a wall you genuinely want to quiet down, dense-pack cellulose (a whole other conversation) is often the best DIY option. Fiberglass helps some; closed-cell spray foam barely at all."
-author: "Maria Gonzalez"
-author_slug: "maria-gonzalez"
-author_title: "Plumbing"
-author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You're standing in your attic right now, or staring at an open wall cavity. Maybe you got a contractor quote that made you wince. Maybe you're just tired of high utility bills. Either way, I'm going to give you the version that actually works.

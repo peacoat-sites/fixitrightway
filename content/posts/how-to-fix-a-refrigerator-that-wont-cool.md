@@ -15,10 +15,10 @@ faqs:
     a: "After making a repair or adjustment, give your refrigerator at least 4 to 8 hours to return to proper cooling temperature. Large appliances take time to stabilize, especially after being unplugged or manually defrosted. Use a thermometer to confirm the temperature has reached 35°F to 38°F before reloading it with food."
   - q: "Is it worth repairing an older refrigerator that won’t cool?"
     a: "As a general rule, if the repair cost is more than 50 percent of the price of a new refrigerator and the appliance is over 10 years old, replacement is often the better investment. Minor fixes like cleaning coils or replacing a door gasket are almost always worth doing regardless of age. A trusted appliance technician can help you weigh the options honestly."
-author: "Kim Reeves"
-author_slug: "kim-reeves"
-author_title: "Interior Projects"
-author_bio: "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
 ---
 Your refrigerator isn't keeping food cold. That moment when you open the door and realize everything inside is warming up? It's a specific kind of panic. The good news: most cooling problems are fixable without calling a repair technician at $150 an hour.

@@ -14,10 +14,10 @@ faqs:
     a: "Yes, in many cases. If the drywall is still firm and undamaged but has simply pulled away from the joists, you can refasten it with drywall screws and cover the repairs with joint compound. However, if the panel is water-damaged, soft, or crumbling, replacement is the only safe option."
   - q: "How do I prevent my ceiling from sagging again after repair?"
     a: "The best prevention is addressing the root cause, fix any roof leaks, plumbing issues, or ventilation problems that allow moisture to reach your ceiling. Use the correct drywall thickness (5/8 inch in bathrooms and humid spaces) and fasten panels with screws rather than nails. Checking your attic annually for signs of moisture also helps you catch problems early before they become expensive repairs. A sagging ceiling can feel like a major problem, but with the right approach, it’s a very manageable DIY repair. Take your time to diagnose the cause, gather your materials, and work methodically t"
-author: "Maria Gonzalez"
-author_slug: "maria-gonzalez"
-author_title: "Plumbing"
-author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your ceiling is drooping, and you can't stop staring at it. That sagging section overhead, whether it's a small bulge near the bathroom or a wavy mess in the living room, gets worse the longer you ignore it. A ceiling that sags today can collapse tomorrow, so catching it early matters. The good news: most homeowners can fix this themselves with some basic tools and a weekend of work.

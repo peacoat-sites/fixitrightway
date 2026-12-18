@@ -15,10 +15,10 @@ faqs:
     a: "For most standard low-voltage systems in homes built after 1975, a confident DIYer can handle this project safely by following each step carefully. However, if you have a line-voltage system, a heat pump, or very old wiring you don’t recognize, calling a licensed HVAC technician is the wisest choice. There’s no shame in knowing when a job is better left to a professional, your safety is always worth it."
   - q: "Will a programmable thermostat work with my heat pump?"
     a: "Many programmable thermostats are compatible with heat pumps, but you need to purchase one specifically labeled as “heat pump compatible.” Heat pump systems use additional wiring terminals (like O/B) that standard thermostats don’t accommodate. Check the packaging carefully or use the compatibility checker on the thermostat manufacturer’s website before you buy."
-author: "Kim Reeves"
-author_slug: "kim-reeves"
-author_title: "Interior Projects"
-author_bio: "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your energy bills keep climbing, and your old thermostat just sits there running heat or air conditioning whether you're home or not. Installing a [programmable thermostat](https://www.amazon.com/s?k=programmable+thermostat&tag=contentportfo-20) is one of the smartest upgrades you can make, and honestly, it's easier than you'd expect. Most people finish this in under an hour with just a few basic tools.

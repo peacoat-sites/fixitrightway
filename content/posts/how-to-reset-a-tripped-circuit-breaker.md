@@ -7,10 +7,10 @@ description: "Learn how to safely reset a tripped circuit breaker yourself. Simp
 image: "/img/heroes/10065200.jpg"
 categories: ["Electrical"]
 tags: ["circuit breakers", "electrical"]
-author: "Maria Gonzalez"
-author_slug: "maria-gonzalez"
-author_title: "Plumbing"
-author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "how-to-reset-a-tripped-circuit-breaker"
 affiliate_disclosure: true
 faqs:

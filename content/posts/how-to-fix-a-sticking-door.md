@@ -20,10 +20,10 @@ faqs:
     a: "Painting helps by sealing the wood against moisture absorption. It won't fix an already-swollen door, but it's genuinely effective as prevention. The key is sealing all six faces of the door, including top and bottom edges that most people ignore. An unsealed bottom edge can absorb enough moisture to cause noticeable swelling on its own."
   - q: "How much does it cost to have a contractor fix a sticking door?"
     a: "A simple hinge adjustment or minor planing runs $75 to $150 for a service call with an experienced handyman. Full door removal, planing, rehanging, and refinishing can run $200 to $400 depending on your area. If the frame needs adjustment or the door needs replacement, add $300 to $800. Foundation issues are a separate budget line entirely."
-author: "Paul Zhang"
-author_slug: "paul-zhang"
-author_title: "Electrical"
-author_bio: "Paul Zhang is the byline used at Fix It Right Way for articles on home electrical basics and safety, including which jobs need a licensed electrician or a permit. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A door that sticks in summer and swings free in winter isn't broken. It's telling you something. Most homeowners sand it down, paint it, and then spend the next rainy season fighting it again because they fixed the symptom without understanding the cause. That cycle ends here.

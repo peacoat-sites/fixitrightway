@@ -19,10 +19,10 @@ faqs:
     a: "'Kitchen and bath' caulk is usually siliconized latex, not pure silicone. It's easier to apply and clean up (soap and water instead of mineral spirits), but it's less water-resistant over time and more prone to mold penetration. For a shower or tub surround, 100% silicone is worth the slightly harder application."
   - q: "Can I caulk over existing caulk if I remove the mold first?"
     a: "No. Even if the surface is clean, applying new caulk over old creates a bond to old silicone rather than to the substrate. That bond is weaker, traps moisture between layers, and typically fails within a year or two. Remove all the old caulk, clean the joint properly, and start fresh."
-author: "Paul Zhang"
-author_slug: "paul-zhang"
-author_title: "Electrical"
-author_bio: "Paul Zhang is the byline used at Fix It Right Way for articles on home electrical basics and safety, including which jobs need a licensed electrician or a permit. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Black mold on bathroom caulk is one of those problems where 90% of the advice online is either dangerously wrong or just sells you something. "Spray bleach on it and you're done" is the most common instruction, and it's also the one that guarantees you'll be back in the same spot six months from now.

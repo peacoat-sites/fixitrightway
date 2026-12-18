@@ -14,10 +14,10 @@ faqs:
     a: "If your tile saw is taking longer than usual to cut through tile, producing rough or chipped edges, or making a burning smell, it’s likely time for a new blade. A worn-out blade is not only slower, it’s also less safe. Most diamond blades last through 20 to 40 hours of cutting time, depending on the hardness of the material. Check the blade regularly for visible wear, cracks, or warping."
   - q: "Can I use a tile saw indoors?"
     a: "You can use a tile saw indoors, but it requires good preparation. The saw will splash water and create some noise, so lay down plastic sheeting to protect floors and connect to a GFCI outlet. Make sure the space is well-ventilated and that you have easy access to a drain or buckets for water management. Many people prefer to set up near an open garage door or on a covered patio for easier cleanup."
-author: "Kim Reeves"
-author_slug: "kim-reeves"
-author_title: "Interior Projects"
-author_bio: "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 
 ---
 You've got a beautiful tile project ahead of you, maybe a kitchen backsplash, a bathroom floor, or a new patio, but there's one problem: cutting tile without cracking it or turning your workspace into a dust cloud. Learning **how to use a [tile saw](https://www.amazon.com/s?k=wet+tile+saw&tag=contentportfo-20)** can feel intimidating at first, especially if you've never touched one before. But with decent guidance and a little patience, even a complete beginner can pull off clean, professional cuts consistently.

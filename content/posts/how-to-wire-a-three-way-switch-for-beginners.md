@@ -20,10 +20,10 @@ faqs:
     a: "That flickering is almost always a loose connection at the common terminal. Turn the power off, pull the switch out, and check that the wire seated fully under the screw. With push-in terminals this can also mean the wire didn't fully seat. Strip a fresh 3/4 inch of insulation and reconnect it."
   - q: "Can I add a dimmer to a three-way switch setup?"
     a: "Yes, but you need a dimmer specifically rated for three-way use, like the Lutron Diva DVCL-153P (~$30). You can replace one or both switches with compatible three-way dimmers, but both dimmers must be from the same compatible line. Mixing brands usually doesn't work. Also check your bulbs: three-way dimmers require dimmable LED or incandescent bulbs and won't play nicely with non-dimmable LEDs."
-author: "Paul Zhang"
-author_slug: "paul-zhang"
-author_title: "Electrical"
-author_bio: "Paul Zhang is the byline used at Fix It Right Way for articles on home electrical basics and safety, including which jobs need a licensed electrician or a permit. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Three-way switches broke my brain the first time I encountered them. I'd been doing basic electrical work for a couple of years, felt reasonably confident, and then stared at a box with two black wires, a red wire, and a ground, completely baffled about why my hallway light kept staying on no matter which switch I flipped. That was 1998. I've wired probably a few hundred three-way circuits since then, and I still think the instructions that come with most switches are genuinely terrible.

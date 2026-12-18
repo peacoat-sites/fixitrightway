@@ -20,10 +20,10 @@ faqs:
    a: "For normal interior doors in a house with average humidity, lubricating the hinges every 5 to 10 years is plenty if you use lithium grease. High-use doors (front door, bathroom doors, busy kitchen doors) might benefit from attention every 3 to 5 years. If you're using petroleum jelly or a thinner oil, plan on reapplying more frequently."
  - q: "Is it worth replacing old hinges or should I just keep lubricating them?"
    a: "Replacement makes sense when the barrel is visibly worn and the pin has noticeable play in it, when the hinge is bent or the screw holes are badly stripped, or when the hinge is just plain ugly and you want to update the hardware anyway. A standard interior door hinge costs $4 to $12. Replacing a hinge is a 20-minute job with a screwdriver. If you've lubricated the same hinge three times in two years and it keeps squeaking, replacement is the smarter move."
-author: "Maria Gonzalez"
-author_slug: "maria-gonzalez"
-author_title: "Plumbing"
-author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people grab a can of WD-40, spray the hinges, and call it done. The squeak comes back in two weeks. WD-40 is one of the worst things you can use on a squeaky door hinge. It's a solvent and water displacer, not a lubricant. It cleans out the existing grease, gives you a brief quiet period, and then leaves metal grinding on metal again. If your door squeak has come back multiple times after treatment, this is probably why.

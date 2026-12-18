@@ -20,10 +20,10 @@ faqs:
     a: "Yes, that typically means a failed O-ring or seat washer rather than a cartridge failure, though a worn cartridge can cause it too. In either case, it's usually still a fix you can do without opening the wall. Rebuild kits for most valve brands include O-rings and seat washers along with the cartridge."
   - q: "How long does a shower valve repair typically take?"
     a: "A cartridge replacement usually runs 1 to 3 hours for someone doing it for the first time, including shutting off water, disassembling, sourcing the part if you don't have it, and reassembling. A full valve replacement with wall access and patch work is realistically a full day, sometimes two if the drywall mud needs to dry between coats."
-author: "Paul Zhang"
-author_slug: "paul-zhang"
-author_title: "Electrical"
-author_bio: "Paul Zhang is the byline used at Fix It Right Way for articles on home electrical basics and safety, including which jobs need a licensed electrician or a permit. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You found the leak on a Tuesday morning. Maybe it was a soft stain spreading across the drywall behind your shower, or water dripping into the cabinet below, or a puddle on the subfloor that you kept hoping was condensation. Whatever tipped you off, here you are, and you're probably asking yourself some version of the same question I hear all the time: "Do I have to open up my wall for this?"

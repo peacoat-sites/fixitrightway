@@ -14,10 +14,10 @@ faqs:
     a: "DIY fixes like replacing a filter, tightening screws, or lubricating the motor cost very little, usually under $30 in parts. Professional repairs for issues like ignition problems or motor replacement can range from $150 to $600 depending on the component and your location."
   - q: "How can I prevent my furnace from becoming noisy in the future?"
     a: "The best prevention is regular maintenance. Change your filter every one to three months, schedule a professional tune-up each fall before heating season, and lubricate moving parts annually. A well-maintained furnace runs quietly and efficiently for 15 to 20 years or more."
-author: "Dana Morrison"
-author_slug: "dana-morrison"
-author_title: "Home Repair"
-author_bio: "Dana Morrison is the byline used at Fix It Right Way for articles on home repair and renovation, and which jobs to do yourself versus hire out. It is a pen name, not a licensed contractor; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your furnace is banging, rattling, or squealing at 2 a.m., and you're wondering if this means a $1,500 repair bill. The truth is simpler. Most furnace noise has an easy fix, and you can probably handle it yourself without calling anyone.

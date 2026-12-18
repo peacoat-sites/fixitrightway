@@ -5,10 +5,10 @@ description: "Take this fun 7-question quiz to discover whether you're a confide
 slug: "diy-or-call-a-pro-fix-it-style"
 date: 2026-05-27T10:00:00+00:00
 tags: ["project planning", "repair costs"]
-author: "Maria Gonzalez"
-author_slug: "maria-gonzalez"
-author_title: "Plumbing"
-author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
 ---
 Every homeowner knows the moment: water dripping from under the sink, a shelf pulling away from the wall, a light switch that suddenly won't click. Do you dig out the [toolbox](https://www.amazon.com/s?k=toolbox+for+home+repair&tag=contentportfo-20) and spend your Saturday troubleshooting, or do you call someone and pay them to sweat instead?

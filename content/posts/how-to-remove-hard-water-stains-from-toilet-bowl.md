@@ -19,10 +19,10 @@ faqs:
     a: "That's almost certainly a water hardness issue, not a cleaning technique issue. The minerals in your water are continuously depositing at the waterline every time the toilet is used. Short of treating the water supply with a softener or filter, you'll need to clean more frequently (weekly light scrubbing prevents heavy buildup) or use a citric acid tablet in the tank to slow the process."
   - q: "Is it safe to use CLR in a toilet with a septic system?"
     a: "CLR says it's safe for septic systems when used as directed and flushed thoroughly. I'd be cautious about pouring large quantities in at once. Use a reasonable amount, let it work, then flush several times to dilute it well before it reaches your tank. The bacterial colonies in a healthy septic system are fairly resilient, but it's worth not overdoing it."
-author: "Maria Gonzalez"
-author_slug: "maria-gonzalez"
-author_title: "Plumbing"
-author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most people scrub toilet bowls with the wrong products for years. The frustrating part is that most of what gets recommended online makes the problem worse, or does absolutely nothing.

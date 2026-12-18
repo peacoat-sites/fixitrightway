@@ -20,10 +20,10 @@ faqs:
     a: "Not typically for a single slow shower. Roots affect your main sewer line, which would slow multiple fixtures at once, often with gurgling or sewage smell. If only your shower is slow and the other drains are fine, roots aren't your problem."
   - q: "How often should I be cleaning my shower drain to prevent buildup?"
     a: "Pull the drain cover and do a quick visual check once a month. If you're using a hair catcher, clean it weekly. A full manual cleaning with a Zip-It every two to three months keeps most showers draining properly year-round."
-author: "Kim Reeves"
-author_slug: "kim-reeves"
-author_title: "Interior Projects"
-author_bio: "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your shower drain is slow. Not standing-in-water slow, but that creeping ankle-deep puddle that collects every time you wash your hair.

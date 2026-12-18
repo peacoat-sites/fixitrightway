@@ -15,10 +15,10 @@ faqs:
     a: "Paper tape creates stronger seams and is preferred by most professionals for flat seams. It requires being embedded in wet mud to adhere properly. Fiberglass mesh tape is self-adhesive and easier for beginners to apply, but it can crack more easily over time and requires setting-type compound for the first coat. For most interior flat seams, paper tape is the better long-term choice."
   - q: "How many coats of mud do I need for a smooth finish?"
     a: "Most drywall finishing jobs require three coats: a tape coat, a fill coat, and a finish coat. Some surfaces or high-visibility areas may benefit from a fourth skim coat applied over the entire wall. Each coat must be fully dry and lightly sanded before the next is applied. Rushing by applying thick coats will cause cracking and shrinkage."
-author: "Kim Reeves"
-author_slug: "kim-reeves"
-author_title: "Interior Projects"
-author_bio: "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 
 ---
 **To mud drywall, embed tape in a thin first coat of joint compound over each seam, then add two wider coats, letting each dry fully before the next.** The first coat is about 1/8 inch thick and goes on with a 6-inch knife. Drying typically takes 24 hours, depending on humidity and temperature. Each later coat is wider and thinner, feathered out past the tape with a 10- to 12-inch knife.

@@ -20,10 +20,10 @@ faqs:
     a: "Yes. Sand the affected area with 120-grit until the ridges are gone, feathering out a few inches around the problem area. Wipe clean, apply a thin coat of paint, and tip off carefully. If the strokes are deep and you're dealing with a larger section, it's sometimes faster to sand the whole run of trim back to a smooth surface and start fresh with a better product."
   - q: "Do I really need a primer coat on trim?"
     a: "If you're doing a significant color change, painting over bare wood, or covering a stained surface, yes. If you're repainting previously painted trim in a similar color with a quality paint-and-primer formula, you can often skip a separate primer coat and get away with two finish coats instead. The money you spend on a good waterborne alkyd product is more valuable than a cheap primer under cheap paint."
-author: "Kim Reeves"
-author_slug: "kim-reeves"
-author_title: "Interior Projects"
-author_bio: "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Brush marks running in every direction, ridges of dried paint catching the light, and unexpected drips are common frustrations when painting baseboards and trim. Many homeowners encounter these issues on their first attempt. The good news is that brush strokes on trim aren't a skill problem. They're almost always a product, prep, or technique problem, and every one of those is fixable.

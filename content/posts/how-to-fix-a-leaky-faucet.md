@@ -19,10 +19,10 @@ faqs:
    a: "A few indicators lean toward full replacement: the faucet is very old (20-plus years) and parts are hard to source, the body of the faucet is cracked or corroded, or you've repaired the same faucet twice in a year and it keeps failing. Also, if your current faucet is a builder-grade fixture that cost $30 originally, a $40 repair doesn't make sense when a better replacement faucet costs $60-80 and comes with a warranty."
  - q: "Can a leaky faucet cause water damage under my sink?"
    a: "Yes, and it happens more often than people expect. A faucet that's leaking at the base or at a supply connection can drip slowly into the cabinet below, warping the cabinet floor, promoting mold growth, and eventually damaging the subfloor. A slow leak like this can go unnoticed for months because the damage stays hidden behind closed doors. Any time you notice a leak, open the cabinet doors, empty out the storage, and check the wood for dark stains, soft or swollen spots, a musty smell, or a damp feel. Press a screwdriver tip into the cabinet floor; if it sinks in easily, the wood is rotting and the leak has been going on for a while."
-author: "Maria Gonzalez"
-author_slug: "maria-gonzalez"
-author_title: "Plumbing"
-author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You wake up at 2 a.m. to the sound of dripping water. Not a flood, not a burst pipe, just that maddening, metronomic drip coming from your bathroom faucet. You jam a pillow over your head and tell yourself you'll deal with it tomorrow. Three weeks later, you're still "dealing with it tomorrow," and your water bill just jumped $40. That drip you're ignoring is wasting somewhere between 3,000 and 5,000 gallons of water a year, depending on the drip rate. It's easy to assume a leaky faucet is a plumber's problem, but in most cases it's a Saturday morning fix that costs under $20 in parts.

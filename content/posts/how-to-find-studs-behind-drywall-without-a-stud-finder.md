@@ -19,10 +19,10 @@ faqs:
    a: "Once you've confirmed you're on a stud with a finish nail, probe an inch or so to each side until the nail stops hitting solid material. The center of the stud sits halfway between those two edges. For a standard 2x4, that's a range of 1.5 inches, so your center is 3/4 inch in from either side."
  - q: "Does the outlet trick actually work every time?"
    a: "Almost. The National Electrical Code requires outlets to be mounted to framing, so there's always a stud adjacent to an electrical box. The box is usually nailed to the left or right face of a stud. The one exception is when someone installed an old-work box between studs using plastic mounting wings, which became common in retrofit work. If the box wiggles when you press on the cover plate, it might be a floating old-work box. If it's rock solid, there's a stud right there."
-author: "Kim Reeves"
-author_slug: "kim-reeves"
-author_title: "Interior Projects"
-author_bio: "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A dead stud finder is a good excuse to learn how walls are framed, because you don't need a gadget to find a stud. A knuckle and a [finish nail](https://www.amazon.com/s?k=finish+nails+2+inch&tag=contentportfo-20) can locate one in about 90 seconds once you know where to look. Knowing why studs sit where they do makes you faster and less dependent on a battery-powered tool.

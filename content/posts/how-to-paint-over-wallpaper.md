@@ -14,10 +14,10 @@ faqs:
     a: "Plan on a minimum of two coats of your topcoat paint, applied over one coat of primer. Some situations, very dark or patterned wallpaper, or textured surfaces, may benefit from a third coat. Always allow each coat to dry fully before assessing whether another coat is needed."
   - q: "Is it better to remove wallpaper or paint over it?"
     a: "The best choice depends on the condition of your wallpaper and the wall behind it. If the wallpaper is firmly adhered, in good condition, and only one or two layers thick, painting over it is often faster and less risky. If the wallpaper is peeling significantly or the walls behind it are sturdy plaster, removal and a fresh start may give you a better long-term result. When in doubt, consult a local painting professional for advice specific to your situation."
-author: "Dana Morrison"
-author_slug: "dana-morrison"
-author_title: "Home Repair"
-author_bio: "Dana Morrison is the byline used at Fix It Right Way for articles on home repair and renovation, and which jobs to do yourself versus hire out. It is a pen name, not a licensed contractor; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your walls are buried under wallpaper that's either ancient, peeling, or just ugly. The nightmare of ripping it all off sounds like a two-week project. Good news: you can paint right over it. Better news: it actually works, if you don't skip the prep.

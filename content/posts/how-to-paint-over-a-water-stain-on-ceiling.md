@@ -20,10 +20,10 @@ faqs:
    a: "If it's soft, spongy, crumbling, or the paper face is peeling away from the gypsum in sheets, it needs replacing. Drywall is cheap, around $15 for a 4x8 sheet, and replacing a 12-inch section is an afternoon's work. Trying to paint over structurally compromised drywall is how you end up with a ceiling that sags."
  - q: "Is this job worth hiring out?"
    a: "For a straightforward stain on intact drywall, no. It's well within DIY range and a painter will charge $150-300 for something you can do in an afternoon for $40 in materials. Where you should hire: if there's mold involvement, if the drywall replacement is significant, or if you need to blend a large painted area on a textured ceiling. Texture matching is genuinely skilled work and a bad texture patch looks worse than the stain."
-author: "Steve Adams"
-author_slug: "steve-adams"
-author_title: "Home Maintenance"
-author_bio: "Steve Adams is the byline used at Fix It Right Way for articles on seasonal home maintenance and inspection checklists. It is a pen name, not a home inspector; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You can paint over a water stain with regular latex ceiling paint. Most people do. And within six months, the stain's back, slightly darker, slightly more humiliating, plus you've got a weird texture spot from all those extra coats.

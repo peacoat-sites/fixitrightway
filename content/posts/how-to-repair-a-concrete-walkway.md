@@ -14,10 +14,10 @@ faqs:
     a: "Concrete repairs should ideally be done when temperatures are between 50°F and 90°F. Cold temperatures slow the curing process significantly and can cause patches to crack before they fully harden. If you must work in cooler conditions, use a concrete repair product rated for cold-weather application and cover the area with insulating blankets after patching."
   - q: "Should I repair or replace my concrete walkway?"
     a: "Repair is usually the right choice if damage affects less than 25% of the total surface and the underlying base is still stable. If the walkway is extensively cracked, significantly sunken in multiple areas, or more than 30 to 40 years old with widespread deterioration, replacement may actually be more cost-effective in the long run. When in doubt, consult a local concrete contractor for a professional assessment."
-author: "Dana Morrison"
-author_slug: "dana-morrison"
-author_title: "Home Repair"
-author_bio: "Dana Morrison is the byline used at Fix It Right Way for articles on home repair and renovation, and which jobs to do yourself versus hire out. It is a pen name, not a licensed contractor; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your concrete walkway has seen better days. Cracks are spreading, edges are crumbling, and uneven sections have become a genuine tripping hazard every time you step outside. Whether it's winter freeze-thaw cycles, tree roots, or just years of foot traffic, **concrete walkway repair** is something most homeowners eventually deal with. The good news? You can fix many of these problems yourself without calling a contractor, which saves hundreds of dollars and gives you the satisfaction of actually doing it right.

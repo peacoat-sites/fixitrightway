@@ -15,10 +15,10 @@ faqs:
     a: "You can often remove a drain using needle-nose pliers inserted into the crossbars of the drain, though a dedicated drain removal tool makes the job significantly easier and reduces the risk of slipping and scratching your tub. Drain tools are inexpensive and available at any hardware store for around $5 to $15."
   - q: "Do I need to use plumber’s putty or silicone caulk?"
     a: "It depends on your tub material. Plumber’s putty works well on cast iron and ceramic tubs but can stain acrylic and fiberglass surfaces. For acrylic and fiberglass tubs, use a silicone-based sealant instead. Always check the instructions included with your new drain kit, as many modern kits will specify which sealant to use."
-author: "Paul Zhang"
-author_slug: "paul-zhang"
-author_title: "Electrical"
-author_bio: "Paul Zhang is the byline used at Fix It Right Way for articles on home electrical basics and safety, including which jobs need a licensed electrician or a permit. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your bathtub's draining slower every week. Maybe water pools around your feet in the shower now, or you've noticed a faint smell coming from under the tub. A corroded drain doesn't just annoy you, it quietly damages the wood and drywall beneath, and by the time you notice soft spots or staining, you're looking at thousands in water damage repair. The good news? You can replace it yourself. Even if you've never done this before, the process takes maybe an hour and costs $10 to $40 for the parts. This guide walks you through it step by step.

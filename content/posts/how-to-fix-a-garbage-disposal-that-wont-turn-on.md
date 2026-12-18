@@ -20,10 +20,10 @@ faqs:
    a: "Yes. A seized or failing motor draws excess current and will trip a breaker, sometimes repeatedly. If your disposal breaker trips immediately on startup, the motor is either mechanically seized or electrically failing. Clear any jam first. If the breaker still trips, the motor is done."
  - q: "How long should a garbage disposal last?"
    a: "A decent disposal, used reasonably, lasts 10 to 15 years. InSinkErator's upper-tier models (the Evolution series) tend to outlast the budget units significantly. The biggest life-reducers are grinding fibrous foods like celery and artichoke leaves, running without water, and putting grease down the drain regularly."
-author: "Steve Adams"
-author_slug: "steve-adams"
-author_title: "Home Maintenance"
-author_bio: "Steve Adams is the byline used at Fix It Right Way for articles on seasonal home maintenance and inspection checklists. It is a pen name, not a home inspector; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your garbage disposal is silent when you hit the switch. No hum, no grind, nothing. Most articles will send you straight to "call a plumber." That's almost always wrong. A disposal that won't turn on at all is usually fixable in under ten minutes without touching a single tool.

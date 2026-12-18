@@ -7,10 +7,10 @@ description: "Discover how to claim IRA rebates before they expire. Learn which 
 image: "https://images.pexels.com/photos/15780902/pexels-photo-15780902.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 categories: ["trending"]
 tags: ["energy savings", "repair costs"]
-author: "Paul Zhang"
-author_slug: "paul-zhang"
-author_title: "Electrical"
-author_bio: "Paul Zhang is the byline used at Fix It Right Way for articles on home electrical basics and safety, including which jobs need a licensed electrician or a permit. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "ira-rebates-are-still-on-the-table-how-to-claim-them-now"
 affiliate_disclosure: true
 lastmod: 2026-07-08

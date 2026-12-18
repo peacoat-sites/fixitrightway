@@ -15,10 +15,10 @@ faqs:
     a: "It depends on how damaged the bit is. If a cheap bit is only slightly dull, a quick sharpening absolutely makes it worth keeping in your toolbox. However, if a budget bit is badly chipped or bent, replacing it is usually the better choice. High-quality bits are always worth sharpening, since good HSS or cobalt bits can cost several dollars each and last for years with proper care. Think of sharpening as routine maintenance, just like oiling moving parts."
   - q: "What is the correct angle for sharpening a standard twist drill bit?"
     a: "Most general-purpose twist drill bits are sharpened to a 118-degree included angle at the tip, which works well for wood, plastic, and soft metals. For harder materials like stainless steel, a slightly steeper 135-degree angle distributes cutting force more effectively. If you are unsure of the original angle, you can buy inexpensive drill bit angle gauges at most hardware stores. These small tools take the guesswork out of matching the correct geometry when sharpening."
-author: "Paul Zhang"
-author_slug: "paul-zhang"
-author_title: "Electrical"
-author_bio: "Paul Zhang is the byline used at Fix It Right Way for articles on home electrical basics and safety, including which jobs need a licensed electrician or a permit. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your drill bit keeps slipping, skipping, or burning through wood instead of cutting cleanly. Sound familiar? A dull drill bit is one of the most frustrating tool problems in any workshop, and most people just toss it and buy a new one. But learning how to sharpen drill bits can save you money, cut down on waste, and keep your projects moving. The good news: sharpening drill bits is way easier than you'd think, even if you've never done it before.

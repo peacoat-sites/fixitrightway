@@ -20,10 +20,10 @@ faqs:
     a: "A single-pole dimmer controls a light from one location only. A 3-way setup means two switches control the same light. You need dimmers specifically rated for 3-way use, and the wiring is more involved because of the traveler wires. Don't buy a single-pole dimmer and try to force it into a 3-way setup."
   - q: "Will installing a dimmer save me money on electricity?"
     a: "Yes, though probably less than you're hoping. Dimming an incandescent bulb to 75% does reduce energy use noticeably. With LED bulbs, the savings are smaller in absolute terms because LEDs already draw so little power, but the bigger benefit is bulb lifespan. LEDs that run dimmed tend to last longer than ones running at full brightness all the time."
-author: "Paul Zhang"
-author_slug: "paul-zhang"
-author_title: "Electrical"
-author_bio: "Paul Zhang is the byline used at Fix It Right Way for articles on home electrical basics and safety, including which jobs need a licensed electrician or a permit. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Most people are way more scared of this project than they need to be. I'll be honest: the first dimmer switch I ever installed took me about 45 minutes because I kept second-guessing myself, checking and rechecking the wiring. These days I can swap one out in under ten minutes. The work itself isn't hard. What trips people up is not understanding what they're looking at when they open the wall box.

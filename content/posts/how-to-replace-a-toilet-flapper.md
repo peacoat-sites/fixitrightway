@@ -14,10 +14,10 @@ faqs:
     a: "Most flappers last between four and eight years, though hard water with high mineral content can shorten that lifespan. It is a good idea to inspect your flapper once a year during routine home maintenance. Replacing it proactively every five years is an easy and inexpensive habit that prevents water waste."
   - q: "Can I replace a toilet flapper without turning off the water?"
     a: "Technically, you can work quickly with the water on, but it is not recommended. Shutting off the water supply first makes the repair cleaner, safer, and far easier to manage. It also prevents accidental splashing and gives you time to work without the tank constantly refilling. Always turn off the water first for the best results."
-author: "Maria Gonzalez"
-author_slug: "maria-gonzalez"
-author_title: "Plumbing"
-author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your toilet keeps running long after you flush. That endless hissing sound. The water bill creeping up month after month. You almost certainly don't need to call a plumber for this. Replacing a toilet flapper is genuinely one of the easiest fixes you can do at home, and most people finish it in under 30 minutes.

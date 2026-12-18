@@ -15,10 +15,10 @@ faqs:
    a: "Eggshell and satin finishes are the most versatile choices for living rooms and bedrooms. They are easy to wipe clean and have just enough sheen to look polished without highlighting wall imperfections. Save semi-gloss for trim, doors, and bathrooms where moisture resistance matters most."
  - q: "How much paint do I need to buy?"
    a: "Measure your room’s perimeter, multiply by the ceiling height, then subtract about 20 square feet for each door and window. One gallon of paint covers approximately 350 to 400 square feet. Always buy slightly more than you calculate, having leftover paint for future touch-ups is invaluable."
-author: "Maria Gonzalez"
-author_slug: "maria-gonzalez"
-author_title: "Plumbing"
-author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 You stare at the scuffed, faded walls of your living room. A professional painter would charge you $2,000 to $5,000 to fix this. Here's what I'm about to tell you: you can do it yourself, and it's not actually that hard.

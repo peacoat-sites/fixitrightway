@@ -14,10 +14,10 @@ faqs:
    a: "Most plumbers actually advise against using harsh chemical drain cleaners like Drano in toilets. These products are designed for sink and shower drains and can damage the rubber seals and components inside your toilet tank over time. The natural methods in this guide are safer and surprisingly just as effective."
  - q: "What if the water level is very high, should I still add more water?"
    a: "If the bowl is nearly full, do not add more water until the level drops. Adding water to an already-full bowl risks overflow and a very unpleasant cleanup. Instead, start with the baking soda and vinegar method, which doesn’t require adding significant liquid volume. Wait for the water to drain partially before using the hot water technique."
-author: "Dana Morrison"
-author_slug: "dana-morrison"
-author_title: "Home Repair"
-author_bio: "Dana Morrison is the byline used at Fix It Right Way for articles on home repair and renovation, and which jobs to do yourself versus hire out. It is a pen name, not a licensed contractor; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
 ---
 Your toilet is clogged, guests arrive in an hour, and the plunger has vanished. It's the kind of crisis that feels way bigger than it actually is. But here's the thing: you can absolutely **unclog a toilet without a plunger** using stuff that's probably already under your sink. This guide walks you through the methods that actually work, step by step, so you can get the water flowing again and move on with your day.

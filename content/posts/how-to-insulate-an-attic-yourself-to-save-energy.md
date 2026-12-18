@@ -19,10 +19,10 @@ faqs:
    a: "In most jurisdictions, no permit is required for adding insulation. It's worth a two-minute call to your local building department to confirm, since rules vary by city and county. Some areas require permits for new construction or full gut-rehab, but adding insulation to an existing attic almost never triggers one for a straightforward job."
  - q: "Is spray foam worth it in the attic instead of blown-in?"
    a: "Open-cell spray foam runs $1.00 to $1.50 per board foot installed, and closed-cell runs $1.50 to $3.00. Blown-in cellulose or fiberglass is a fraction of that cost. Spray foam is genuinely superior in some situations, particularly if you want to condition the attic space or if you have complex roof geometry. But for a standard vented attic with accessible floor joists, blown-in insulation is perfectly effective and there's no performance reason to spend three times as much."
-author: "Dana Morrison"
-author_slug: "dana-morrison"
-author_title: "Home Repair"
-author_bio: "Dana Morrison is the byline used at Fix It Right Way for articles on home repair and renovation, and which jobs to do yourself versus hire out. It is a pen name, not a licensed contractor; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A DIY attic insulation job can lower your heating bill without anything fancy. Say you rent a blower machine for $25 (many stores waive the fee with a minimum bag purchase), buy 20 bags of Owens Corning PINK fiberglass loose-fill at around $13 a bag, which comes to $260 in material, and spend a Saturday crawling around in a [respirator](https://www.amazon.com/s?k=attic+respirator+mask&tag=contentportfo-20). That's it. No contractor, no permits in most jurisdictions, no special skills required. Just the willingness to be uncomfortable for a few hours.

@@ -19,10 +19,10 @@ faqs:
     a: "Yes. A slow drain is a partial clog, and it'll become a full stop within weeks. Snaking it now takes ten minutes. Snaking it when you have a sink full of standing water is the same job but more annoying."
   - q: "Are drain cleaning chemicals better than snaking?"
     a: "For hair clogs, no. Liquid drain cleaners (Drano, Liquid-Plumr) work reasonably well on grease and soap scum but don't dissolve hair effectively. They also sit in your P-trap and can soften older plastic fittings with repeated use. A snake physically removes the clog. That's a more complete fix."
-author: "Dana Morrison"
-author_slug: "dana-morrison"
-author_title: "Home Repair"
-author_bio: "Dana Morrison is the byline used at Fix It Right Way for articles on home repair and renovation, and which jobs to do yourself versus hire out. It is a pen name, not a licensed contractor; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 A bathroom sink clog will humble you fast. You pour in the Drano, wait twenty minutes, run hot water, and watch it pool right back up. You do it again. Then you finally accept what you should've done twenty minutes in: you need a snake.

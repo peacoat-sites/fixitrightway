@@ -8,10 +8,10 @@ description: "When AI Home Repair Advice Goes Wrong and How to Catch It: Learn t
 image: "/img/heroes/9241758.jpg"
 categories: ["trending"]
 tags: ["ai tools", "project planning"]
-author: "Maria Gonzalez"
-author_slug: "maria-gonzalez"
-author_title: "Plumbing"
-author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "when-ai-home-repair-advice-goes-wrong-and-how-to-catch-it"
 affiliate_disclosure: true
 ---

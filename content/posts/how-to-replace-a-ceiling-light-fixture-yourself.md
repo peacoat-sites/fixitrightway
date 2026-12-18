@@ -20,10 +20,10 @@ faqs:
     a: "Look for a weight rating stamped or printed on the box itself (bring a flashlight). If you can't find one, assume the limit is 35 lbs for a standard box and upgrade accordingly. A box that's directly screwed or nailed to a joist will generally handle more than one that's only secured to drywall with a brace bar, though rated brace bars are engineered to handle substantial loads."
   - q: "The wires in my ceiling are aluminum, not copper. Does that change anything?"
     a: "It does, and it matters. Aluminum wiring (common in homes built roughly 1965-1973) requires CO/ALR-rated wire nuts and devices specifically approved for aluminum connections. Using standard copper wire nuts on aluminum wiring is a fire hazard. If you've got aluminum, the fixture swap itself isn't impossible, but use the correct connectors and consider having an electrician verify the connections if you're uncertain. This is one of the few cases where the extra phone call is genuinely worth it."
-author: "Maria Gonzalez"
-author_slug: "maria-gonzalez"
-author_title: "Plumbing"
-author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Most electrical guides open with three paragraphs about turning off the breaker. You already know to [turn off the breaker](/how-to-replace-a-light-switch-safely-yourself/). Let's skip to the parts that actually trip people up.

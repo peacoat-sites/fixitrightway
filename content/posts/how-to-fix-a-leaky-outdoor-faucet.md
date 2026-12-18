@@ -15,10 +15,10 @@ faqs:
     a: "For most homeowners, this repair takes between 30 minutes and one hour from start to finish. If you need to make a trip to the hardware store to match parts, budget a bit of extra time. Having the right replacement parts on hand before you begin is the single best way to speed up the process."
   - q: "Can a leaky outdoor faucet increase my water bill?"
     a: "Absolutely. Even a faucet that drips just once per second can waste more than 3,000 gallons of water per year, according to the U.S. Environmental Protection Agency. That translates directly into higher water bills and unnecessary strain on the environment. Fixing the leak promptly is both a money-saving and eco-friendly decision."
-author: "Steve Adams"
-author_slug: "steve-adams"
-author_title: "Home Maintenance"
-author_bio: "Steve Adams is the byline used at Fix It Right Way for articles on seasonal home maintenance and inspection checklists. It is a pen name, not a home inspector; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 That steady _drip, drip, drip_ is costing you money. An outdoor faucet leak wastes hundreds of gallons monthly and can damage your foundation. The good news? Most homeowners can fix this in under an hour without calling a plumber.

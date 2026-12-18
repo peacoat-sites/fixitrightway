@@ -14,10 +14,10 @@ faqs:
     a: "In most cases, replacing a countertop is considered a cosmetic improvement and does not require a building permit. However, if your project involves moving plumbing lines or making structural changes to cabinets, you should check with your local building department to be sure."
   - q: "What is the easiest countertop material to install for a DIYer?"
     a: "Laminate countertops are widely considered the most beginner-friendly option. They are lightweight, affordable, easy to cut, and come in a huge variety of colors and styles. Pre-cut laminate sections from home improvement stores make the job even simpler, since minimal cutting is required."
-author: "Kim Reeves"
-author_slug: "kim-reeves"
-author_title: "Interior Projects"
-author_bio: "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your kitchen countertop is cracked, stained, or just dated, the kind of thing that makes you wince a little every time you walk in. Replacing it isn't actually that hard. You don't need years of DIY experience or a contractor's license. With the right tools, some patience, and this guide, you can pull this off and actually add real value to your home in a weekend or two.

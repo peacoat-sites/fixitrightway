@@ -14,10 +14,10 @@ faqs:
     a: "No special experience is required to install basic window trim. The most important skill is patience with measuring and cutting. If mitered corners feel too intimidating, you can use a simpler butt joint style with corner blocks, which requires only straight 90-degree cuts and looks beautiful in traditional-style homes."
   - q: "Can I install window trim without a nail gun?"
     a: "Absolutely. A hammer and finish nails work perfectly well for installing window trim. Many experienced carpenters still prefer hand nailing because it gives them more control. Just pre-drill small pilot holes near the ends of your trim pieces to prevent the wood from splitting when you drive the nails in."
-author: "Maria Gonzalez"
-author_slug: "maria-gonzalez"
-author_title: "Plumbing"
-author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
 Your windows look drafty, unfinished, or just plain bare. Something's missing. Learning **how to install window trim** is one of the most rewarding home improvement projects you can tackle because the results show up immediately and look professional. Whether you're updating an older home or finishing a new window installation, adding trim transforms a plain opening into something polished and intentional.

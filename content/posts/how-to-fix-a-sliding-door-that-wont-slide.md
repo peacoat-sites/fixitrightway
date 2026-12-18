@@ -15,10 +15,10 @@ faqs:
     a: "Most experts recommend lubricating sliding door tracks at least once or twice per year, especially before summer and winter when temperature changes can cause tracks to expand or contract. If your door is used heavily every day, for example, as a main entrance to a patio, quarterly lubrication will keep it running smoothly year-round. Regular maintenance is far easier than dealing with a fully stuck door later."
   - q: "Can I fix a sliding door stuck in the track without removing the door?"
     a: "Yes, in many cases you can. Cleaning the track, lubricating it, and adjusting the roller height screws can all be done without removing the door panel. Only when you need to replace the rollers or inspect the bottom of the door closely will you need to remove it. Always try the simpler fixes first, a good cleaning and lubrication resolves the issue for a large number of homeowners."
-author: "Dana Morrison"
-author_slug: "dana-morrison"
-author_title: "Home Repair"
-author_bio: "Dana Morrison is the byline used at Fix It Right Way for articles on home repair and renovation, and which jobs to do yourself versus hire out. It is a pen name, not a licensed contractor; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 
 ---
 Your sliding door is stuck. You pull, you push, nothing happens. A stuck sliding door is frustrating, especially when it's your only way to the backyard or patio. The decent news: you can almost certainly fix this yourself without paying someone to come out.

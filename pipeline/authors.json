@@ -1,37 +1,9 @@
 [
   {
-    "slug": "dana-morrison",
-    "name": "Dana Morrison",
-    "title": "Home Repair",
-    "specialty": "Home Repair",
-    "bio": "Dana Morrison is the byline used at Fix It Right Way for articles on home repair and renovation, and which jobs to do yourself versus hire out. It is a pen name, not a licensed contractor; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "kim-reeves",
-    "name": "Kim Reeves",
-    "title": "Interior Projects",
-    "specialty": "Interior Projects",
-    "bio": "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "maria-gonzalez",
-    "name": "Maria Gonzalez",
-    "title": "Plumbing",
-    "specialty": "Plumbing",
-    "bio": "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "paul-zhang",
-    "name": "Paul Zhang",
-    "title": "Electrical",
-    "specialty": "Electrical",
-    "bio": "Paul Zhang is the byline used at Fix It Right Way for articles on home electrical basics and safety, including which jobs need a licensed electrician or a permit. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
-  },
-  {
-    "slug": "steve-adams",
-    "name": "Steve Adams",
-    "title": "Home Maintenance",
-    "specialty": "Home Maintenance",
-    "bio": "Steve Adams is the byline used at Fix It Right Way for articles on seasonal home maintenance and inspection checklists. It is a pen name, not a home inspector; how articles are researched and checked is explained in our editorial standards."
+    "slug": "editorial-team",
+    "name": "Fix It Right Way Editorial Team",
+    "title": "Editorial team",
+    "specialty": "Fix It Right Way",
+    "bio": "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
   }
 ]

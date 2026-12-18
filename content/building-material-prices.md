@@ -2,9 +2,9 @@
 title: "Building Material Prices: Lumber, Drywall, Wire and Steel Tracker"
 slug: "building-material-prices"
 date: 2026-11-30
-author: "Dana Morrison"
-author_slug: "dana-morrison"
-author_title: "Home Repair"
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
 description: "How much lumber, plywood, drywall, concrete, wire, steel and paint prices have changed in the past year and since 2020, updated monthly from federal producer price data."
 categories: ["DIY Projects"]
 featured_depth: true

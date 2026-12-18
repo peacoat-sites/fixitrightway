@@ -20,10 +20,10 @@ faqs:
     a: "Most modern belt-drive or chain-drive openers (Chamberlain, LiftMaster, Genie) are rated for doors up to 400 pounds and can handle the weight of foam board insulation without issue. If your opener is already hesitating on the way up or struggling to close evenly, get the door balanced by a pro before adding any insulation."
   - q: "Is there a minimum R-value I should be targeting?"
     a: "For a garage attached to a conditioned living space in a cold climate (Climate Zones 5-7 per the building codes), R-13 to R-16 is a reasonable target for the door itself. In milder climates, R-8 to R-10 is enough to make a noticeable difference in comfort and energy use. Below R-6, honestly, you're barely moving the needle."
-author: "Steve Adams"
-author_slug: "steve-adams"
-author_title: "Home Maintenance"
-author_bio: "Steve Adams is the byline used at Fix It Right Way for articles on seasonal home maintenance and inspection checklists. It is a pen name, not a home inspector; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Insulating a garage door can reduce heating costs noticeably. In one example, a homeowner saved $70 in a single month after adding insulation, with material costs of about $85, suggesting the investment can pay back within a heating season.

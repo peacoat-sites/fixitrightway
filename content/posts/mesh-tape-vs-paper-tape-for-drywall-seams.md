@@ -6,10 +6,10 @@ description: "Compare mesh tape vs paper tape for drywall seams to choose the be
 image: "/img/heroes/4981797.jpg"
 categories: ["Drywall & Walls"]
 tags: ["drywall", "wall repair"]
-author: "Steve Adams"
-author_slug: "steve-adams"
-author_title: "Home Maintenance"
-author_bio: "Steve Adams is the byline used at Fix It Right Way for articles on seasonal home maintenance and inspection checklists. It is a pen name, not a home inspector; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 slug: "mesh-tape-vs-paper-tape-for-drywall-seams"
 affiliate_disclosure: true
 faqs:

@@ -14,10 +14,10 @@ faqs:
     a: "The active work time is usually just two to three hours for a single tile. However, you need to factor in drying time, the adhesive typically needs 24 hours to cure before you can grout, and the grout needs another 48 to 72 hours before the repair is fully ready for normal traffic. Plan to keep the area out of use for about three days total."
   - q: "What if the tile cracks when I try to remove it?"
     a: "A broken tile during removal is not unusual, especially with older, more brittle tiles. Take a small piece of the broken tile to a tile store to try to find a match. If an exact match is unavailable, consider replacing two or three tiles in a small pattern to make any color difference look intentional rather than accidental. Keeping a few spare tiles from your original installation is always a smart practice for exactly this reason."
-author: "Maria Gonzalez"
-author_slug: "maria-gonzalez"
-author_title: "Plumbing"
-author_bio: "Maria Gonzalez is the byline used at Fix It Right Way for articles on residential plumbing repairs and fixtures. It is a pen name, not a licensed plumber; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
 ---
 You hear it before you see it, that hollow clunk underfoot as you walk across your kitchen or bathroom floor. A loose tile is annoying enough in the moment, but ignore it and you're looking at cracking, shifting, and eventually a tripping hazard. The good news? **Loose floor tile repair** is genuinely satisfying to tackle yourself, even if you've never held a [grout saw](https://www.amazon.com/s?k=grout+saw+tool&tag=contentportfo-20). With the right tools, some patience, and a clear process, you can have your floor solid again in a weekend.

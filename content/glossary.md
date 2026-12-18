@@ -3,8 +3,8 @@ title: "Home Repair Glossary: 36 Terms Explained in Plain English"
 date: 2026-07-15
 slug: "glossary"
 description: "Every home repair term you keep running into, defined in plain English. 36 definitions, alphabetical, written for beginners."
-author: "Kim Reeves"
-author_slug: "kim-reeves"
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
 lastmod: 2026-07-16
 ---
 

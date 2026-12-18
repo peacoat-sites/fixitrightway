@@ -15,10 +15,10 @@ faqs:
    a: "It is safe as long as you use the right products. Always choose heat-resistant masonry paint for areas close to the firebox opening, and allow paint to fully cure before lighting a fire. The outer portions of the fireplace surround that do not directly face the heat can use standard latex masonry paint safely."
  - q: "Can you remove paint from a brick fireplace if you change your mind?"
    a: "Removing paint from brick is possible but quite difficult and labor-intensive. It typically involves chemical paint strippers and a lot of scrubbing. Because of this, many experts suggest that painting brick should be considered a semi-permanent change. Make sure you love your color choice before you commit."
-author: "Paul Zhang"
-author_slug: "paul-zhang"
-author_title: "Electrical"
-author_bio: "Paul Zhang is the byline used at Fix It Right Way for articles on home electrical basics and safety, including which jobs need a licensed electrician or a permit. It is a pen name, not a licensed electrician; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Your brick fireplace used to look great. Now it just looks tired, dirty, maybe out of sync with everything else you've done to the living room. Painting it is doable over a weekend, and it can completely change how that room feels. No contractor needed, no special skills required.

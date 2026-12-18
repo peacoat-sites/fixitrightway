@@ -14,10 +14,10 @@ faqs:
     a: "Look for tapes labeled “easy read” or “large print” at hardware stores. These feature bold, high-contrast numbers and color-coded fractions that are much easier on the eyes. A tape with a 1-inch wide blade is also helpful because the larger surface gives more room for bigger print. Brands like Stanley FatMax and Milwaukee offer excellent senior-friendly options."
   - q: "How do I measure the inside of a space, like a cabinet or doorframe?"
     a: "For an inside measurement, press the end of the tape firmly against one wall or edge and extend it to the opposite side. Most tape measure cases have the case length printed on them, often 3 inches. Add that number to whatever the tape reads at the far edge to get your total inside measurement. This is called an “add-on” measurement and it is a very useful trick to know."
-author: "Dana Morrison"
-author_slug: "dana-morrison"
-author_title: "Home Repair"
-author_bio: "Dana Morrison is the byline used at Fix It Right Way for articles on home repair and renovation, and which jobs to do yourself versus hire out. It is a pen name, not a licensed contractor; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 
 ---
 You pull out your [measuring tape](https://www.amazon.com/s?k=retractable+steel+measuring+tape&tag=contentportfo-20) to check a shelf, and suddenly those tiny numbers feel like they're written in another language. If you've struggled to read one accurately, you're not alone. Learning how to read measuring tape correctly is surprisingly simple once someone breaks it down. And getting accurate measurements saves you time, money, and the frustration of buying something that doesn't fit.

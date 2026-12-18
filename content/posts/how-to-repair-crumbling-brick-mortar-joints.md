@@ -20,10 +20,10 @@ faqs:
    a: "Usually no, and I'd actually caution against it. Most clear brick sealers trap moisture inside the wall rather than letting it breathe, which can accelerate spalling and freeze-thaw damage in cold climates. If you're in a very wet climate and considering a sealer, use a silane/siloxane-based penetrating sealer (like Techniseal or SiloXane from RadonSeal) rather than a film-forming product. Avoid anything that promises to 'waterproof' brick, that's marketing, not masonry."
  - q: "Why does the new mortar look so different from the old?"
    a: "Fresh mortar is almost always lighter in color than weathered mortar, and it'll typically blend in more over 6-12 months of weathering. If the color difference bothers you right away, you can try adding small amounts of masonry pigment to the mix to approximate the existing color, it's not an exact science but it can get you closer. On historically significant homes, color-matching is a whole specialty service that some masonry contractors offer specifically."
-author: "Kim Reeves"
-author_slug: "kim-reeves"
-author_title: "Interior Projects"
-author_bio: "Kim Reeves is the byline used at Fix It Right Way for articles on interior finish work: painting, trim, tile and drywall. It is a pen name; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Tuck-pointing is one of those repairs that sounds scarier than it is, until you ignore it long enough that it actually becomes scary. Many homeowners delay because they assume it's a big-ticket masonry job, but the longer soft, crumbling mortar sits, the worse it gets. A small repair that could take a weekend can turn into spalling brick faces, water intrusion, and structural problems like bowing walls. Catching it early can mean the difference between a couple hundred dollars and many thousands.

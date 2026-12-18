@@ -14,10 +14,10 @@ faqs:
     a: "Yes, if the drywall is still structurally solid, firm, not soft or crumbling, you can treat the stain without replacement. Clean the area with a diluted bleach solution (one part bleach to three parts water), allow it to dry completely, and then apply a coat of oil-based or shellac stain-blocking primer. Follow with two coats of ceiling paint for a clean result."
   - q: "How do I know if my ceiling has mold and is it safe to handle myself?"
     a: "Mold often appears as black, green, or fuzzy spots and may have a musty odor. Small areas of mold, generally less than 10 square feet, can typically be handled by a careful DIYer using an N95 mask, gloves, and eye protection. Larger infestations, or any mold found on structural framing, should be assessed and remediated by a certified mold remediation professional to protect your health and home."
-author: "Steve Adams"
-author_slug: "steve-adams"
-author_title: "Home Maintenance"
-author_bio: "Steve Adams is the byline used at Fix It Right Way for articles on seasonal home maintenance and inspection checklists. It is a pen name, not a home inspector; how articles are researched and checked is explained in our editorial standards."
+author: "Fix It Right Way Editorial Team"
+author_slug: "editorial-team"
+author_title: "Editorial team"
+author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-12-14T16:00:00Z
 ---
 **Water damaged ceiling repair depends on how far the moisture has gone:** a hard surface with only a stain may need just cleaning, primer and paint, while drywall that feels soft, crumbles or flexes has to be cut out and patched. Either way, the leak must be fixed first and the area allowed to dry, usually 24 to 48 hours, or the repair will fail within weeks. Black, green or fuzzy mold needs handling before any repair, and soft or rotted joists call for a contractor.
