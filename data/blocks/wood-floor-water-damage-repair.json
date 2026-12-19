@@ -1,0 +1,117 @@
+{
+ "ranges": {
+  "title": "Refinishing and spot repairs take days, while drying and monitoring takes weeks",
+  "cols": [
+   3
+  ]
+ },
+ "decide": {
+  "title": "Which fix fits your floor",
+  "intro": "Answer a few questions about your floor to see which path this article points to.",
+  "start": "water_type",
+  "nodes": {
+   "water_type": {
+    "q": "What kind of water reached the floor?",
+    "hint": "Clean water, or gray or black water from a toilet overflow, sewage, or flooding.",
+    "options": [
+     {
+      "label": "Clean water",
+      "next": "damage_form"
+     },
+     {
+      "label": "Gray or black water",
+      "next": "contaminated"
+     }
+    ]
+   },
+   "damage_form": {
+    "q": "What does the damage look like?",
+    "hint": "Check the board edges, the surface, and whether anything gives underfoot.",
+    "options": [
+     {
+      "label": "Edges raised, centers low",
+      "next": "wood_type"
+     },
+     {
+      "label": "Soft spots, musty smell, or boards lifting",
+      "next": "rot_soft"
+     },
+     {
+      "label": "Top layer separating from the core",
+      "next": "delam"
+     }
+    ]
+   },
+   "wood_type": {
+    "q": "What is the flooring made of?",
+    "hint": "Solid hardwood, or engineered wood with a thin top layer over a core.",
+    "options": [
+     {
+      "label": "Solid hardwood",
+      "next": "readings"
+     },
+     {
+      "label": "Engineered wood",
+      "next": "engineered_check"
+     }
+    ]
+   },
+   "readings": {
+    "q": "Have moisture readings returned to normal and stayed stable?",
+    "hint": "Compare against an undamaged reference spot in the same room.",
+    "options": [
+     {
+      "label": "Yes, stable for several days",
+      "next": "refinish_ok"
+     },
+     {
+      "label": "No, still wet or climbing back up",
+      "next": "keep_drying"
+     }
+    ]
+   },
+   "contaminated": {
+    "tone": "stop",
+    "tag": "Call a pro",
+    "title": "Gray or black water",
+    "text": "Category 2 or Category 3 water usually means removing the affected flooring and subfloor. The cleanup has health implications.",
+    "cost": ""
+   },
+   "rot_soft": {
+    "tone": "stop",
+    "tag": "Past surface repair",
+    "title": "Soft spots or musty smell",
+    "text": "If a board or subfloor section gives when you press on it, or smells musty even after drying, you're past surface repair.",
+    "cost": ""
+   },
+   "delam": {
+    "tone": "warn",
+    "tag": "Replace the boards",
+    "title": "Top layer separating",
+    "text": "Once engineered wood delaminates, it doesn't come back. Plan on replacing those boards.",
+    "cost": ""
+   },
+   "engineered_check": {
+    "tone": "warn",
+    "tag": "Check the top layer",
+    "title": "Engineered wood with mild cupping",
+    "text": "Engineered wood has a thin wear layer, so you can't sand through cupping the way you can with solid boards. If the top layer is intact and the cupping is mild, a refinish may work. If the top layer is lifting, replace.",
+    "cost": ""
+   },
+   "refinish_ok": {
+    "tone": "ok",
+    "tag": "Refinish likely",
+    "title": "Solid wood may be refinished",
+    "text": "Solid hardwood can be sanded multiple times. If the boards sand flat and the stain comes out, a refinish may work.",
+    "cost": ""
+   },
+   "keep_drying": {
+    "tone": "ok",
+    "tag": "Keep drying",
+    "title": "Keep drying and monitoring",
+    "text": "Wait until readings are stable at a normal level before you sand. Wood cupping can take weeks to settle after readings drop.",
+    "cost": ""
+   }
+  }
+ }
+}
