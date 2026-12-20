@@ -60,7 +60,7 @@ Current pricing as of July 2026 at Home Depot, Lowe's, and Amazon. Labor for con
 
 ## The Actual Replacement Process
 
-Let me walk through a standard exterior entry door, which is what most people are dealing with. You'll need a utility knife, a pry bar (or stiff putty knife), a measuring tape, scissors or snips, and a screwdriver if you're doing the bottom sweep.
+This walkthrough covers a standard exterior entry door, which is what most people are dealing with. The job requires a utility knife, a pry bar (or stiff putty knife), a measuring tape, scissors or snips, and a screwdriver if the bottom sweep is being replaced.
 
 Start by removing what's there. Old adhesive-backed foam usually peels off, though it leaves a sticky residue. Goo Gone or naphtha on a rag cleans that up, and it's worth doing right, new weatherstripping won't adhere properly over old adhesive. V-strip that's nailed or stapled in a channel requires a thin pry bar to pop out. Take your time here. Tearing the doorstop wood trying to rush this step is how a 45-minute job turns into a woodworking project.
 

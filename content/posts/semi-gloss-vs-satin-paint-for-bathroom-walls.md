@@ -30,8 +30,6 @@ Most people treat this like a coin flip. Satin or semi-gloss, whatever's on sale
 
 The conventional wisdom about bathroom paint, semi-gloss, full stop, has shifted as paint chemistry has improved. The "right" answer now actually depends on details most articles skip entirely.
 
-Let me give you the real story.
-
 ---
 
 ## What the Sheen Numbers Actually Mean

@@ -91,7 +91,7 @@ Build your miter settings from the actual corner angle measurement, not the assu
 
 ## The Setup That Most People Rush (And Regret)
 
-Before either cut, your saw setup is everything. I'm going to be direct: if you're borrowing a cheap sliding compound miter saw with a loose bevel lock, you're going to have a bad time. The bevel setting has to hold. Period. Wobble in the bevel by even half a degree and your crown will rock on the wall.
+Before either cut, your saw setup is everything. If you're borrowing a cheap sliding compound miter saw with a loose bevel lock, you're going to have a bad time. The bevel setting has to hold. Period. Wobble in the bevel by even half a degree and your crown will rock on the wall.
 
 Check your saw's detents (the positive-stop positions for common angles). Many saws have slight inaccuracies at 45 degrees that never get corrected at the factory. Take a piece of scrap and make a cut, then check the actual angle with a digital angle finder. Even 0.7 degrees off at the 45-degree detent will throw off inside miters.
 

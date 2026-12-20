@@ -32,8 +32,6 @@ Most homeowners look at a thin crack in their plaster wall and think: a little s
 
 Here's what's actually happening in most plaster walls: there's movement. Thermal expansion, house settling, humidity changes, the occasional door slam. Plaster is rigid. It doesn't want to move, and when it's forced to, it cracks. If you don't address the cause of the movement, or at minimum give the repair some flexibility, paint alone will re-crack within months. Sometimes weeks.
 
-Let me walk you through how to do this correctly, the first time.
-
 ---
 
 ## First: Figure Out What Kind of Crack You're Actually Dealing With
@@ -44,7 +42,7 @@ Not all cracks are equal, and treating them the same is mistake number one.
 
 **Medium cracks** (1/16 to 1/4 inch wide) often signal that the bond between plaster coats is weakening, or that there's real structural movement behind the wall. Before you fill these, press gently around the edges. If the plaster flexes or feels soft, you've got bigger problems.
 
-**Wide cracks or step cracks** (anything wider than 1/4 inch, especially diagonal cracks running through plaster near corners or windows) can indicate foundation settlement or framing movement. I'll be honest: if you're seeing multiple diagonal cracks appearing together in different rooms, that's a conversation for a structural engineer before you pick up a [putty knife](https://www.amazon.com/s?k=putty+knife+4+6+inch&tag=contentportfo-20).
+**Wide cracks or step cracks** (anything wider than 1/4 inch, especially diagonal cracks running through plaster near corners or windows) can indicate foundation settlement or framing movement. If multiple diagonal cracks appear together in different rooms, that calls for a conversation with a structural engineer before picking up a [putty knife](https://www.amazon.com/s?k=putty+knife+4+6+inch&tag=contentportfo-20).
 
 If a crack is 3/8 inch wide, running at a 45-degree angle from a window corner, and recurs within two years of filling, that's a red flag pattern worth investigating. Before repainting, have a structural engineer look at it. There may be minor (non-urgent) foundation movement on one corner of the house that's causing it. Once you know what you're dealing with, you can patch it accordingly, using a flexible repair that you can monitor over time.
 
@@ -119,7 +117,7 @@ If you're painting the entire wall (which I'd recommend), you can prime the whol
 
 ## When to Call a Pro
 
-I'll be honest, most plaster crack repairs are genuinely DIY-able if you're willing to take your time and follow the process above. The setting compound and mesh tape approach is how professional plasterers have been doing it for decades. It's not mysterious.
+Most plaster crack repairs are genuinely DIY-able for anyone willing to take their time and follow the process above. The setting compound and mesh tape approach is how professional plasterers have been doing it for decades. It's not mysterious.
 
 Call a professional when:
 

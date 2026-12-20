@@ -40,7 +40,7 @@ If the device works elsewhere, look for a GFCI outlet in your home that has a "T
 
 No luck? Now go to your electrical panel and look for a tripped breaker. A tripped breaker usually sits in a middle position between ON and OFF, though on some Siemens and Eaton panels it's subtle enough to miss if you're not looking carefully. Flip it fully to OFF first, then back to ON. That's important. A lot of people just nudge it toward ON and wonder why it trips again immediately.
 
-Here's what I tell people at this point: if it trips again the moment you flip it back, stop. Don't keep resetting it. Something downstream is either overloaded or there's a fault, and you need to figure out what before you put the breaker back in service.
+If it trips again the moment it is flipped back, stop. Don't keep resetting it. Something downstream is either overloaded or there's a fault, and the cause needs to be identified before the breaker goes back in service.
 
 Quick diagnostic logic, in order:
 
@@ -95,7 +95,7 @@ The service call alone on most residential electrical work runs $75 to $150 befo
 
 ## When to Stop and Call Someone
 
-I want to be honest with you here. Most dead outlets are genuinely fixable by a careful homeowner in under an hour. But some things warrant a pro, and I'd rather be direct about where that line is.
+Most dead outlets are genuinely fixable by a careful homeowner in under an hour. But some things warrant a pro, and it is better to be direct about where that line is.
 
 Call a licensed electrician if:
 

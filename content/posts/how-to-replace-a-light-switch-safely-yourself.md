@@ -106,7 +106,7 @@ For example, replacing both three-way switches on a staircase landing is a manag
 
 ## When You Should Stop and Call an Electrician
 
-Here's where I'm going to be honest with you, because some situations genuinely aren't DIY territory.
+Some situations genuinely aren't DIY territory.
 
 If you open the box and find aluminum wiring (it'll look silver instead of copper, and may be labeled AL on the sheathing), stop. Aluminum wiring requires special switches rated for aluminum, and connections require anti-oxidant compound to prevent fire risk. This is less common in homes built after the mid-1970s, but it exists.
 

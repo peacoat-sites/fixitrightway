@@ -83,7 +83,7 @@ A standard 16-gauge finish nail makes a hole roughly 1/16" in diameter. An 8-pen
 
 If somebody has been careless with a pry bar and you've got a gouge or a split in the trim, the calculus changes. A gouge more than 1/4" deep really wants a two-part filler or epoxy wood filler. Minwax High Performance Wood Filler (two-part, mix-as-you-go) doesn't shrink, doesn't crack, and sands beautifully. It runs about $14 for a small can. Overkill for a nail hole, but exactly right for a pry-bar gash.
 
-I'll be honest: if the trim is badly damaged in multiple places, sometimes the better call is to replace the piece. A 10-foot stick of MDF base molding costs $12-18. Your time refilling and re-sanding bad areas has value too.
+If the trim is badly damaged in multiple places, sometimes the better call is to replace the piece. A 10-foot stick of MDF base molding costs $12-18. Time spent refilling and re-sanding bad areas has value too.
 
 ---
 

@@ -30,7 +30,7 @@ Most homeowners assume drywall water damage is a cosmetic problem. It's not. The
 
 The jobs that end up costing the most often aren't dramatic flooding but slow, quiet leaks. A drip under a bathroom sink that goes unnoticed for months, or an ice dam that pushes water through a ceiling seam over multiple winters, can cause damage that's far more expensive to repair than the initial water intrusion. By the time the drywall looks bad, there's almost always something worse hiding behind it.
 
-That said, not every water-stained ceiling is a disaster. Plenty of water damage is genuinely straightforward to fix yourself, and I don't want you calling a contractor for a $40 repair. So let me walk you through how to actually assess what you're dealing with, what the repair involves, and where the line is between a DIY job and a "put the phone down and call someone" situation.
+That said, not every water-stained ceiling is a disaster. Plenty of water damage is genuinely straightforward to fix yourself, and calling a contractor for a $40 repair is unnecessary. The following explains how to actually assess what the damage involves, what the repair requires, and where the line is between a DIY job and a "put the phone down and call someone" situation.
 
 ## First Things First: Stop the Water
 

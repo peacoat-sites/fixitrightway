@@ -30,7 +30,7 @@ Three coats of fresh paint and the stain is still grinning back at you. It's a f
 
 Bleed-through is one of those home repair problems that feels like it should be simple and keeps proving you wrong. The reason most people get stuck is that they're treating it as a paint problem when it's actually a chemistry problem. Once you understand that, the fix becomes obvious and you stop wasting $40 cans of premium latex on a battle you can't win that way.
 
-Let me walk you through what's actually happening, what products actually work, and the one mistake that costs people three extra trips to the hardware store.
+This guide covers what's actually happening, what products actually work, and the one mistake that costs people three extra trips to the hardware store.
 
 ---
 
@@ -101,7 +101,7 @@ For example, after a TSP substitute wash dried overnight, a first coat of Kilz O
 
 ## When to Stop DIYing It
 
-Most bleed-through stains are a straightforward Saturday project. But I want you to recognize the situations where you should call someone.
+Most bleed-through stains are a straightforward Saturday project. But it is important to recognize the situations where calling a professional is the better choice.
 
 Widespread smoke damage from a house fire isn't a BIN-and-roll-paint situation. It requires professional remediation, ozone treatment, and in serious cases, complete re-drywall. If a house smells heavily of smoke throughout, a few coats of primer won't make it livable.
 

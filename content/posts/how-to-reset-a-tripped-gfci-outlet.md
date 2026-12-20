@@ -60,7 +60,7 @@ If it still won't reset after doing that, stop pressing the button repeatedly. R
 | Hubbell | Consistent quality control | $12-$25 |
 | No-name (online marketplaces) | Quality control issues | $12-$25 |
 
-I'll be honest, this is where it gets a little more involved, but it's still usually a DIY situation.
+This is where it gets a little more involved, but it's still usually a DIY situation.
 
 **Check for a wet or damp condition.** If this outlet is in a bathroom, garage, or outside, moisture inside the box or in a connected appliance is the most common culprit. Check the outlet cover for condensation. If you have an outdoor GFCI that tripped after rain, give it a day to dry out, then try again.
 

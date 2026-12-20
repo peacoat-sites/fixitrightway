@@ -107,7 +107,7 @@ This one is even more straightforward. The tricky part is getting the right repl
 
 ## When to Call a Plumber Instead of DIYing It
 
-I'm going to be straight with you: most faucet repairs are genuinely DIY-able. But there are specific situations where you should put down the wrench and make a call.
+Most faucet repairs are genuinely DIY-able. But there are specific situations where you should put down the wrench and make a call.
 
 **Call a plumber when:**
 
