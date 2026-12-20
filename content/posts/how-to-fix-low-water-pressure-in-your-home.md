@@ -26,12 +26,12 @@ Your shower dribbles when it should pour. Your kitchen faucet takes forever to f
 
 Understanding the culprit saves you from chasing the wrong solution. The main causes fall into a few clear buckets.
 
-* **Clogged aerators or showerheads**, mineral buildup from hard water is brutally common
-* **Partially closed shutoff valves**, one accidental bump can kill flow throughout your whole house
-* **Corroded or aging pipes**, older galvanized steel pipes narrow over time, choking off water
-* **Pressure regulator failure**, a faulty regulator drops pressure without warning
-* **Municipal supply issues**, sometimes the problem starts before it reaches your home
-* **Leaking pipes**, hidden leaks steal pressure from everything else
+* **Clogged aerators or showerheads:** Mineral buildup from hard water is brutally common
+* **Partially closed shutoff valves:** One accidental bump can kill flow throughout your whole house
+* **Corroded or aging pipes:** Older galvanized steel pipes narrow over time, choking off water
+* **Pressure regulator failure:** A faulty regulator drops pressure without warning
+* **Municipal supply issues:** Sometimes the problem starts before it reaches your home
+* **Leaking pipes:** Hidden leaks steal pressure from everything else
 
 Work through the steps below in order. You'll likely find your answer fast.
 
@@ -77,8 +77,8 @@ Your home has at least two main shutoff valves. Either one being half-closed tan
 
 **Where they are:**
 
-* **Main shutoff valve**, usually near where water enters the house (basement, utility room, or outside near the foundation)
-* **Water meter shutoff**, at the street, in a box near the curb
+* **Main shutoff valve:** Usually near where water enters the house (basement, utility room, or outside near the foundation)
+* **Water meter shutoff:** At the street, in a box near the curb
 
 Turn both fully counterclockwise (round handles) or fully parallel to the pipe (lever handles). Even a quarter-turn makes a huge difference. Retest pressure after opening them completely.
 

@@ -25,9 +25,9 @@ The "You Save" column shows the maximum potential savings by going DIY (pro high
 **Pro Cost** includes labor and materials and reflects national averages. Urban markets and specialty contractors often run 20–40% higher. Get at least 3 quotes for any job over $500.
 
 **Difficulty ratings:**
-- **Beginner**, Basic tool skills, no permits required in most areas. A careful first-timer can tackle these.
-- **Intermediate**, Requires some experience or specific technique. Mistakes are fixable but cost time and money.
-- **Advanced**, Structural, major electrical, or work requiring permits. DIY is possible but the risk of a costly mistake is real.
+- **Beginner:** Basic tool skills, no permits required in most areas. A careful first-timer can tackle these.
+- **Intermediate:** Requires some experience or specific technique. Mistakes are fixable but cost time and money.
+- **Advanced:** Structural, major electrical, or work requiring permits. DIY is possible but the risk of a costly mistake is real.
 
 ## When to Call a Pro
 

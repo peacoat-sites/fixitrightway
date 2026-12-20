@@ -28,11 +28,11 @@ Whether you're tackling a home improvement project, checking furniture dimension
 
 You don't need much. Just a few basics.
 
-* **A standard measuring tape**, a retractable steel tape works best for most home tasks
-* **Good lighting**, a [bright lamp](https://www.amazon.com/s?k=bright+work+lamp&tag=contentportfo-20) or natural light makes numbers far easier to read
-* **A pencil and notepad**, write measurements down before you forget them
+* **A standard measuring tape:** A retractable steel tape works best for most home tasks
+* **Good lighting:** A [bright lamp](https://www.amazon.com/s?k=bright+work+lamp&tag=contentportfo-20) or natural light makes numbers far easier to read
+* **A pencil and notepad:** Write measurements down before you forget them
 * **[Reading glasses](https://www.amazon.com/s?k=reading+glasses&tag=contentportfo-20)**, if you wear them, keep them nearby
-* **A flat surface**, helpful when measuring fabric or smaller objects
+* **A flat surface:** Helpful when measuring fabric or smaller objects
 
 Look for a tape measure with large, bold numbers and color-coded markings. Hardware stores carry "easy read" versions that are widely available and inexpensive.
 

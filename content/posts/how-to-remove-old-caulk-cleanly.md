@@ -108,7 +108,7 @@ Home maintenance tasks don't have to be hard on your joints. A few simple adjust
 
   * **Use a foam kneeling pad** when working around the base of a tub or toilet
   * **Choose ergonomic tools** with cushioned grips that are easier to hold
-  * **Take regular breaks**, stretch your hands and fingers every fifteen to twenty minutes
+  * **Take regular breaks:** Stretch your hands and fingers every fifteen to twenty minutes
   * **Work in good lighting** so you can clearly see what you're doing without straining
   * **Sit on a shower stool** or portable seat when working on low areas
 

@@ -35,17 +35,17 @@ The tape reinforces seams so they don't crack over time. [Joint compound](https:
 
 Gather everything before you start so you're not running to the hardware store mid-project. The right tools make a real difference.
 
-* **Joint compound (mud)**, pre-mixed or powdered (pre-mixed is easier if you're just starting)
+* **Joint compound (mud):** Pre-mixed or powdered (pre-mixed is easier if you're just starting)
 * **[Drywall tape](https://www.amazon.com/s?k=drywall+tape+paper+mesh&tag=contentportfo-20)**, paper tape or fiberglass mesh tape
 * **6-inch [drywall knife](https://www.amazon.com/s?k=drywall+knife+6+inch+10+inch&tag=contentportfo-20)**, for detail work and first coats
-* **10- to 12-inch drywall knife**, for wider, smoother finish coats
-* **Corner bead**, for outside corners
-* **Mud pan or hawk**, to hold your compound while working
+* **10- to 12-inch drywall knife:** For wider, smoother finish coats
+* **Corner bead:** For outside corners
+* **Mud pan or hawk:** To hold your compound while working
 * **Sanding sponge or 120-grit sandpaper**
-* **Pole sander**, for larger wall areas
-* **Primer**, to seal before painting
+* **Pole sander:** For larger wall areas
+* **Primer:** To seal before painting
 * **Drop cloth and painter's tape**
-* **Bucket of clean water**, for cleaning tools and thinning compound
+* **Bucket of clean water:** For cleaning tools and thinning compound
 
 **Pro Tip:** For your first coat, use "setting-type" compound that hardens chemically rather than by air drying. It shrinks less and you can move to the next coat within 90 minutes. Save the pre-mixed "all-purpose" compound for your second and finish coats.
 

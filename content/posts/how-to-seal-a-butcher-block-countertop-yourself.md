@@ -67,7 +67,7 @@ One specific mistake: don't wet-sand the final pass and then immediately apply o
 This is where patience matters. Flooding on too much at once doesn't speed things up.
 
 1. **Pour a small amount of mineral oil onto the surface.** A quarter-cup covers about 4–6 square feet.
-2. **Rub it in with a clean, lint-free rag**, working with the grain. Cover the entire surface, including the edges and underside if accessible. The underside matters because unsealed wood beneath a sealed top will cup and warp as humidity changes.
+2. **Rub it in with a clean, lint-free rag:** Working with the grain. Cover the entire surface, including the edges and underside if accessible. The underside matters because unsealed wood beneath a sealed top will cup and warp as humidity changes.
 3. **Let it soak for 20–30 minutes.** You'll see dull spots where the wood has absorbed the oil and shiny spots where it hasn't.
 4. **Wipe off any excess** that's still sitting on the surface. Pooled oil doesn't absorb; it just gets tacky.
 5. **Wait 6–8 hours** (or overnight) before the next coat.

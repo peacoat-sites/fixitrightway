@@ -36,16 +36,16 @@ But the money isn't even the best part. There's something genuinely satisfying a
 Before you crack open a paint can, get everything on this list. Nothing derails a painting day faster than realizing you're out of painter's tape.
 
 * **[Interior latex paint](https://www.amazon.com/s?k=interior+latex+paint+gallon&tag=contentportfo-20)**, one gallon covers about 400 square feet
-* **Primer**, you'll need this for dark colors, stained walls, or new drywall
+* **Primer:** You'll need this for dark colors, stained walls, or new drywall
 * **[Roller frame and covers](https://www.amazon.com/s?k=paint+roller+frame+and+covers&tag=contentportfo-20)**, 3/8-inch nap for smooth walls, 1/2-inch for textured
-* **2-inch angled sash brush**, for cutting in edges and corners
+* **2-inch angled sash brush:** For cutting in edges and corners
 * **Paint tray and liner**
 * **[Painter's tape](https://www.amazon.com/s?k=painter%27s+tape+blue+green&tag=contentportfo-20)** (blue or green)
-* **Drop cloths**, canvas beats plastic every time
-* **Putty knife and spackle**, for filling holes and cracks
+* **Drop cloths:** Canvas beats plastic every time
+* **Putty knife and spackle:** For filling holes and cracks
 * **Sandpaper (120-grit)**
 * **Damp cleaning cloths or a sponge**
-* **Extension pole for your roller**, seriously, your back will thank you
+* **Extension pole for your roller:** Seriously, your back will thank you
 * **Ladder or step stool**
 
 Here's where people cheap out and regret it: brushes and rollers. A $3 brush sheds bristles into your finish. A $4 roller leaves lint everywhere. Spend the extra $15 on decent tools and they'll reward you with smooth, clean results that last.

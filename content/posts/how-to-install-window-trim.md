@@ -42,16 +42,16 @@ Gather everything before you start so you're not running back and forth to the h
 Here's what you need:
 
 * **[Measuring tape](https://www.amazon.com/s?k=measuring+tape&tag=contentportfo-20)**, for accurate measurements
-* **Miter saw or miter box with hand saw**, for angled cuts
-* **Nail gun or hammer and finish nails**, 2-inch finish nails work well
-* **Pry bar**, to remove old trim if needed
+* **Miter saw or miter box with hand saw:** For angled cuts
+* **Nail gun or hammer and finish nails:** 2-inch finish nails work well
+* **Pry bar:** To remove old trim if needed
 * **[Wood putty or spackling compound](https://www.amazon.com/s?k=wood+putty&tag=contentportfo-20)**, to fill nail holes
-* **Sandpaper (fine grit)**, to smooth filled areas
-* **Caulk and caulk gun**, to seal gaps
-* **Pencil**, for marking cut lines
-* **Level**, to keep trim straight
-* **Paint or primer**, to finish the trim
-* **Window trim molding**, measure your windows before buying
+* **Sandpaper (fine grit):** To smooth filled areas
+* **Caulk and caulk gun:** To seal gaps
+* **Pencil:** For marking cut lines
+* **Level:** To keep trim straight
+* **Paint or primer:** To finish the trim
+* **Window trim molding:** Measure your windows before buying
 * **Safety glasses and work gloves**
 
 Most of these are available at any hardware store. Buy 10 to 15 percent more trim material than you think you need. Mistakes happen, and extra is always better than running short halfway through.
