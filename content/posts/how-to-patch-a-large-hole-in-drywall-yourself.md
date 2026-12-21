@@ -1,5 +1,5 @@
 ---
-title: "Patch Large Drywall Holes Without Hiring A Pro"
+title: "Patch Large Drywall Holes Without Hiring a Pro"
 date: 2026-07-03T09:47:23.695254+00:00
 draft: false
 description: "Learn how to patch large drywall holes yourself with this step-by-step guide. Discover the tools, materials, and techniques needed for professional-looking repa"
@@ -23,7 +23,7 @@ faqs:
    a: "It is not strictly necessary, but it is recommended anyway. Even a small four-inch hole benefits from a tape base because it reinforces the compound and prevents cracking as the patch settles. It's one extra step that saves rework."
  - q: "What happens if I sand through to the drywall underneath?"
    a: "You'll see the dull paper. Stop sanding, apply another thin coat of compound to cover the exposed paper, let it dry, and sand that. It's a minor setback, not a catastrophe. This is why thin coats matter; you're building a buffer against oversanding."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2026-12-21T20:00:00Z
 ---
 
 Say you find a hole in a bedroom wall. Not a tiny nail hole. A proper gouge, maybe eight inches across, surrounded by drywall dust, the kind of damage that happens when furniture gets moved too aggressively or a stray baseball finds its way indoors. Your first thought might be to call a drywall guy. You don't need to. Skip the three hours of video tutorials and start with the size check: if the hole is under about 12 inches and the studs are intact, this is a DIY job. Call a pro only if the hole is the size of a grapefruit or larger in a way that involves framing, or if you're out of patience.
