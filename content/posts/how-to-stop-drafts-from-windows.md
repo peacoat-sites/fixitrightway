@@ -72,7 +72,7 @@ You probably have half these at home already. Budget $20-$50 total for most stan
 
 Photo by [Cole Ankney](https://unsplash.com/@rcankney?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
 
-You can't fix what you can't find. And trust me, the biggest draft is often somewhere you wouldn't expect.
+You can't fix what you can't find. The biggest draft is often somewhere unexpected.
 
 Here's the inspection:
 

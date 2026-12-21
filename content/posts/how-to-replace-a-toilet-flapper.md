@@ -20,7 +20,7 @@ author_title: "Editorial team"
 author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-Your toilet keeps running long after you flush. That endless hissing sound. The water bill creeping up month after month. You almost certainly don't need to call a plumber for this. Replacing a toilet flapper is genuinely one of the easiest fixes you can do at home, and most people finish it in under 30 minutes.
+Your toilet keeps running long after you flush. That endless hissing sound. The water bill creeping up month after month. You almost certainly don't need to call a plumber for this. Replacing a toilet flapper is one of the easiest fixes to do at home, and most people finish it in under 30 minutes.
 
 ## What Is a Toilet Flapper and Why Does It Matter?
 

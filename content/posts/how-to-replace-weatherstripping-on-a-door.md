@@ -30,7 +30,7 @@ Most homeowners don't discover their weatherstripping is shot until they're stan
 
 There are many different types of weatherstripping, and most hardware store signage steers you toward the wrong one. [Foam tape](https://www.amazon.com/s?k=adhesive-backed+foam+weatherstripping+tape&tag=contentportfo-20) from the discount bin, for example, compresses permanently within a season and basically stops working. Yet it's what most people grab first because it's cheap and looks right. Buying foam tape for a door that gets daily use is one of the most common weatherstripping mistakes. Check the expected lifespan on the package before you buy, and pick a material rated for the traffic your door sees.
 
-The good news: replacing weatherstripping is genuinely a DIY job for most door types. No special tools, no permits, no subcontractors. The only real skill is patience and getting the right material for your specific door situation.
+The good news: replacing weatherstripping is a DIY job for most door types. No special tools, no permits, no subcontractors. The only real skill is patience and getting the right material for your specific door situation.
 
 <div class="kt" style="margin:26px 0;padding:18px 22px;border:1px solid var(--border,#e7e5e4);border-left:4px solid var(--accent,#4338ca);border-radius:12px;background:var(--surface2,#f8fafc)"><div style="font-size:.72rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent,#4338ca);margin-bottom:8px">Key takeaways</div><ul style="margin:0;padding-left:1.15em"><li style="margin:5px 0">Full weatherstripping replacement typically costs $15-60 in materials and takes under 2 hours.</li><li style="margin:5px 0">Foam tape fails within 1-2 seasons; V-strip or door sweeps last 5-10 years with proper installation.</li><li style="margin:5px 0">Measure the gap between door and frame before buying, different gaps need different weatherstripping profiles.</li><li style="margin:5px 0">Bottom of the door (the sweep) is almost always the worst leak point and should be replaced first.</li><li style="margin:5px 0">As of July 2026, a contractor-installed replacement runs $75-$175 per door depending on your region.</li></ul></div>
 
@@ -80,7 +80,7 @@ If the door itself is badly warped, the frame is rotted, or the threshold has he
 
 A properly spec'd contractor for a straightforward weatherstripping job runs $75-$175 per door right now, with most of that being labor. If they're quoting you over $200 for a single standard door with no frame damage, ask what's included. It might be legitimate if they're replacing the threshold too. It might not be.
 
-I'd also say: if you have a steel or fiberglass entry door with a compression seal in a factory-routed channel and that seal is damaged, sometimes it's easier to buy the manufacturer's OEM replacement seal than to figure out the third-party equivalent. Therma-Tru and Pella both sell replacement seals by door model. OEM seals tend to fit more tightly on newer doors.
+It is also worth noting that if a steel or fiberglass entry door has a compression seal in a factory-routed channel and that seal is damaged, it is sometimes easier to buy the manufacturer's OEM replacement seal than to track down the third-party equivalent. Therma-Tru and Pella both sell replacement seals by door model. OEM seals tend to fit more tightly on newer doors.
 
 ## Sources
 

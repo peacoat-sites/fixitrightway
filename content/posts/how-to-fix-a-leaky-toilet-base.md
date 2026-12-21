@@ -47,7 +47,7 @@ The wax ring is a soft wax gasket that sits between the bottom of the toilet and
 
 The flange matters more than people think. A flange that sits more than about a quarter inch below the finished floor surface won't allow the wax ring to compress properly, and you'll get a slow leak no matter how many wax rings you go through. If your tile was installed after the toilet was originally set, there's a decent chance the flange is now sitting low. In that case, a standard wax ring won't cut it and you'll need either a thicker wax ring, a stacked double ring, or a wax-free foam gasket (brands like Fernco and Fluidmaster make these).
 
-A cracked or broken flange is a different problem. If you pull the toilet and find the flange is broken or the mounting ears are snapped off, you'll need to repair or replace it before reinstalling. That can mean anything from a simple repair flange ring ($10–20 at any hardware store) to cutting into the floor to replace the flange entirely. That second scenario is where I'd say most homeowners should bring in a plumber.
+A cracked or broken flange is a different problem. If you pull the toilet and find the flange is broken or the mounting ears are snapped off, you'll need to repair or replace it before reinstalling. That can mean anything from a simple repair flange ring ($10–20 at any hardware store) to cutting into the floor to replace the flange entirely. That second scenario is where most homeowners should bring in a plumber.
 
 ## The Replacement Process, Step by Step
 

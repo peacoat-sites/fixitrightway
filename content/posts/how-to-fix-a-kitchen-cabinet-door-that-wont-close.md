@@ -105,7 +105,7 @@ Those pro labor numbers assume a handyman or cabinet service tech, not a full ca
 
 ## When It Actually IS a Structural Problem
 
-I promised I'd tell you when to stop fiddling. If you've adjusted every hinge, re-secured every screw, and the door still won't sit right, look at the cabinet box itself. Set a level on the top of the cabinet, both front-to-back and side-to-side. Look at the face frame corners with a speed square. If the box has racked (parallelogram instead of rectangle), something moved: the floor settled, the wall shifted, or the original installation was never square.
+Knowing when to stop fiddling saves time. If every hinge has been adjusted, every screw re-secured, and the door still won't sit right, look at the cabinet box itself. Set a level on the top of the cabinet, both front-to-back and side-to-side. Look at the face frame corners with a speed square. If the box has racked (parallelogram instead of rectangle), something moved: the floor settled, the wall shifted, or the original installation was never square.
 
 A racked box can sometimes be corrected by removing the cabinet, shimming it level, and re-securing it to the wall. That's a few hours of work but totally doable if you're comfortable. If the whole run of cabinets is off because the floor has heaved or the wall is bowing, that's a structural conversation with a contractor, not a hinge conversation.
 

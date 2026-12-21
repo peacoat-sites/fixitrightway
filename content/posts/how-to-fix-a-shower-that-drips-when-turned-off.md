@@ -123,6 +123,6 @@ A plumber can typically fix a dripping shower valve in under an hour. The peace 
 
 ## You've Got This
 
-A dripping shower might seem like a small problem, but fixing it is a genuinely satisfying home repair that saves water, money, and stress. Most homeowners can complete this repair in under two hours with the right tools and a bit of patience.
+A dripping shower might seem like a small problem, but fixing it is a satisfying home repair that saves water, money, and stress. Most homeowners can complete this repair in under two hours with the right tools and a bit of patience.
 
 Take it one step at a time, don't rush the reassembly, and test thoroughly before calling the job done. You've got everything you need to tackle this repair with confidence, and your water bill will thank you for it.

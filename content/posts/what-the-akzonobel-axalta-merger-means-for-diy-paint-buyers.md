@@ -53,7 +53,7 @@ If you're a homeowner who does your own painting, the near-term practical concer
 
 A few things worth doing now: if you have a paint match you rely on, buy an extra gallon or two before the merger fully closes and document the exact formula code on your receipt. Tint formulas are stored by retailers, but those databases can get updated when manufacturers push new base formulas. Getting your formula on paper costs nothing.
 
-Also pay attention to Hammerite specifically. It's a niche but genuinely useful product for anyone painting over rust on garden gates, radiators, or metal fixtures. It doesn't have a lot of direct retail competition in its category, and brands in that position sometimes see price increases or reduced can sizes after consolidation, since there's less market pressure to hold the line.
+Also pay attention to Hammerite specifically. It's a niche but useful product for anyone painting over rust on garden gates, radiators, or metal fixtures. It doesn't have a lot of direct retail competition in its category, and brands in that position sometimes see price increases or reduced can sizes after consolidation, since there's less market pressure to hold the line.
 
 ## For Homeowners Hiring Contractors
 

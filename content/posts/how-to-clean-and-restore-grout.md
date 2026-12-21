@@ -149,7 +149,7 @@ Once your grout is clean and sealed, simple habits keep it looking great between
 - [Bailey Alexander](https://unsplash.com/@baileyal3xander?utm_source=seniorstrength&utm_medium=referral)
 
 
-Cleaning grout is one of those home tasks with a genuinely satisfying payoff. With the right tools, a little patience, and the steps above, you can transform tired, dingy tile into something you're actually proud of.
+Cleaning grout is one of those home tasks with a satisfying payoff. With the right tools, a little patience, and the steps above, you can transform tired, dingy tile into something you're actually proud of.
 
 Take your time, work in sections, and don't forget to seal. Your floors have a long, clean life ahead. So do you.
 

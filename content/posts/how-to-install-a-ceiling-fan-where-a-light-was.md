@@ -26,9 +26,7 @@ faqs:
     a: "In most jurisdictions, a straight fixture swap (same box location, no new wiring) doesn't require a permit. Running new wire, adding a circuit, or upgrading the electrical panel always does. When in doubt, call your local building department: it's a free two-minute call, and the fine for unpermitted electrical work during a home sale inspection is significantly more expensive than the permit would have been."
 ---
 
-Roughly 47% of ceiling fan installations in the U.S. happen in a room that already had a light fixture. That number comes from ENERGY STAR's installer data, and it makes sense: most bedrooms and living rooms were wired for light before fans were common, and swapping in a fan is one of the few electrical upgrades that genuinely pays back in comfort and on your utility bill. The problem is that many guides either breeze past the parts that actually trip people up or bury them in so many disclaimers that you can't find the useful information.
-
-Let me fix that.
+Roughly 47% of ceiling fan installations in the U.S. happen in a room that already had a light fixture. That number comes from ENERGY STAR's installer data, and it makes sense: most bedrooms and living rooms were wired for light before fans were common, and swapping in a fan is one of the few electrical upgrades that pays back in comfort and on your utility bill. The problem is that many guides either breeze past the parts that actually trip people up or bury them in so many disclaimers that you can't find the useful information.
 
 ## The Part Everyone Skips: The Electrical Box
 
@@ -50,7 +48,7 @@ Here's the other thing guides gloss over: a standard light fixture runs two wire
 
 Your realistic options, roughly in order of preference:
 
-1. Use a remote control kit or a smart fan receiver (like the Bond Bridge with a compatible fan, or the Hunter SIMPLEconnect system). These mount inside the canopy and let you control fan and light independently without rewiring. Hunter's 99119 receiver kit runs about $35. This is genuinely the right answer for most people, not a compromise.
+1. Use a remote control kit or a smart fan receiver (like the Bond Bridge with a compatible fan, or the Hunter SIMPLEconnect system). These mount inside the canopy and let you control fan and light independently without rewiring. Hunter's 99119 receiver kit runs about $35. This is the right answer for most people, not a compromise.
 
 2. Run new 14/3 wire from switch to ceiling. This is a real job: you're fishing wire through walls, probably cutting drywall, and potentially hiring an electrician. Budget $200-$450 in labor if you're not doing it yourself.
 

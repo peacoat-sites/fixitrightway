@@ -78,7 +78,7 @@ Start with the longest, straightest wall in the room. This is your control piece
 
 **Step 1: Mark your studs.** Run the stud finder across the bottom of the wall at about 4 inches off the floor, mark with a pencil. Also find the bottom wall plate, which runs horizontally along the base of the wall and is solid backing every inch of the way. You can always nail into the plate.
 
-**Step 2: Cut your first piece slightly long.** I mean by about 1/16 inch. You can trim it down; you can't add material back. Test fit before nailing.
+**Step 2: Cut your first piece slightly long.** That means by about 1/16 inch. You can trim it down; you can't add material back. Test fit before nailing.
 
 **Step 3: Nail the piece to the studs first, then the plate.** Set your nailer at an angle, driving nails toward the stud at about 30 to 40 degrees. For MDF, use 15-gauge 2-inch nails into studs and 1.5-inch nails into the plate. MDF will split if your nails are too close to the end, so stay at least 2 inches from end cuts.
 
@@ -92,11 +92,11 @@ A second worked example: a first-time DIYer named Keisha installed 280 linear fe
 
 These numbers reflect a 350-linear-foot house, which is typical for a 3-bedroom home. The DIY material figure assumes MDF baseboard at around $1.20 per linear foot average, plus nails, caulk, sandpaper, and two quarts of trim paint. If you already own a finish nailer, your out-of-pocket drops further.
 
-One honest caveat on the pro-cost figures: in high cost-of-living metros (Seattle, Boston, the Bay Area), professional trim carpenter rates run higher than the national average HomeAdvisor tracks. I don't have current 2026 localized data for every market, so check multiple local quotes if you're trying to benchmark your own area.
+One honest caveat on the pro-cost figures: in high cost-of-living metros (Seattle, Boston, the Bay Area), professional trim carpenter rates run higher than the national average HomeAdvisor tracks. Current 2026 localized data is not available for every market, so check multiple local quotes when benchmarking a specific area.
 
 ## When to Call a Pro Anyway
 
-There are situations where I'd tell you not to bother doing it yourself. Crown molding combined with baseboard in rooms with cathedral ceilings or highly irregular walls: the compound angle cuts require either very precise math or a lot of experience, and a botched inside corner on 12-foot cathedral walls is a painful mistake. If your floors have significant slope or your walls have substantial waves or bows, a finish carpenter with coping saws and 20 years of experience will get a result you can't match as a beginner.
+There are situations where doing it yourself is not worth the trouble. Crown molding combined with baseboard in rooms with cathedral ceilings or highly irregular walls: the compound angle cuts require either very precise math or a lot of experience, and a botched inside corner on 12-foot cathedral walls is a painful mistake. If your floors have significant slope or your walls have substantial waves or bows, a finish carpenter with coping saws and 20 years of experience will get a result a beginner can't match.
 
 Also: if the room involves door and window casings that need to integrate with the baseboard (which means cutting return pieces, dealing with different trim depths, and sometimes scribing), that's a more complex project than "just baseboard" and it's worth at least getting a pro quote before assuming you can do it all.
 

@@ -17,7 +17,7 @@ lastmod: 2026-07-08
 
 Most home repair coverage right now is asking "which AI app is best?" That's the wrong question. The better one: do these tools actually change anything for a homeowner standing in front of a failing water heater at 7pm, or are they just a prettier way to Google?
 
-The honest answer, in July 2026, is that a few of them genuinely do change things. And the timing matters.
+The honest answer, in July 2026, is that a few of them do change things. And the timing matters.
 
 Labor costs are still punishing. DIY confidence has hit a level the industry hasn't seen before. The Farnsworth Group's Q3 2025 data found that the top reason homeowners do their own repairs is no longer money. It's competence: "I'm able to do the work myself." Two-thirds still cite cost savings, but confidence has overtaken it as the primary driver. That's a real shift. These new diagnostic tools didn't create that attitude, but they're landing at exactly the right moment to accelerate it.
 

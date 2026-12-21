@@ -36,13 +36,13 @@ So yes. Seal it. And yes, you can absolutely do it yourself.
 
 Before you buy anything, you need to know what type of concrete you're working with and what condition it's in. This is where most DIYers go wrong: assuming all concrete sealers are roughly equivalent and that surface prep is just a suggestion. It is not a suggestion. Surface prep is 80% of the job.
 
-New concrete needs to cure fully before sealing. That means waiting at least 28 days, and in cooler weather I'd push it to 60. Seal too early and you trap moisture, which causes the sealer to cloud, peel, or bubble within a season. If you're working with existing concrete, you're looking for a surface that's structurally sound, clean, and dry. Any active cracks wider than about 1/8 inch need to be filled first. Products like [Sikaflex Self-Leveling Sealant](https://www.amazon.com/s?k=sikaflex+self-leveling+sealant&tag=contentportfo-20) (around $11 per 10-ounce tube at most big-box stores) work well for this. For narrower hairline cracks, many penetrating sealers will handle them on their own.
+New concrete needs to cure fully before sealing. That means waiting at least 28 days, and in cooler weather extending that to 60 is advisable. Seal too early and you trap moisture, which causes the sealer to cloud, peel, or bubble within a season. If you're working with existing concrete, you're looking for a surface that's structurally sound, clean, and dry. Any active cracks wider than about 1/8 inch need to be filled first. Products like [Sikaflex Self-Leveling Sealant](https://www.amazon.com/s?k=sikaflex+self-leveling+sealant&tag=contentportfo-20) (around $11 per 10-ounce tube at most big-box stores) work well for this. For narrower hairline cracks, many penetrating sealers will handle them on their own.
 
 The other thing you need to check: is there an old sealer already on the surface? Pour a small amount of water on the concrete. If it beads up, there's a sealer present. If it absorbs quickly, you're working with raw or nearly raw concrete. This changes your product selection entirely.
 
 ## Choosing the Right Sealer
 
-This is where the industry muddies the water, so let me cut through it.
+This is where the industry muddies the water, so here is a clearer breakdown.
 
 There are two fundamental categories: penetrating sealers and topical sealers. They do different things, and the "right" choice depends on your climate, your concrete's condition, and what you want the finished surface to look like.
 
@@ -84,7 +84,7 @@ For penetrating sealers, a pump-up garden sprayer works beautifully. Apply in tw
 
 For topical sealers, a 3/8-inch nap roller works well on smooth concrete; a 1/2-inch nap for broom-finished surfaces. Thin coats. Two thin coats beat one thick one every single time. Thick coats trap solvents and air, which causes bubbling and haziness. Apply the second coat when the first is tacky but not fully cured, usually two to four hours depending on temperature and humidity. Work in sections and maintain a wet edge to avoid lap marks.
 
-Keep foot traffic off for 24 hours, vehicle traffic off for at least 72 hours. If you're applying a solvent-based product, ventilate well and keep ignition sources away. This isn't just label-reading caution; the fumes from solvent-based acrylics are genuinely flammable.
+Keep foot traffic off for 24 hours, vehicle traffic off for at least 72 hours. If you're applying a solvent-based product, ventilate well and keep ignition sources away. This isn't just label-reading caution; the fumes from solvent-based acrylics are flammable.
 
 One thing that becomes clear with experience: don't seal in direct summer sun if you can help it. The surface gets too hot, the solvent flashes off too fast, and you'll get a milky, uneven finish. Early morning application is ideal.
 

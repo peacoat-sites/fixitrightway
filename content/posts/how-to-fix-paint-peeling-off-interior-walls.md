@@ -22,7 +22,7 @@ faqs:
  - q: "What's the best primer for peeling paint repairs?"
    a: "For most interior situations, Zinsser Bulls Eye 1-2-3 (water-based, easy cleanup) is a solid choice. For problem surfaces, anything that was oil-based, heavily glossy, or has had moisture exposure, step up to Zinsser BIN shellac-based primer. It's stronger, bonds more aggressively, and seals stains better. The tradeoff is that it requires denatured alcohol for cleanup and has a stronger odor."
  - q: "How long should I wait before painting over primer?"
-   a: "Check the specific product label, but most latex primers are ready for topcoat in one to two hours under normal conditions (70 degrees, moderate humidity). Shellac-based primers like BIN can be recoated in 45 minutes. What I'd actually recommend: don't rush it. Give it the full dry time, lightly sand with 220-grit to knock down any raised grain, dust it off, and then paint. That last light sand makes a real difference in how smooth the final coat looks."
+   a: "Check the specific product label, but most latex primers are ready for topcoat in one to two hours under normal conditions (70 degrees, moderate humidity). Shellac-based primers like BIN can be recoated in 45 minutes. The better approach is to not rush it. Give it the full dry time, lightly sand with 220-grit to knock down any raised grain, dust it off, and then paint. That last light sand makes a real difference in how smooth the final coat looks."
 lastmod: 2026-11-16T16:00:00Z
 ---
 Peeling paint is one of those problems that starts small enough to ignore and then becomes a larger issue. Paint can fail within months of application or hold up for decades. The difference almost always comes down to prep and moisture, not paint brand.
@@ -61,13 +61,13 @@ Budget-wise: a typical 10-by-12-foot room repair, assuming no major moisture dam
 
 This is where the work actually happens.
 
-**Step 1: Remove all the loose paint.** Don't just scrape what's obviously peeling. Use your putty knife to test the edges and go until you hit something genuinely stuck. If you only scrape the obvious stuff, you're repainting over a section that's waiting to let go. Be aggressive here. The more you remove now, the better your repair holds.
+**Step 1: Remove all the loose paint.** Don't just scrape what's obviously peeling. Use a putty knife to test the edges and keep going until reaching something firmly stuck. If only the obvious stuff gets scraped, the repaint will cover a section that's waiting to let go. Be aggressive here. The more that gets removed now, the better the repair holds.
 
 For larger or stubborn areas, a heat gun like the [Wagner HT1000](https://www.amazon.com/s?k=wagner+ht1000+heat+gun&tag=contentportfo-20) ($30) softens the paint and makes removal easier without the muscle required for dry scraping. Keep it moving so you don't scorch the drywall.
 
 **Step 2: Repair the surface.** Once you've scraped, you'll probably have a ragged edge where the peeling paint meets what's still adhered. Sand it down with 120-grit until the transition is smooth. Then fill any divots, gouges, or low spots with lightweight joint compound. Sheetrock Plus 3 Lightweight ($12 for a small tub) dries faster and sands easier than standard compound. Apply it thin, let it dry fully, sand with 220-grit, and repeat if needed. You're not building up a thick layer. You're making the wall flat.
 
-Matching texture after patching is the genuinely hard part. Orange peel works fine with a can of spray texture like Homax Orange Peel ($8 to $10). Knockdown is trickier and usually requires practice. If you've never done it before, test on cardboard first. Don't practice on the wall.
+Matching texture after patching is the hard part. Orange peel works fine with a can of spray texture like Homax Orange Peel ($8 to $10). Knockdown is trickier and usually requires practice. If you've never done it before, test on cardboard first. Don't practice on the wall.
 
 **Step 3: Clean before you prime.** This step gets skipped constantly. Wipe the entire repaired area with a slightly damp cloth to remove all dust. In kitchens or near cooking surfaces, use a degreaser like TSP substitute first, rinse, and let it dry completely. You'd be shocked how many adhesion failures come from dust that somebody primed over without thinking.
 
@@ -77,7 +77,7 @@ Matching texture after patching is the genuinely hard part. Orange peel works fi
 
 ## When Moisture Is the Real Problem
 
-I need to spend more time here because this is where people spend money and still fail.
+This step deserves more time because it is where people spend money and still fail.
 
 If moisture is causing peeling, you cannot paint your way out of it. For example, a bathroom ceiling can fail repeatedly if the exhaust fan vents into the attic instead of outside. The fix requires addressing the moisture source, such as running a flex duct to the soffit vent, not repainting.
 
@@ -93,13 +93,13 @@ If the drywall has gone soft, bubbled, or shows mold, paint and primer won't fix
 
 - [Saifee Art](https://www.pexels.com/@saifee-art-1727821618)
 
-The vast majority of peeling paint repairs are genuinely DIY-able. But some situations warrant a professional.
+The vast majority of peeling paint repairs are DIY-able. But some situations warrant a professional.
 
 If you find mold behind the peeling paint, stop. Don't keep scraping and spreading it. Mold remediation in a contained area isn't necessarily expensive ($500 to $1,500 for a small bathroom depending on your market), but doing it wrong creates a much bigger and more expensive problem.
 
 If you're in a home built before 1978 and doing significant scraping or sanding, test for lead paint first. A 3M LeadCheck swab costs about $10 at most hardware stores. If it tests positive, the EPA's Renovation, Repair and Painting rule applies. You don't necessarily have to hire a certified firm for minor repairs, but you do need to follow containment and cleanup procedures. The EPA website has plain-language guidance.
 
-And if peeling happens throughout an entire house and you genuinely can't identify the moisture source, a home inspector or a moisture specialist can save you a lot of wasted effort. Many waterproofing companies will do a free assessment.
+And if peeling happens throughout an entire house and the moisture source can't be identified, a home inspector or a moisture specialist can save a lot of wasted effort. Many waterproofing companies will do a free assessment.
 
 ---
 

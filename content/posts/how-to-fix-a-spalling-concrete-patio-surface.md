@@ -53,7 +53,7 @@ This is where most homeowners go wrong. They grab a bag of generic concrete mix 
 | Self-leveling underlayment | Larger flat areas needing a leveled top coat | 1/4" to 1" | $35–$60 per bag | Moderate |
 | Epoxy injection/structural repair | Cracks wider than 1/2", structural damage | N/A | $50–$150+ per kit | No, hire a pro |
 
-Quikrete Concrete Resurfacer and similar products from Sakrete are genuinely good for patios with widespread shallow spalling. They're polymer-modified, bond well to properly prepared surfaces, and can be applied thin. For isolated pits, a vinyl or acrylic-modified repair mortar does the job without requiring you to resurface the entire slab.
+Quikrete Concrete Resurfacer and similar products from Sakrete are well suited to patios with widespread shallow spalling. They're polymer-modified, bond well to properly prepared surfaces, and can be applied thin. For isolated pits, a vinyl or acrylic-modified repair mortar does the job without requiring you to resurface the entire slab.
 
 One common misconception: "more is better" with patching compounds. Applying a thicker-than-recommended layer doesn't make the repair stronger. It often traps moisture and causes the patch to crack as it cures.
 

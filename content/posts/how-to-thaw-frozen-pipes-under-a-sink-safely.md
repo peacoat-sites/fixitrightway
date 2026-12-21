@@ -49,9 +49,9 @@ If the pipe looks intact, you're good to proceed.
 | Heat lamp/space heater | 30-45 minutes | Unknown frozen location, hands-off approach | Safe |
 | Warm water pour | 10-15 minutes | Exposed copper or galvanized pipes | Safe |
 
-The goal is slow, even heat applied to the section of pipe that's frozen. The most common mistake is going straight for a propane torch. Don't. Under a sink, you've almost certainly got wood cabinetry, particle board shelving, cleaning supplies, and other flammable stuff within inches of the pipe. Open flame in that space is genuinely dangerous, and it also heats the pipe too fast and unevenly, which can crack it even without a pre-existing split. If you're tempted to reach for a torch, reach for a hair dryer instead.
+The goal is slow, even heat applied to the section of pipe that's frozen. The most common mistake is going straight for a propane torch. Don't. Under a sink, you've almost certainly got wood cabinetry, particle board shelving, cleaning supplies, and other flammable stuff within inches of the pipe. Open flame in that space is dangerous, and it also heats the pipe too fast and unevenly, which can crack it even without a pre-existing split. If you're tempted to reach for a torch, reach for a hair dryer instead.
 
-Here's what actually works, in order of what I'd reach for first:
+Here's what actually works, in order of what to reach for first:
 
 A hair dryer on its highest setting is the right tool for most of these situations. Point it at the frozen section and work from the faucet end toward the wall, which lets water escape as it melts rather than trapping steam pressure in the middle. Keep it moving. Don't hold it six inches from one spot for two minutes straight. You're warming the pipe, not soldering it.
 
@@ -59,7 +59,7 @@ A heating pad wrapped around the pipe works especially well for longer frozen se
 
 Heat lamp or space heater positioned to warm the general area works too, particularly if you can't identify the exact frozen spot. Open the cabinet doors, point a ceramic space heater at the interior from a couple feet away, and give it 30 to 45 minutes. This is slower but hands-off, which has its own appeal at 6 a.m.
 
-One thing that genuinely surprises people: warm (not hot) water poured over the pipe, caught with towels underneath, can work reasonably well on exposed copper or galvanized pipes. It's low-tech and it works. Just have something down to soak up the water, because it'll go everywhere.
+One thing that surprises people: warm (not hot) water poured over the pipe, caught with towels underneath, can work reasonably well on exposed copper or galvanized pipes. It's low-tech and it works. Just have something down to soak up the water, because it'll go everywhere.
 
 Throughout all of this, keep the faucet open. Even a small drip means water is moving, which means the thaw is working. The pressure release also reduces the risk of the pipe splitting if there's any weak spot you didn't notice.
 
@@ -79,7 +79,7 @@ The first thing you do when water starts flowing is check every connection point
 
 Then address the actual problem: why was that pipe cold enough to freeze?
 
-Open cabinet doors under sinks on exterior walls during cold snaps. This sounds almost too simple, but it genuinely works because it lets the heated air from the room reach the pipes. If you've got a bathroom vanity on an exterior wall that's frozen twice now, it's worth having someone add some insulation behind the cabinet back panel. That's a two-hour job and about $30 in foam insulation.
+Open cabinet doors under sinks on exterior walls during cold snaps. This sounds almost too simple, but it works because it lets the heated air from the room reach the pipes. If you've got a bathroom vanity on an exterior wall that's frozen twice now, it's worth having someone add some insulation behind the cabinet back panel. That's a two-hour job and about $30 in foam insulation.
 
 [Pipe insulation sleeves](https://www.amazon.com/s?k=pipe+insulation+foam+sleeves&tag=contentportfo-20) (the foam tube kind you find at any hardware store, about $4 for six feet of 1/2-inch) are worth putting on any pipe run that's remotely close to an exterior wall or unheated space. Put them on in October, not January.
 
@@ -91,7 +91,7 @@ Plug-in pipe heating cables are a legitimate solution for chronic problem spots.
 
 - [Magda Ehlers](https://www.pexels.com/@magda-ehlers-pexels)
 
-Most freeze-prevention advice focuses on insulation, and insulation is good, but I'd argue that the more important variable is air movement. A pipe surrounded by still, cold air in a sealed cabinet will freeze faster than a pipe with the same amount of insulation but a crack of warm air getting to it. This is why opening cabinet doors works so well and why closing up every gap in your cabinet's exterior wall backing can sometimes make things worse, not better.
+Most freeze-prevention advice focuses on insulation, and insulation is good, but the more important variable is arguably air movement. A pipe surrounded by still, cold air in a sealed cabinet will freeze faster than a pipe with the same amount of insulation but a crack of warm air getting to it. This is why opening cabinet doors works so well and why closing up every gap in your cabinet's exterior wall backing can sometimes make things worse, not better.
 
 The traditional advice to "seal drafts" under kitchen sinks to keep cold air out is correct when the cold air is coming from outside (around pipe penetrations through the exterior wall, for example). But sometimes homeowners go further and fully seal the cabinet interior from the room, which cuts off the warm indoor air that was keeping the pipe from freezing. The goal is to block outside cold air while allowing indoor warm air to circulate. It's a subtle distinction but it matters.
 

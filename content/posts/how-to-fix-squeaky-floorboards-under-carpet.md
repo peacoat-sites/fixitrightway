@@ -98,7 +98,7 @@ The last row on that table deserves some explanation. If you have a large area o
 
 ## When to Call a Pro (and When You Don't Need To)
 
-This repair genuinely is DIY-friendly for most homeowners. No permit is required. No licensed trade is mandated. The tools are inexpensive and forgiving.
+This repair is DIY-friendly for most homeowners. No permit is required. No licensed trade is mandated. The tools are inexpensive and forgiving.
 
 That said, call a flooring contractor or structural inspector if:
 

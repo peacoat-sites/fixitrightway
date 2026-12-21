@@ -72,7 +72,7 @@ One common way this job goes wrong: forcing a bead back on while the glass is sl
 
 ## The DIY Line
 
-Don't attempt IGU replacement on windows above the first floor without staging or a helper. Working off a ladder with a piece of glass is genuinely dangerous, and the glass alone is an awkward load. On upper-story windows, hire it out. The labor isn't expensive, and it's not the place to prove a point.
+Don't attempt IGU replacement on windows above the first floor without staging or a helper. Working off a ladder with a piece of glass is dangerous, and the glass alone is an awkward load. On upper-story windows, hire it out. The labor isn't expensive, and it's not the place to prove a point.
 
 Also, if your window is under a manufacturer warranty (some vinyl windows carry 20-year warranties on the IGU seal specifically), call the manufacturer before you touch anything. A failed IGU seal on a window that's only eight years old might be a warranty replacement. Drilling defogging holes can void the warranty, so check the terms before attempting any repairs.
 

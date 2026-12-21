@@ -21,7 +21,7 @@ faqs:
   - q: "How wide a gap can caulk fill without cracking?"
     a: "Standard paintable caulk handles gaps up to about 1/4' reliably on its own. Anything wider than that needs backer rod pressed in first to give the caulk support and keep the fill depth shallow enough to stay flexible. Don't try to fill a half-inch gap with caulk alone."
   - q: "Can I paint over caulk right away?"
-    a: "Technically, most latex caulks say they're paintable in 30 minutes, but I'd wait at least 2 hours and ideally overnight. Painting before the caulk finishes curing causes the paint film to wrinkle as the caulk shrinks and moves underneath it."
+    a: "Technically, most latex caulks say they're paintable in 30 minutes, but waiting at least 2 hours, and ideally overnight, is the safer approach. Painting before the caulk finishes curing causes the paint film to wrinkle as the caulk shrinks and moves underneath it."
   - q: "Why does my caulk keep cracking after a few months?"
     a: "The three most common reasons: you painted too soon, the gap was too wide without backer rod, or you used the wrong product (painter's putty or a rigid caulk in a high-movement area). Check all three before redoing the job."
 ---

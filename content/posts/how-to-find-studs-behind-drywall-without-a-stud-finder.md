@@ -52,7 +52,7 @@ Outlets and switches throw people off. They're almost always mounted to the side
 
 ## The Knock Test (and Why Most People Do It Wrong)
 
-Knocking on drywall to find studs sounds like folk wisdom, but it genuinely works once you understand what you're listening for. The problem is that most people knock with their knuckles flat, like they're rapping on a door. That gives you a dull thud everywhere and tells you almost nothing.
+Knocking on drywall to find studs sounds like folk wisdom, but it works once the listener understands what to listen for. The problem is that most people knock with their knuckles flat, like they're rapping on a door. That gives a dull thud everywhere and reveals almost nothing.
 
 Try this instead. Use just one knuckle, the middle one, and make a sharp percussive tap. You're not listening for a hollow vs. solid difference, exactly. You're listening for a dead thud versus a slight resonance. Between studs, the drywall has some give and bounce to the sound. Over a stud, it's flatter, deader, with less vibration.
 
@@ -76,7 +76,7 @@ Once you've identified a likely stud location using measurements and the knock t
 
 Take a 2-inch finish nail (the skinny ones, 16-gauge or smaller) and drive it into the wall at an angle where you think the stud is. The hole it leaves is tiny and easily patched with a dab of [spackling](https://www.amazon.com/s?k=spackling+paste+wall+repair&tag=contentportfo-20). If the nail hits something solid at about 1/2 inch depth (through the drywall), you've got your stud. If it just keeps going without resistance until it pokes through the back, you're between studs.
 
-Some people are squeamish about putting holes in their walls. I get it. But a tiny finish nail hole is invisible after one pass with a putty knife and takes about 10 seconds to fix. This is always better than discovering you missed the stud after you've driven a 3-inch screw into nothing and now need to patch a much bigger problem.
+Some people are squeamish about putting holes in their walls. That concern is understandable. But a tiny finish nail hole is invisible after one pass with a putty knife and takes about 10 seconds to fix. This is always better than discovering the stud was missed after driving a 3-inch screw into nothing, which leaves a much bigger problem to patch.
 
 Probe a half inch to either side of your target if you miss on the first try. Once you find the edge of the stud, the center is typically 3/4 inch in from there (standard 2x4 framing is 1.5 inches wide).
 
@@ -92,7 +92,7 @@ In plaster construction, lean almost entirely on the measurement method. Find a 
 
 Wiring runs are another clue worth watching for. Electricians typically drill through the center of studs, but outlet boxes attach to the side of a stud. In finished walls you can sometimes see where an electrical run goes and trace it back to a stud location.
 
-One more thing: if you're trying to find studs in a tile bathroom or a wall with paneling over the drywall, most of the methods above won't work cleanly. That's genuinely a case where either a quality electronic stud finder (the Zircon StudSensor e50 at around $25 does fine for most people) or a more invasive approach might be worth it.
+One more thing: if you're trying to find studs in a tile bathroom or a wall with paneling over the drywall, most of the methods above won't work cleanly. That's a case where either a quality electronic stud finder (the Zircon StudSensor e50 at around $25 does fine for most people) or a more invasive approach might be worth it.
 
 ---
 

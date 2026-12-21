@@ -22,7 +22,7 @@ faqs:
   - q: "Why does my new switch make a slight buzzing sound?"
     a: "Usually this happens with dimmer switches when they're not compatible with the type of bulb in the fixture. LED bulbs in particular require dimmers rated for LED loads. Check the dimmer's packaging for compatibility and make sure your bulbs aren't the culprit. A faint buzz from a standard toggle switch can also indicate a loose connection worth re-checking."
   - q: "Can I replace a regular switch with a smart switch myself?"
-    a: "Often, yes, but smart switches almost always require a neutral wire in the box, and older homes sometimes don't have one at the switch location. Check whether your box has a white wire connected (not just tucked back unused) before buying. Lutron's Caseta line is one of the few that can work without a neutral, which is why I recommend it for older homes."
+    a: "Often, yes, but smart switches almost always require a neutral wire in the box, and older homes sometimes don't have one at the switch location. Check whether your box has a white wire connected (not just tucked back unused) before buying. Lutron's Caseta line is one of the few that can work without a neutral, which makes it a common recommendation for older homes."
 lastmod: 2026-11-16T16:00:00Z
 ---
 
@@ -54,7 +54,7 @@ After that, grab a [non-contact voltage tester](https://www.amazon.com/s?k=non-c
 
 Most light switches in American homes built after the 1960s follow a pretty predictable pattern. You'll open the switch box and find a black wire (hot), a white wire (neutral, though in switch loops it's sometimes used as a hot), a bare copper or green wire (ground), and occasionally a red wire in a three-way setup.
 
-Standard single-pole switches, the kind that control a light from one location, are by far the most common. If you have two switches that control the same light from different ends of a hallway or room, those are three-way switches, and they're a different animal entirely. I'll get to those.
+Standard single-pole switches, the kind that control a light from one location, are by far the most common. Two switches that control the same light from different ends of a hallway or room are three-way switches, and they're a different animal entirely. They are covered below.
 
 Before you buy a replacement switch, check what you've got:
 
@@ -106,7 +106,7 @@ For example, replacing both three-way switches on a staircase landing is a manag
 
 ## When You Should Stop and Call an Electrician
 
-Some situations genuinely aren't DIY territory.
+Some situations aren't DIY territory.
 
 If you open the box and find aluminum wiring (it'll look silver instead of copper, and may be labeled AL on the sheathing), stop. Aluminum wiring requires special switches rated for aluminum, and connections require anti-oxidant compound to prevent fire risk. This is less common in homes built after the mid-1970s, but it exists.
 

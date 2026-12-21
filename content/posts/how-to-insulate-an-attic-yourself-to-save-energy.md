@@ -18,7 +18,7 @@ faqs:
  - q: "Do I need a permit to insulate my attic?"
    a: "In most jurisdictions, no permit is required for adding insulation. It's worth a two-minute call to your local building department to confirm, since rules vary by city and county. Some areas require permits for new construction or full gut-rehab, but adding insulation to an existing attic almost never triggers one for a straightforward job."
  - q: "Is spray foam worth it in the attic instead of blown-in?"
-   a: "Open-cell spray foam runs $1.00 to $1.50 per board foot installed, and closed-cell runs $1.50 to $3.00. Blown-in cellulose or fiberglass is a fraction of that cost. Spray foam is genuinely superior in some situations, particularly if you want to condition the attic space or if you have complex roof geometry. But for a standard vented attic with accessible floor joists, blown-in insulation is perfectly effective and there's no performance reason to spend three times as much."
+   a: "Open-cell spray foam runs $1.00 to $1.50 per board foot installed, and closed-cell runs $1.50 to $3.00. Blown-in cellulose or fiberglass is a fraction of that cost. Spray foam is superior in some situations, particularly if you want to condition the attic space or if you have complex roof geometry. But for a standard vented attic with accessible floor joists, blown-in insulation is perfectly effective and there's no performance reason to spend three times as much."
 author: "Fix It Right Way Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
@@ -49,7 +49,7 @@ For most of the country, the DOE recommends attics be insulated to R-38 to R-60.
 - Blown-in cellulose (GreenFiber is a common brand): R-3.7 per inch, meaning about 10 to 11 inches for R-38
 - Fiberglass batts: R-3 per inch for the standard stuff
 
-I personally like blown-in cellulose for most DIY attic jobs. It's made from recycled paper, treated with borate as a fire retardant, fills gaps and odd-shaped spaces better than batts, and it's cheaper per R-value than fiberglass. A bag of GreenFiber loose-fill cellulose at Home Depot runs about $11 and covers roughly 40 square feet at R-19. Most stores will also rent you the blower machine for free if you buy a minimum number of bags, usually 10 to 15.
+Blown-in cellulose is a popular choice for most DIY attic jobs. It's made from recycled paper, treated with borate as a fire retardant, fills gaps and odd-shaped spaces better than batts, and it's cheaper per R-value than fiberglass. A bag of GreenFiber loose-fill cellulose at Home Depot runs about $11 and covers roughly 40 square feet at R-19. Most stores will also rent out the blower machine for free with the purchase of a minimum number of bags, usually 10 to 15.
 
 One thing to check before you calculate: is your attic floor accessible? Finished floorboards aren't common in attics, but sometimes there's plywood over part of it for storage. If you've got stored stuff up there and want to keep that space usable, blown-in insulation will make it harder. You could build a raised platform system (2x6 sleepers running perpendicular to the joists, then plywood on top) to preserve storage space while still getting deep insulation. That adds cost and time, but it's worth considering if you use the space regularly.
 
@@ -81,7 +81,7 @@ Once the air sealing is done, the insulating itself is pretty satisfying. Here's
 
 **Blowing the material:** Start at the far end of the attic, away from the hatch, and work your way back toward the opening. Hold the hose end low, close to the floor surface or existing insulation. Keep it moving. Don't let it dwell in one spot or you'll get uneven piles. Build up in passes rather than trying to get full depth on the first pass.
 
-Two-person operation is easier but genuinely not required. Most rental machines have a simple cord switch you can use to pause it while you reload if you're working solo.
+Two-person operation is easier but not required. Most rental machines have a simple cord switch you can use to pause it while you reload if you're working solo.
 
 **Covering the hatch:** Don't forget to insulate the attic hatch cover itself before you come back down. A pre-made attic stair cover like the Battic Door Energy Conservation cover (around $115 on Amazon) is a nice option if you have pull-down attic stairs. If it's just a hatch, rigid foam glued to the back of the panel with some weatherstripping on the frame gets you there.
 
@@ -93,9 +93,9 @@ Total cost for a 1,200 square foot attic going from R-7 to R-38 with blown cellu
 
 - [Raymond Petrik](https://www.pexels.com/@raymond-petrik-1448389535)
 
-Yes, actually. A few situations where I'd hire it out or at minimum get professional advice:
+Yes, actually. A few situations call for hiring it out or, at minimum, getting professional advice:
 
-If you have vermiculite or any suspect material in the existing insulation. If the attic has evidence of a moisture problem, staining on the roof sheathing, soft spots, any black mold. If you have spray foam already in the attic and you're not sure what type it is. If the space is genuinely inaccessible or a very tight scissor-truss situation with almost no room to work. And if you have buried knob-and-tube wiring (common in homes built before 1940), you'll want an electrician to evaluate it before you cover it with insulation. The old wiring needs to breathe and can overheat when covered.
+If you have vermiculite or any suspect material in the existing insulation. If the attic has evidence of a moisture problem, staining on the roof sheathing, soft spots, any black mold. If you have spray foam already in the attic and you're not sure what type it is. If the space is inaccessible or a very tight scissor-truss situation with almost no room to work. And if you have buried knob-and-tube wiring (common in homes built before 1940), you'll want an electrician to evaluate it before you cover it with insulation. The old wiring needs to breathe and can overheat when covered.
 
 Blown-in insulation is also a legitimate option for professionals to install in walls through a process called dense-pack, where they drill holes and pressure-pack cellulose in. That's not really a DIY job. It requires special equipment and technique. But attic floors? You can do this.
 

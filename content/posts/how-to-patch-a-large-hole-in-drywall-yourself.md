@@ -20,19 +20,19 @@ faqs:
  - q: "What if my patch cracks after I painted it?"
    a: "This usually means the compound underneath wasn't fully cured or you applied paint too thick. Let the crack dry completely (if it's still new), sand it lightly, apply a thin coat of compound, sand again, prime, and paint. Likely a one-hour fix. To avoid it the first time: let full cure time pass, use thin coats, and don't paint until you're absolutely sure everything is set."
  - q: "Do I need to tape holes smaller than six inches?"
-   a: "You don't technically need to, but I'd recommend it anyway. Even a small four-inch hole benefits from a tape base because it reinforces the compound and prevents cracking as the patch settles. It's one extra step that saves rework."
+   a: "It is not strictly necessary, but it is recommended anyway. Even a small four-inch hole benefits from a tape base because it reinforces the compound and prevents cracking as the patch settles. It's one extra step that saves rework."
  - q: "What happens if I sand through to the drywall underneath?"
    a: "You'll see the dull paper. Stop sanding, apply another thin coat of compound to cover the exposed paper, let it dry, and sand that. It's a minor setback, not a catastrophe. This is why thin coats matter; you're building a buffer against oversanding."
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Say you find a hole in a bedroom wall. Not a tiny nail hole. A proper gouge, maybe eight inches across, surrounded by drywall dust, the kind of damage that happens when furniture gets moved too aggressively or a stray baseball finds its way indoors. Your first thought might be to call a drywall guy. You don't need to. Skip the three hours of video tutorials and start with the size check: if the hole is under about 12 inches and the studs are intact, this is a DIY job. Call a pro only if the hole is the size of a grapefruit or larger in a way that involves framing, or if you're genuinely out of patience.
+Say you find a hole in a bedroom wall. Not a tiny nail hole. A proper gouge, maybe eight inches across, surrounded by drywall dust, the kind of damage that happens when furniture gets moved too aggressively or a stray baseball finds its way indoors. Your first thought might be to call a drywall guy. You don't need to. Skip the three hours of video tutorials and start with the size check: if the hole is under about 12 inches and the studs are intact, this is a DIY job. Call a pro only if the hole is the size of a grapefruit or larger in a way that involves framing, or if you're out of patience.
 
 Patching a large hole in drywall is more forgiving than many people assume. You sand, you fill, you sand again. The process takes longer than you think but costs less and requires way fewer special tools than the internet suggests. And honestly, the results from a DIY patch usually look fine once it's painted, which is all that matters.
 
 ## When you can actually do this yourself
 
-Let me be direct about the threshold. Anything up to about 12 inches across? That's DIY territory. You've got options, time is on your side, and even if you mess up the first attempt, the fix is straightforward. Beyond that, or if the damage has actually broken studs behind the drywall, you're calling someone. A stud-level repair requires cutting out entire sections and anchoring new drywall to framing, and unless you've done this before, you'll eat up an afternoon learning rather than fixing.
+The threshold is straightforward. Anything up to about 12 inches across? That's DIY territory. There are options, time is on your side, and even if the first attempt goes wrong, the fix is straightforward. Beyond that, or if the damage has actually broken studs behind the drywall, it's time to call a professional. A stud-level repair requires cutting out entire sections and anchoring new drywall to framing, and unless you've done this before, you'll eat up an afternoon learning rather than fixing.
 
 For example, a hole seven inches across with ragged edges can be repaired in about two hours using the compound-and-patch method, including drying time between coats, costing roughly $12 in materials. A contractor would charge $200 to $350 for the same repair.
 
@@ -57,7 +57,7 @@ First: a putty knife. Get two, ideally. A 4-inch for initial filling and a wider
 
 [Joint compound](https://www.amazon.com/s?k=joint+compound+drywall+5+gallon&tag=contentportfo-20). This is the white stuff that hardens as it dries. Go with all-purpose compound (USG Durabond or DAP Fast 'N Final, $8 a bucket, gets you through most residential holes) or opt for Sheetrock's lightweight compound if you find sanding soothing rather than soul-crushing. As of 2026, a standard five-gallon bucket of all-purpose runs $8 to $12 and lasts through multiple patches.
 
-Drywall tape. For holes this size, you want [mesh tape](/mesh-tape-vs-paper-tape-for-drywall-seams/) (the self-adhesive kind), not paper tape. Paper is for seams; mesh is for damage. Costco sells a big roll for $7. This matters more than I can overstate. Without tape, you're just filling a hole with plaster. With tape, you're creating a reinforced patch that won't crack.
+Drywall tape. For holes this size, [mesh tape](/mesh-tape-vs-paper-tape-for-drywall-seams/) (the self-adhesive kind) works better than paper tape. Paper is for seams; mesh is for damage. Costco sells a big roll for $7. This step is critical. Without tape, the repair is just a hole filled with plaster. With tape, the result is a reinforced patch that won't crack.
 
 [Sandpaper](https://www.amazon.com/s?k=sandpaper+120+grit+220+grit+pack&tag=contentportfo-20). Grab a pack of 120-grit and 220-grit. Total cost: $5. Skip anything coarser. You're not sanding a deck; you're smoothing hardened compound, and 120 is the starting point.
 
@@ -77,7 +77,7 @@ For holes under six inches across: You can go directly to compound. Use your 4-i
 
 For larger holes, six to twelve inches: Use tape to span the gap. Cut a piece of self-adhesive drywall mesh tape that extends at least two inches past the hole's edge on all sides. Press it centered over the damage. Now apply your first coat of compound over the tape, spreading it with your 4-inch knife, then immediately widening it with the 10-inch blade. You're aiming for a feathered edge that tapers out gradually. Let it cure fully.
 
-Second coat: This is where the real blending happens. Using your 10-inch or wider blade (if you have it, a 12-inch blade is genuinely helpful here), apply another coat, extending it even further out. The goal is to create a gradual ramp from the hole to the surrounding wall, so no one's eye gets snagged by an obvious edge when light hits it. Sand lightly between coats with 120-grit. A third coat, feathered even wider, is standard. After the third coat dries and you sand with 220-grit, you should have something that feels smooth and looks like the rest of the wall once primed and painted.
+Second coat: This is where the real blending happens. Using a 10-inch or wider blade (a 12-inch blade is helpful here, if available), apply another coat, extending it even further out. The goal is to create a gradual ramp from the hole to the surrounding wall, so no one's eye gets snagged by an obvious edge when light hits it. Sand lightly between coats with 120-grit. A third coat, feathered even wider, is standard. After the third coat dries and is sanded with 220-grit, the patch should feel smooth and look like the rest of the wall once primed and painted.
 
 Timing matters. Don't rush the drying. Applying a coat while the previous one is still tacky can result in a lumpy, cracked finish. Dust your compound bucket and let gravity do its job. Check the surface. If it's bone-dry and hard, sand. If it's still slightly soft, wait another hour.
 
@@ -95,7 +95,7 @@ Don't assume the patch is done once it feels hard. Hardness doesn't equal stabil
 
 You can't avoid sanding by being very smooth with your putty knife. Joint compound shrinks slightly as it dries, leaving minor irregularities. Sanding is essential. It takes about twenty minutes with a power sander or sanding block, plus five minutes of cleanup. It's the difference between a visible patch and an invisible repair.
 
-A shop vacuum with a fine-filter bag is genuinely worth having if you're doing this in a bedroom or living space. Drywall dust is fine and persistent and will coat every surface if you don't contain it. A HEPA-filtered vac ($40 to $80) beats a handheld dustpan by an enormous margin.
+A shop vacuum with a fine-filter bag is worth having if you're doing this in a bedroom or living space. Drywall dust is fine and persistent and will coat every surface if you don't contain it. A HEPA-filtered vac ($40 to $80) beats a handheld dustpan by an enormous margin.
 
 ## The one mistake that's hard to undo
 

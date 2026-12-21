@@ -75,7 +75,7 @@ Most faucet repairs cost under $25 in parts. A plumber typically charges $100-$2
 
 ## How to Fix the Most Common Types (Step by Step)
 
-I'll walk you through compression and cartridge repairs, since those cover the vast majority of what homeowners encounter.
+This section covers compression and cartridge repairs, since those account for the vast majority of what homeowners encounter.
 
 ### Fixing a Compression Faucet (The Classic Drip)
 
@@ -107,7 +107,7 @@ This one is even more straightforward. The tricky part is getting the right repl
 
 ## When to Call a Plumber Instead of DIYing It
 
-Most faucet repairs are genuinely DIY-able. But there are specific situations where you should put down the wrench and make a call.
+Most faucet repairs are DIY-able. But there are specific situations where you should put down the wrench and make a call.
 
 **Call a plumber when:**
 
@@ -136,6 +136,6 @@ The plumber costs above assume a standard single-visit repair in a typical marke
 
 What most people don't realize is that plumbers often charge a minimum service call fee of $75-150 just to show up, before they've touched anything. For a $6 washer replacement, that math doesn't work in your favor.
 
-Fixing a leaky faucet is one of those home repairs that genuinely rewards you for doing it yourself. Not just because you save money, though you will, but because you learn something about how your house actually works. Once you've done it once, it stops being intimidating. You'll hear that drip at 2 a.m. and think "cartridge, probably" instead of lying there calculating how much a plumber costs. That shift is worth something.
+Fixing a leaky faucet is one of those home repairs that rewards you for doing it yourself. Not just because you save money, though you will, but because you learn something about how your house actually works. Once you've done it once, it stops being intimidating. You'll hear that drip at 2 a.m. and think "cartridge, probably" instead of lying there calculating how much a plumber costs. That shift is worth something.
 
 ---

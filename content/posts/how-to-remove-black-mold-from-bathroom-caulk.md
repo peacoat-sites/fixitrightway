@@ -29,7 +29,7 @@ Black mold on bathroom caulk is one of those problems where 90% of the advice on
 
 Here's what's actually happening: the black you're seeing isn't always *Stachybotrys chartarum*, the scary toxic mold that gets people out of their houses. Most of the time it's *Cladosporium* or *Aspergillus*, both common bathroom molds that thrive in the silicone itself. They're not benign, but they're not "call a remediation company" territory either. The real problem is that mold doesn't just grow on top of caulk. After a few weeks, the hyphae (the root-like threads) penetrate into silicone and become structurally embedded. That's why surface bleaching doesn't fix anything permanently. You're killing the surface cells and leaving the root system intact.
 
-So before you spend $30 on a mold spray and call it a day, let's talk about what actually works, what the point of no return looks like, and when you're genuinely better off replacing the caulk entirely.
+So before you spend $30 on a mold spray and call it a day, here is what actually works, what the point of no return looks like, and when replacing the caulk entirely is the better choice.
 
 ## What You're Actually Dealing With
 
@@ -51,7 +51,7 @@ One honest test: scrub a small area hard with a stiff brush and a baking soda pa
 
 Assuming your mold is still in the "actually treatable" category, here's what beats generic mold sprays.
 
-You'll need: household bleach (plain sodium hypochlorite, not "splash-less" or scented), paper towels or cotton coil rope (sold at hardware stores as "plumber's rope"), a stiff-bristle grout brush, and either a spray bottle or a small bowl. An old toothbrush and some baking soda for mechanical scrubbing are optional but genuinely useful.
+You'll need: household bleach (plain sodium hypochlorite, not "splash-less" or scented), paper towels or cotton coil rope (sold at hardware stores as "plumber's rope"), a stiff-bristle grout brush, and either a spray bottle or a small bowl. An old toothbrush and some baking soda for mechanical scrubbing are optional but useful.
 
 **Step 1:** Ventilate. Open the window, turn on the exhaust fan, close the door to keep the vapors from spreading through the house. Bleach off-gases chlorine, and in a small bathroom with no airflow you'll feel it in your eyes and lungs within minutes. This isn't optional.
 

@@ -17,7 +17,7 @@ faqs:
   - q: "How do I know if it's the filter or the pump causing the standing water?"
     a: "Clean the filter first. If the water drains after that, you're done. If it doesn't, try spinning the pump impeller (visible in the sump once the filter's removed), if it spins freely, the motor is probably fine and the clog is elsewhere in the drain path."
   - q: "Can I run the dishwasher with water sitting in the bottom?"
-    a: "Technically yes, but I wouldn't. Repeated cycles with restricted drainage put extra load on the pump motor and can kill it faster. Diagnose it now and save a more expensive repair later."
+    a: "Technically yes, but it is not advisable. Repeated cycles with restricted drainage put extra load on the pump motor and can kill it faster. Diagnose it now and save a more expensive repair later."
   - q: "Why does my dishwasher drain into the garbage disposal?"
     a: "That's how most residential kitchens are plumbed. The disposal sits on the same drain branch as the sink, and the dishwasher line feeds into a dedicated inlet on the disposal body. Just remember: new disposals have a plastic knockout plug in that inlet that must be removed before connecting the dishwasher hose."
   - q: "My dishwasher drains but slowly. Is that the same problem?"
@@ -28,7 +28,7 @@ faqs:
 
 Standing water at the bottom of your dishwasher after a full cycle is one of those problems that looks worse than it usually is. Most of the time, you don't need a technician. You need twenty minutes and a pair of [rubber gloves](https://www.amazon.com/s?k=rubber+gloves+dishwasher+cleaning&tag=contentportfo-20).
 
-The frustrating part is that most online guides send you straight to the drain hose or the pump motor, which are genuinely last-resort checks. Meanwhile the actual culprit, sitting right there under the lower rack, takes about four minutes to clean and fixes the problem probably 60% of the time. A service call to clear a clogged filter screen can cost $150 or more, making it worth checking first. That's the mistake we're going to avoid here.
+The frustrating part is that most online guides send you straight to the drain hose or the pump motor, which are last-resort checks. Meanwhile the actual culprit, sitting right there under the lower rack, takes about four minutes to clean and fixes the problem probably 60% of the time. A service call to clear a clogged filter screen can cost $150 or more, making it worth checking first. That's the mistake this guide avoids.
 
 Before you buy a part, before you call anyone, work through these checks in order. Each one takes less time than the next, and you'll stop the moment the problem's solved.
 
@@ -72,7 +72,7 @@ If the hose itself is cracked, a replacement Whirlpool or universal dishwasher d
 
 ## How to Check and Replace the Drain Pump
 
-If you've cleared the filter, the sump, the air gap, and the drain hose and you still have standing water, the drain pump is the likely culprit. This is where some people stop and call a tech, which is reasonable, but most drain pump replacements are genuinely DIY-able with basic tools and a YouTube video of your specific model.
+If you've cleared the filter, the sump, the air gap, and the drain hose and you still have standing water, the drain pump is the likely culprit. This is where some people stop and call a tech, which is reasonable, but most drain pump replacements are DIY-able with basic tools and a YouTube video of your specific model.
 
 The pump is at the bottom of the machine. You'll need to pull the dishwasher out fully, disconnect power (unplug or breaker), and often remove the lower spray arm and filter assembly to access it from inside the tub, or flip the machine on its back to access from below. The specifics depend on the brand. Bosch and Miele route their access differently than Whirlpool or GE.
 
@@ -93,7 +93,7 @@ A drain pump replacement usually takes about 45 minutes once you know the machin
 
 ## When DIY Stops Making Sense
 
-Three situations where I'd call a pro rather than keep digging.
+Three situations where calling a pro makes more sense than continuing to dig.
 
 The control board is throwing an error code that suggests an electrical drain failure, not a mechanical blockage. Boards on modern dishwashers run $80-$250 and diagnosing them without a multimeter and some wiring knowledge is guesswork.
 

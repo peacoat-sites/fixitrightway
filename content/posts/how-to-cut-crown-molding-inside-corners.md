@@ -67,7 +67,7 @@ Here's how it works: one piece of molding runs straight into the corner and butt
 
 5. Once it fits snugly, nail it and move on.
 
-The coping saw work takes practice. Your first cope might take you 20 minutes and still have a gap you can thread a business card through. That's fine. By your third or fourth inside corner, you'll be down to 8 or 10 minutes and the fit will be tight. That is genuinely how the skill curve goes.
+The coping saw work takes practice. Your first cope might take you 20 minutes and still have a gap you can thread a business card through. That's fine. By your third or fourth inside corner, you'll be down to 8 or 10 minutes and the fit will be tight. That is how the skill curve goes.
 
 For example, if a first-time DIYer attempts coping without practicing on scrap first, the early corners may take 25 minutes each and still require filler, while the later corners, after the technique has clicked, can average around 11 minutes with no filler needed.
 

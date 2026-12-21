@@ -17,7 +17,7 @@ faqs:
   - q: "Why does my breaker keep tripping with nothing plugged in?"
     a: "A breaker that trips under no load almost always means the breaker itself is failing. Breakers wear out, especially older ones from the 1990s and early 2000s. A replacement breaker runs $8-$45 in parts, but installing it requires working inside an energized panel, which means an electrician."
   - q: "Can I reset a breaker during a storm or power outage?"
-    a: "During a power outage from the utility, resetting your breakers is fine. The panel is essentially dead upstream. During a lightning storm with active electrical activity nearby, I'd wait. A surge can carry through the panel even if your power seems stable, and you don't want to be touching the panel when that happens."
+    a: "During a power outage from the utility, resetting your breakers is fine. The panel is essentially dead upstream. During a lightning storm with active electrical activity nearby, waiting is the better choice. A surge can carry through the panel even if your power seems stable, and you don't want to be touching the panel when that happens."
   - q: "Is it safe to reset a breaker repeatedly?"
     a: "Twice, with a pause to identify and reduce the load between attempts, is reasonable. Three or more times without resolving the cause is pushing your luck. Every trip cycles stress through the breaker mechanism and through the wiring. Breakers aren't rated for infinite trips."
   - q: "My breaker won't reset at all. What does that mean?"
@@ -26,7 +26,7 @@ faqs:
     a: "Most panels have a directory card on the inside of the door, but these cards are often incomplete or wrong, especially in older homes or after remodels, so treat it as a starting point and verify it. The reliable way is a circuit tracer tool, which costs roughly $45 and up for a consumer model, or the old-fashioned approach: plug a lamp or radio into each outlet and flip breakers one at a time. Budget about 45 minutes to map a whole house properly, then write the verified labels on the card."
 ---
 
-About 2,400 house fires per year trace back to electrical failures that started with an overloaded circuit. That's not a scare statistic I'm throwing at you to pad an opener. It's from the U.S. Fire Administration's residential fire data, and it matters because most homeowners treat a tripped breaker like a minor inconvenience rather than a diagnostic moment. Reset it, move on, repeat. That's exactly the pattern that turns a fixable problem into an insurance claim.
+About 2,400 house fires per year trace back to electrical failures that started with an overloaded circuit. That's not a scare statistic meant to pad an opener. It's from the U.S. Fire Administration's residential fire data, and it matters because most homeowners treat a tripped breaker like a minor inconvenience rather than a diagnostic moment. Reset it, move on, repeat. That's exactly the pattern that turns a fixable problem into an insurance claim.
 
 Resetting a tripped breaker takes about 30 seconds. Understanding *why* it tripped, and whether it's safe to reset at all, takes a few minutes more. That's the part most coverage skips.
 
@@ -83,7 +83,7 @@ If your breaker resets cleanly and holds, your cost is zero dollars. If it trips
 | Obsolete panel (Federal Pacific, Zinsco) | No | $1,800-$4,500 for full replacement |
 | Aluminum wiring issues (pre-1973 homes) | No | $1,500-$8,000 depending on scope |
 
-The Federal Pacific and Zinsco panel note is one I won't soften: if your home has a Stab-Lok panel (Federal Pacific's product), it has a documented history of breakers that fail to trip under fault conditions. The Consumer Product Safety Commission looked at this. The research, led by Jesse Aronstein and cited in multiple CPSC filings, found failure rates that no panel should have. If you have one, the reset question is secondary to a larger conversation about replacement.
+The Federal Pacific and Zinsco panel note is one that should not be softened: if a home has a Stab-Lok panel (Federal Pacific's product), it has a documented history of breakers that fail to trip under fault conditions. The Consumer Product Safety Commission looked at this. The research, led by Jesse Aronstein and cited in multiple CPSC filings, found failure rates that no panel should have. For a home with one, the reset question is secondary to a larger conversation about replacement.
 
 Three real-world scenarios worth naming:
 
@@ -95,7 +95,7 @@ Home office circuit tripping after new standing desk and monitor array added →
 
 ## When to Stop and Call
 
-I'll say this once, clearly: if a breaker trips the moment you reset it, there's a fault on that circuit. Don't keep resetting it. You're not going to reset your way out of a short circuit.
+This bears stating clearly: if a breaker trips the moment it is reset, there's a fault on that circuit. Don't keep resetting it. Resetting repeatedly will not clear a short circuit.
 
 Call an electrician if any of these apply:
 

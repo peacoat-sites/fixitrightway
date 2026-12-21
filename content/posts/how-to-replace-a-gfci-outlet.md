@@ -20,7 +20,7 @@ author_title: "Editorial team"
 author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-08
 ---
-Your GFCI outlet keeps tripping, won't reset, or simply stopped working. It's frustrating. The good news is that replacing one is genuinely doable for most homeowners, and you can have it working in about 30 minutes.
+Your GFCI outlet keeps tripping, won't reset, or simply stopped working. It's frustrating. The good news is that replacing one is doable for most homeowners, and it can be working again in about 30 minutes.
 
 GFCI outlets, short for Ground Fault Circuit Interrupter, are those outlets with the small TEST and RESET buttons you'll find in bathrooms, kitchens, garages, and outside. They protect you from electrical shocks by cutting power the instant something goes wrong. Keeping them functional matters.
 

@@ -48,7 +48,7 @@ Second, look for the two buttons in the center of the outlet face: one says TEST
 
 If it doesn't click, or it clicks and immediately pops back out, that means one of two things: either the fault condition still exists, or you skipped a step.
 
-The step most people skip: you sometimes need to press RESET before power is restored. I know that sounds backwards. But here's what happens. After a trip, some GFCI outlets go into a state where the internal contacts sit in a kind of middle position. The button feels like it clicks, but it doesn't engage. The fix is to first press TEST to make sure it's fully tripped (you'll feel it depress), then press RESET. That two-step primes the mechanism and it clicks in properly.
+The step most people skip: you sometimes need to press RESET before power is restored. That sounds backwards, but here's what happens. After a trip, some GFCI outlets go into a state where the internal contacts sit in a kind of middle position. The button feels like it clicks, but it doesn't engage. The fix is to first press TEST to make sure it's fully tripped (a depressed button will be felt), then press RESET. That two-step primes the mechanism and it clicks in properly.
 
 If it still won't reset after doing that, stop pressing the button repeatedly. Repeated pressing won't fix a fault. You need to figure out what's causing the trip.
 

@@ -19,14 +19,14 @@ faqs:
   - q: "How long before I can use the shower after regrouting?"
     a: "Most sanded cement grouts need 24 hours minimum before any water exposure, and 72 hours before full regular use. Fast-setting modified grouts like Mapei Ultracolor Plus FA may allow light use at 24 hours, but check the specific product datasheet. Don't rush this; water intrusion into uncured grout undermines the whole job."
   - q: "What if some of my grout joints are different widths because the tile was set unevenly?"
-    a: "This is more common than people think, especially in older homes. If the variation is slight (say, joints ranging from 1/8' to 3/16'), a sanded grout rated for that range will handle it. If you have genuinely inconsistent joints because tile has shifted, you may have a deeper substrate or installation problem worth getting a tile contractor to look at before you regrout."
+    a: "This is more common than people think, especially in older homes. If the variation is slight (say, joints ranging from 1/8' to 3/16'), a sanded grout rated for that range will handle it. If there are inconsistent joints because tile has shifted, there may be a deeper substrate or installation problem worth getting a tile contractor to look at before regrouting."
   - q: "Why does my new grout look lighter or darker than what I chose?"
     a: "Grout changes color significantly as it cures. Freshly applied grout looks darker (it's wet), and then lightens as moisture evaporates over 24-72 hours. The color on the bag represents the cured dry color. If the color still looks off after 72 hours, check whether you over-watered the mix during application, which can cause uneven color."
   - q: "Do I need to seal grout in a shower, or is it optional?"
     a: "Seal it. Full stop. Unsealed cement-based grout in a wet area absorbs soap scum, mildew, and mineral deposits and becomes nearly impossible to clean without harsh chemicals that further degrade the grout. Sealing is a 20-minute job and protects everything you just put hours into."
 ---
 
-Most homeowners who end up regrouting their shower put it off for way too long. Not because they're lazy. Because they look at that cracked, moldy grout and genuinely don't know if they're looking at a $15 fix or a $1,500 tile replacement job. Here's the rule of thumb: if your tile is solid and your grout is just ugly or deteriorating, you can almost certainly handle this yourself for under $60 in materials and a weekend afternoon.
+Most homeowners who end up regrouting their shower put it off for way too long. Not because they're lazy. Because they look at that cracked, moldy grout and don't know if they're looking at a $15 fix or a $1,500 tile replacement job. Here's the rule of thumb: if your tile is solid and your grout is just ugly or deteriorating, you can almost certainly handle this yourself for under $60 in materials and a weekend afternoon.
 
 The work itself isn't complicated. The part people get wrong is preparation, specifically not removing enough of the old grout before they start applying new product over the top of it. Skipping this step can turn a $60 project into a $400 do-over. This article is going to walk you through doing it right the first time.
 
@@ -99,7 +99,7 @@ It's tempting to skip the caulk step because it seems fussy, but that shortcut i
 
 Cement-based grout (which is what almost everyone is using) is porous and needs to be sealed after it cures. The cure time before sealing is typically 72 hours for most sanded grouts, though some fast-setting formulations allow it sooner. Check your specific product.
 
-[Aqua Mix Sealer's Choice Gold](https://www.amazon.com/s?k=aqua+mix+sealer%27s+choice+gold&tag=contentportfo-20) is a penetrating sealer that soaks into the grout rather than forming a surface film. Apply it with a small foam brush or applicator bottle directly to the grout joints, let it sit for 5 minutes, and wipe the excess off the tile. You'll usually want two coats. It's not expensive (around $16 for a pint), and it genuinely makes the grout easier to clean for years afterward.
+[Aqua Mix Sealer's Choice Gold](https://www.amazon.com/s?k=aqua+mix+sealer%27s+choice+gold&tag=contentportfo-20) is a penetrating sealer that soaks into the grout rather than forming a surface film. Apply it with a small foam brush or applicator bottle directly to the grout joints, let it sit for 5 minutes, and wipe the excess off the tile. Two coats are usually needed. It's not expensive (around $16 for a pint), and it makes the grout easier to clean for years afterward.
 
 How often to reseal depends heavily on shower traffic and cleaning products used. A single-person household using mild cleaners might go 3-4 years between seals. A family with daily heavy use might want to reseal every 12-18 months. The water bead test tells you: drip water on the grout, and if it soaks in rather than beading, it's time.
 

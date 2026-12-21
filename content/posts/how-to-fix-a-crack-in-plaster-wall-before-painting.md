@@ -81,7 +81,7 @@ Current material costs (June 2026): a 4.5-lb box of Durabond 45 runs about $12-1
 
 ## The Actual Repair Process, Step by Step
 
-I'm going to walk through a medium-width crack repair (1/8 inch or so), because that's the most common real-world situation and it covers the technique used for smaller and larger repairs too.
+This section walks through a medium-width crack repair (1/8 inch or so), because that's the most common real-world situation and it covers the technique used for smaller and larger repairs too.
 
 **Step 1: Open the crack.** This sounds counterintuitive, but it works. Use a utility knife or a can opener to widen the crack into a "V" shape, about 1/8 inch wide at the surface and a little deeper than the crack itself. You're creating a mechanical pocket for the filler to grip. Brush out the dust with a dry brush.
 
@@ -105,19 +105,19 @@ Scenario 2: Kitchen in a 1930s bungalow with a network of hairline cracks (often
 
 ## The Priming Step That Almost Nobody Talks About
 
-I want to spend a minute on this because it is genuinely the most skipped and most costly mistake in plaster repair.
+This is worth a closer look because it is the most skipped and most costly mistake in plaster repair.
 
 Joint compound and plaster repair material are extremely porous. When you paint over them without priming, the paint absorbs unevenly and the repaired area shows through as a flat or shiny spot, even if the texture is perfectly matched. Pros call this "flashing." It's maddening because it doesn't show up until the paint is dry, and sometimes not until the second coat.
 
 The fix is PVA primer applied specifically to the repaired area before your final paint coat. Gardz by Zinsser is a good pick because it also consolidates and seals soft or damaged plaster surfaces. A quart runs about $18-22 and goes a long way.
 
-If you're painting the entire wall (which I'd recommend), you can prime the whole thing. But at minimum, spot-prime every repair. Let it dry per the label, then paint. The flashing problem will disappear.
+If you're painting the entire wall (which is the recommended approach), you can prime the whole thing. But at minimum, spot-prime every repair. Let it dry per the label, then paint. The flashing problem will disappear.
 
 ---
 
 ## When to Call a Pro
 
-Most plaster crack repairs are genuinely DIY-able for anyone willing to take their time and follow the process above. The setting compound and mesh tape approach is how professional plasterers have been doing it for decades. It's not mysterious.
+Most plaster crack repairs are DIY-able for anyone willing to take their time and follow the process above. The setting compound and mesh tape approach is how professional plasterers have been doing it for decades. It's not mysterious.
 
 Call a professional when:
 

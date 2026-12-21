@@ -38,7 +38,7 @@ Copper still wins in exactly one scenario: you're doing a small repair on an exi
 | PEX | PEX-A | $0.45-$0.65 | Full repipes, new installations | Beginner-Intermediate |
 | PEX | PEX-B | $0.45-$0.65 | Repairs, short runs | Beginner-Intermediate |
 
-PEX is cross-linked polyethylene tubing. It comes in three types: PEX-A (made with the Engel method), PEX-B (silane method), and PEX-C (electron beam). Most DIYers should use PEX-A. It's the most flexible, it has the best freeze resistance, and it's the only type that works with expansion fittings, which are stronger than the pipe itself at the joint. Uponor (formerly Wirsbo) and Rehau make the best PEX-A on the market. PEX-B from brands like SharkBite or Watts is fine for repairs and short runs, but I wouldn't build a whole house on it when PEX-A exists.
+PEX is cross-linked polyethylene tubing. It comes in three types: PEX-A (made with the Engel method), PEX-B (silane method), and PEX-C (electron beam). Most DIYers should use PEX-A. It's the most flexible, it has the best freeze resistance, and it's the only type that works with expansion fittings, which are stronger than the pipe itself at the joint. Uponor (formerly Wirsbo) and Rehau make the best PEX-A on the market. PEX-B from brands like SharkBite or Watts is fine for repairs and short runs, but it is not the best choice for a whole house when PEX-A exists.
 
 Copper breaks down into type M, L, or K. For residential work, you're almost always using Type M (thinnest walls, cheapest) or Type L (thicker, better for hot water lines under higher pressure). Type K is overkill for anything inside a house wall. Most plumbing supply houses and big-box stores stock Type M and L in half-inch and three-quarter-inch, which covers 90% of residential repipe work.
 
@@ -58,7 +58,7 @@ Sweating copper pipe properly takes practice. Not a ton of it, but enough that y
 
 For example, a seemingly complete solder joint can pass an initial pressure test and still weep behind drywall years later.    
 
-PEX-A with expansion fittings is genuinely forgiving. You heat the ring and pipe end with the expansion tool, slide it onto the fitting, and the pipe memory pulls it tight as it contracts back. The joint either seats correctly or it obviously doesn't. There's almost no middle ground where it looks fine but isn't. SharkBite push-to-connect fittings (which work on both copper and PEX-B) are even simpler, but I'd keep those to accessible locations only. They are not recommended for burying in a wall on a permanent run.
+PEX-A with expansion fittings is forgiving. You heat the ring and pipe end with the expansion tool, slide it onto the fitting, and the pipe memory pulls it tight as it contracts back. The joint either seats correctly or it obviously doesn't. There's almost no middle ground where it looks fine but isn't. SharkBite push-to-connect fittings (which work on both copper and PEX-B) are even simpler, but those are best kept to accessible locations only. They are not recommended for burying in a wall on a permanent run.
 
 For a homeowner who has never done any plumbing, PEX-A is the right call. The learning curve is maybe two or three practice fittings before you feel confident. Copper with sweat fittings is a skill that takes a full afternoon of practice to get right, and getting it wrong has consequences.
 
@@ -66,7 +66,7 @@ For a homeowner who has never done any plumbing, PEX-A is the right call. The le
 
 Both materials are approved under the International Residential Code and have been for years. Most jurisdictions in the US allow PEX for supply lines without any asterisks. The exceptions: some older California counties and a handful of municipalities in the Northeast have historically been slower to warm to PEX, though most have updated their codes. Pull your local code or call your building department before you buy anything.
 
-Permits for repipes are not optional. I know that's not what anyone wants to hear, but an unpermitted repipe is a liability when you sell the house, and a failed inspection catches things that matter, like improper support spacing (PEX needs more support than copper, every 32 inches vs. every 6 feet for copper horizontally), or mixing PEX and copper without the right dielectric considerations. Actually, PEX and copper play fine together, you just need a brass or copper adapter, not galvanized steel.
+Permits for repipes are not optional. That's not what anyone wants to hear, but an unpermitted repipe is a liability when you sell the house, and a failed inspection catches things that matter, like improper support spacing (PEX needs more support than copper, every 32 inches vs. every 6 feet for copper horizontally), or mixing PEX and copper without the right dielectric considerations. Actually, PEX and copper play fine together, you just need a brass or copper adapter, not galvanized steel.
 
 One thing inspectors sometimes flag on PEX: UV exposure. PEX degrades when exposed to sunlight over time. Any exterior run or any section near a window needs to be sleeved or covered. This is a real limitation that copper doesn't share, and it's worth knowing before you plan your routing.
 

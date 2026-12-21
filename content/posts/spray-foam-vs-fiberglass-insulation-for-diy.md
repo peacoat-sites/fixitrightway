@@ -18,14 +18,14 @@ faqs:
  - q: "Does spray foam always have to be covered with drywall?"
    a: "Yes, in occupied spaces. The International Building Code requires spray polyurethane foam to be covered with a 15-minute thermal barrier, which standard 1/2-inch drywall satisfies. This is both a fire safety requirement and a practical one since UV light degrades uncovered foam over time. In crawl spaces and unoccupied attics, requirements vary by jurisdiction, so check with your local building department."
  - q: "Which insulation is better for soundproofing?"
-   a: "Neither is primarily a soundproofing product, but if that's a secondary goal, open-cell spray foam outperforms fiberglass at reducing airborne sound transmission, and it significantly beats closed-cell. For a wall you genuinely want to quiet down, dense-pack cellulose (a whole other conversation) is often the best DIY option. Fiberglass helps some; closed-cell spray foam barely at all."
+   a: "Neither is primarily a soundproofing product, but if that's a secondary goal, open-cell spray foam outperforms fiberglass at reducing airborne sound transmission, and it significantly beats closed-cell. For a wall that needs to be quieted down, dense-pack cellulose (a whole other conversation) is often the best DIY option. Fiberglass helps some; closed-cell spray foam barely at all."
 author: "Fix It Right Way Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-11-16T16:00:00Z
 ---
-You're standing in your attic right now, or staring at an open wall cavity. Maybe you got a contractor quote that made you wince. Maybe you're just tired of high utility bills. Either way, I'm going to give you the version that actually works.
+You're standing in your attic right now, or staring at an open wall cavity. Maybe you got a contractor quote that made you wince. Maybe you're just tired of high utility bills. Either way, this guide gives the version that actually works.
 
 Here's what gets missed: spray foam and fiberglass aren't competing for the same job. Once you see what each does well, the choice gets simple.
 
@@ -33,7 +33,7 @@ Here's what gets missed: spray foam and fiberglass aren't competing for the same
 
 Fiberglass batt insulation (the pink Owens Corning or Johns Manville rolls) is spun glass fibers compressed into pre-cut panels. They fit 16-inch or 24-inch stud bays. It slows heat transfer. That's the job. It does it reasonably well when installed correctly, and that last part matters more than most people realize.
 
-Spray foam comes in two versions. Open-cell expands dramatically, stays spongy, R-3.7 per inch. Closed-cell is denser, harder, R-6 to R-7 per inch, and acts as a vapor barrier. They're genuinely different products. Anyone telling you to just "pick spray foam" without specifying which type is guessing.
+Spray foam comes in two versions. Open-cell expands dramatically, stays spongy, R-3.7 per inch. Closed-cell is denser, harder, R-6 to R-7 per inch, and acts as a vapor barrier. They're different products. Anyone telling you to just "pick spray foam" without specifying which type is guessing.
 
 There's also spray foam in a can. [Great Stuff Pro](https://www.amazon.com/s?k=great+stuff+pro+spray+foam&tag=contentportfo-20) or Froth-Pak kits are DIY-accessible and useful for air sealing gaps, penetrations, rim joists. This is separate from professional two-part systems that need expensive rented equipment.
 
@@ -51,7 +51,7 @@ Fiberglass doesn't air seal. It's porous. Air moves through freely. If your hous
 
 Closed-cell spray foam at 2 inches gives R-13 plus an air and vapor barrier. Fiberglass gives R-13 with neither. That's the comparison that matters for crawl spaces, rim joists, anywhere moisture intrusion is real.
 
-Rim joists are my top call for a small DIY spray foam project. The rim joist is that band of framing on top of your foundation wall supporting the floor. It's freezing cold, full of gaps and cracks, directly responsible for cold floors in basements and crawl spaces. A [Froth-Pak 620 kit](https://www.amazon.com/s?k=froth-pak+620+spray+foam+kit&tag=contentportfo-20) (around $350 at building supply stores) covers a typical ranch rim joist. You spray 2 to 3 inches of closed-cell, it cures in minutes, and you've built a real air and thermal barrier. One of the highest-impact DIY insulation projects out there.
+Rim joists are a top choice for a small DIY spray foam project. The rim joist is that band of framing on top of your foundation wall supporting the floor. It's freezing cold, full of gaps and cracks, directly responsible for cold floors in basements and crawl spaces. A [Froth-Pak 620 kit](https://www.amazon.com/s?k=froth-pak+620+spray+foam+kit&tag=contentportfo-20) (around $350 at building supply stores) covers a typical ranch rim joist. You spray 2 to 3 inches of closed-cell, it cures in minutes, and you've built a real air and thermal barrier. One of the highest-impact DIY insulation projects out there.
 
 Cathedral ceilings and unvented roof assemblies are where closed-cell spray foam has no DIY alternative. You need specific R-values in specific ratios (often half the total R-value in foam closest to the roof deck), and it requires professional equipment and training. Don't try a full roof assembly with DIY kits. Get three contractor quotes. Budget $1.50 to $3.50 per board foot, installed.
 
@@ -75,11 +75,11 @@ Rented spray foam equipment from SprayEZ or GrecoSystem handles larger projects 
 
 ## Vapor Barriers and Climate: The Part Nobody Explains Well
 
-This trips people up more than anything. Whether you need a vapor barrier, where it goes, what type, depends almost entirely on your climate zone. Minnesota (Zone 6 or 7) means vapor moves inside to outside in winter, so the retarder goes on the interior (warm side). Florida (Zone 2) works opposite in summer. Some climates are mixed. The answer gets genuinely complicated.
+This trips people up more than anything. Whether a vapor barrier is needed, where it goes, and what type depends almost entirely on the climate zone. Minnesota (Zone 6 or 7) means vapor moves inside to outside in winter, so the retarder goes on the interior (warm side). Florida (Zone 2) works opposite in summer. Some climates are mixed. The answer gets complicated.
 
 Closed-cell spray foam solves this because it's its own vapor barrier at 2 inches or more. Fiberglass doesn't. That's why kraft-faced batts have paper acting as a class II vapor retarder. That's why you sometimes need 6-mil poly over unfaced batts.
 
-The IRC (International Residential Code) has specific requirements by climate zone. Look up your zone on the Building America Solution Center website before starting. Ten minutes. Could save you a genuinely expensive mistake.
+The IRC (International Residential Code) has specific requirements by climate zone. Look up your zone on the Building America Solution Center website before starting. Ten minutes could save an expensive mistake.
 
 ---
 

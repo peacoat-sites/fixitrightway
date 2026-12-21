@@ -75,7 +75,7 @@ Rinse hard with a pressure washer on low-to-medium setting, or a garden hose wit
 
 Walk every panel once it's clean and dry. Look for cracks, loose sections, dried-out caulk around trim and windows, gaps anywhere.
 
-Replace genuinely damaged panels before painting. Paint covers problems; it doesn't fix them. Use exterior caulk on gaps and seams, smooth it with a wet finger, and let it cure per the label.
+Replace damaged panels before painting. Paint covers problems; it doesn't fix them. Use exterior caulk on gaps and seams, smooth it with a wet finger, and let it cure per the label.
 
 Primer isn't always required if you're using quality vinyl-safe paint. It's strongly recommended when:
 

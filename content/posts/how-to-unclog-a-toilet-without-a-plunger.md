@@ -136,7 +136,7 @@ Small, consistent habits compound. Your future self wins.
 
 ## When to Call a Professional Plumber
 
-The methods above solve most clogs. Some situations genuinely need a pro. Knowing the difference saves time, frustration, and money.
+The methods above solve most clogs. Some situations need a pro. Knowing the difference saves time, frustration, and money.
 
 Call a licensed plumber if you see:
 

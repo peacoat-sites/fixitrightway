@@ -14,7 +14,7 @@ faqs:
   - q: "How long should I wait before judging a touch-up?"
     a: "At least 24 hours, and look at it under different lighting conditions before deciding it failed. Many touch-ups that look terrible wet or even slightly damp will blend in reasonably well once fully cured. Artificial light hides a lot; raking natural light reveals everything."
   - q: "Can I touch up flat paint successfully?"
-    a: "Flat paint is actually the most forgiving finish for touch-ups because it doesn't reflect light in a way that highlights sheen differences. Use the same flat paint, apply thin coats, and feather your coverage. It's the one situation where I'd say a careful touch-up has a solid chance of being invisible."
+    a: "Flat paint is actually the most forgiving finish for touch-ups because it doesn't reflect light in a way that highlights sheen differences. Use the same flat paint, apply thin coats, and feather your coverage. It's the one situation where a careful touch-up has a solid chance of being invisible."
   - q: "What's the best small roller for touch-up work?"
     a: "A 4-inch foam roller works well for patches under about 12 inches. For larger areas, use a standard 9-inch roller with the same nap as the original wall. Wooster and Purdy both make reliable small rollers in the $4 to $8 range. Avoid the cheapest foam rollers since they tend to leave bubbles."
   - q: "Should I prime before touching up paint?"
@@ -50,13 +50,13 @@ Ideally, you saved the original paint. If you have a labeled can from the origin
 
 If you don't have the original paint, you've got two options. First, check if the color is a standard formula. Many builders use stock colors like Sherwin-Williams Accessible Beige (SW 7036) or Benjamin Moore Chantilly Lace (OC-65). Any store can remix it if you know the brand and color name. Second, take a chip. Most paint stores, Benjamin Moore dealers especially, have spectrophotometers that can read a painted chip and match it with reasonable accuracy. Cut a 2x2 inch piece of drywall or scrape a chip off an inconspicuous spot behind a door. The match won't be perfect because of the aging issue, but it gets you close.
 
-One thing I'd skip: the $6 oops cans at the hardware store. I know the temptation. But unless you got incredibly lucky, that color doesn't match your wall, and the sheen is often wrong too.
+One thing to skip: the $6 oops cans at the hardware store. The temptation is understandable. But unless the buyer gets incredibly lucky, that color doesn't match the wall, and the sheen is often wrong too.
 
 ## The Feathering Technique, Done Right
 
 Here's the actual method, worked out over a lot of trial and error.
 
-Clean the spot first. Grease, dust, and skin oil all cause adhesion problems and color variation. A damp rag with a little dish soap, rinsed clean, then let it dry completely. I mean completely. Wait an hour if you need to.
+Clean the spot first. Grease, dust, and skin oil all cause adhesion problems and color variation. A damp rag with a little dish soap, rinsed clean, then let it dry completely. Completely means completely. Wait an hour if you need to.
 
 If you're patching a hole, get the patch fully primed and cured before touching paint. Raw joint compound sucks paint in differently than the surrounding drywall that's been painted several times over. A single coat of [Zinsser BIN](https://www.amazon.com/s?k=zinsser+bin+primer&tag=contentportfo-20) or even regular latex primer seals it. Let it cure overnight.
 

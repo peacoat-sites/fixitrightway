@@ -20,7 +20,7 @@ faqs:
   - q: "How long does drywall take to dry out after a water leak?"
     a: "It depends heavily on humidity, ventilation, and how saturated the material got. For a minor surface wetting with good airflow, 24 to 72 hours. For significant saturation with normal household ventilation, often 5 to 7 days or more. Use a moisture meter to confirm, not your hand. If you're still above 1% after a week with fans running, the drywall probably needs to come out."
   - q: "Is a small amount of mold on drywall something I can clean myself?"
-    a: "The EPA considers areas under 10 square feet manageable by a careful homeowner with proper PPE (N95 respirator minimum, gloves, eye protection) and an EPA-registered disinfectant. That said, I'd be cautious: if anyone in the home has asthma, is immunocompromised, or if you can't confirm the mold hasn't spread behind the wall, get a professional assessment first. Disturbing mold you can't fully contain can make air quality significantly worse."
+    a: "The EPA considers areas under 10 square feet manageable by a careful homeowner with proper PPE (N95 respirator minimum, gloves, eye protection) and an EPA-registered disinfectant. That said, caution is warranted: if anyone in the home has asthma, is immunocompromised, or if you can't confirm the mold hasn't spread behind the wall, get a professional assessment first. Disturbing mold you can't fully contain can make air quality significantly worse."
   - q: "What's the difference between paper tape and mesh tape for drywall repairs, and does it matter?"
     a: "It matters more than most tutorials admit. Paper tape is stronger at seams over time because the joint compound bonds directly to the paper. Fiberglass mesh tape is easier to apply (it's self-adhesive) but is more prone to cracking at seams, especially on repairs that see any movement or vibration. Use paper tape for flat seams on patches. Mesh tape is fine for corner bead or areas where you can't easily fold paper tape into position."
 lastmod: 2026-11-16T16:00:00Z
@@ -30,7 +30,7 @@ Most homeowners assume drywall water damage is a cosmetic problem. It's not. The
 
 The jobs that end up costing the most often aren't dramatic flooding but slow, quiet leaks. A drip under a bathroom sink that goes unnoticed for months, or an ice dam that pushes water through a ceiling seam over multiple winters, can cause damage that's far more expensive to repair than the initial water intrusion. By the time the drywall looks bad, there's almost always something worse hiding behind it.
 
-That said, not every water-stained ceiling is a disaster. Plenty of water damage is genuinely straightforward to fix yourself, and calling a contractor for a $40 repair is unnecessary. The following explains how to actually assess what the damage involves, what the repair requires, and where the line is between a DIY job and a "put the phone down and call someone" situation.
+That said, not every water-stained ceiling is a disaster. Plenty of water damage is straightforward to fix yourself, and calling a contractor for a $40 repair is unnecessary. The following explains how to actually assess what the damage involves, what the repair requires, and where the line is between a DIY job and a "put the phone down and call someone" situation.
 
 ## First Things First: Stop the Water
 
@@ -50,7 +50,7 @@ A decent [pin-type moisture meter](https://www.amazon.com/s?k=pin+type+moisture+
 
 Water damage in drywall falls into roughly three categories, and treating them the same is where people go wrong.
 
-**Surface staining only.** The drywall feels firm, no soft spots, no bubbling, no mold. The paper face is intact. This means the water came through fast and dried before it fully saturated the core. This typically appears after a one-time event like a burst pipe that got caught quickly, or a small roof leak that dried between rainstorms. This is genuinely paintable. Clean the stain with a diluted bleach solution (one cup bleach per gallon of water), let it dry completely, prime with a [shellac-based stain blocker](https://www.amazon.com/s?k=shellac+based+stain+blocker+primer&tag=contentportfo-20) (Zinsser BIN is a reliable choice), and paint. Total materials: under $30. Time: one afternoon.
+**Surface staining only.** The drywall feels firm, no soft spots, no bubbling, no mold. The paper face is intact. This means the water came through fast and dried before it fully saturated the core. This typically appears after a one-time event like a burst pipe that got caught quickly, or a small roof leak that dried between rainstorms. This is paintable. Clean the stain with a diluted bleach solution (one cup bleach per gallon of water), let it dry completely, prime with a [shellac-based stain blocker](https://www.amazon.com/s?k=shellac+based+stain+blocker+primer&tag=contentportfo-20) (Zinsser BIN is a reliable choice), and paint. Total materials: under $30. Time: one afternoon.
 
 **Compromised drywall core.** Press the area with your thumb. If it gives even slightly, if it feels spongy or crumbly, or if you see paper delaminating from the gypsum core, you're looking at replacement, not repair. Wet gypsum loses structural integrity fast and it doesn't fully recover when it dries. Skim coating over soft drywall is money wasted. You'll need to cut it out.
 
@@ -58,7 +58,7 @@ Water damage in drywall falls into roughly three categories, and treating them t
 
 ## The Actual Repair Process
 
-Assuming you've confirmed the source is fixed, the area is genuinely dry, and the damage doesn't involve mold, here's how to do this properly.
+Assuming the source has been confirmed as fixed, the area is dry, and the damage doesn't involve mold, here's how to do this properly.
 
 **Cut back to solid material.** Don't try to save soft drywall by feathering around it. Use a [drywall saw](https://www.amazon.com/s?k=drywall+saw&tag=contentportfo-20) or an oscillating multi-tool to cut a clean opening back to the nearest studs or joists on both sides. Studs are typically 16 inches on center in residential construction, so your patch piece can usually span cleanly between two of them.
 
@@ -94,9 +94,9 @@ Worked example: A homeowner in Portland tried to save money by skipping professi
 
 Call a professional if: the affected area is larger than 10 square feet, if you find any mold (especially if you have respiratory sensitivities in the household), if the damage is in a ceiling and you can't confirm the source from above, if the framing members feel soft or spongy, or if you see any signs of structural compromise.
 
-I'd also strongly recommend a pro for anything touching an exterior wall cavity in a climate with significant humidity swings, because improper moisture management in those assemblies can cause far worse problems than the original damage.
+A pro is also strongly recommended for anything touching an exterior wall cavity in a climate with significant humidity swings, because improper moisture management in those assemblies can cause far worse problems than the original damage.
 
-The DIY line is genuinely clear: small patch, confirmed dry, no mold, visible source that's been fixed. Outside those conditions, the risk-reward math tips toward professional help pretty quickly.
+The DIY line is clear: small patch, confirmed dry, no mold, visible source that's been fixed. Outside those conditions, the risk-reward math tips toward professional help pretty quickly.
 
 ## Sources
 
