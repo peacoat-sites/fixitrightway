@@ -6,7 +6,7 @@ description: "Compare DIY vs. professional costs for 30+ common home repairs. Se
 categories: ["trending"]
 slug: "home-repair-cost-guide"
 affiliate_disclosure: false
-image: "https://images.pexels.com/photos/7217957/pexels-photo-7217957.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+image: "/img/heroes/8478354.jpg"
 author: "Fix It Right Way Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"

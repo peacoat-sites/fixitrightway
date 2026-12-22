@@ -10,6 +10,7 @@ author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
 lastmod: 2026-07-07
+image: "/img/heroes/8829889.jpg"
 ---
 Every homeowner knows the moment: water dripping from under the sink, a shelf pulling away from the wall, a light switch that suddenly won't click. Do you dig out the [toolbox](https://www.amazon.com/s?k=toolbox+for+home+repair&tag=contentportfo-20) and spend your Saturday troubleshooting, or do you call someone and pay them to sweat instead?
 

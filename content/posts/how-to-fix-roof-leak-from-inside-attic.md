@@ -3,7 +3,7 @@ title: "Fix a Roof Leak From Your Attic: DIY Steps to Stop Water Damage"
 date: 2026-12-16T02:48:23.372505+00:00
 draft: false
 description: "Locate and repair roof leaks from inside your attic with these practical steps. Find the source, patch it, and prevent costly water damage."
-image: ""
+image: "/img/heroes/19089540.jpg"
 categories: ["Drywall & Walls"]
 tags: ["water damage", "sealing", "wall repair"]
 author: "Fix It Right Way Editorial Team"

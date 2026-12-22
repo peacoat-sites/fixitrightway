@@ -3,7 +3,7 @@ title: "Wood Floor Water Damage: Repair Options and Prevention"
 date: 2026-12-19T12:53:48.898896+00:00
 draft: false
 description: "Learn how to repair water-damaged wood floors, when to call a professional, and steps to prevent future damage to your hardwood."
-image: ""
+image: "/img/heroes/6961.jpg"
 categories: ["Flooring"]
 tags: ["water damage", "hardwood floors", "repair costs"]
 author: "Fix It Right Way Editorial Team"
