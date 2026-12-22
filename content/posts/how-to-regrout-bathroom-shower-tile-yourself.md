@@ -63,6 +63,8 @@ The single most important tool is a grout saw or oscillating multi-tool with a g
 
 Total for a typical full shower surround: **$45-$80** if you already have an oscillating tool, or **$80-$160** if you're buying or renting one.
 
+![White shower tiles with neat grout lines and a sponge resting on a bucket](/img/heroes/z2-how-to-regrout-bathroom-shower-tile-yourself.jpg)
+
 Mapei Ultracolor Plus FA is a fast-setting, polymer-modified sanded grout that resists staining better than standard portland-based grouts. It costs about $3 more per bag and is worth the extra expense for shower applications. As of July 2026, it's stocked at most Lowes and Home Depot locations.
 
 ## The Removal Stage (Don't Rush This)

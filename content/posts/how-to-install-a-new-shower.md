@@ -40,6 +40,8 @@ Beyond safety, a fresh shower boosts your home's resale value and your comfort. 
 
 Gather everything before you start. Running back to the hardware store mid-project kills momentum and invites mistakes. Here's what you'll need for a standard installation.
 
+![A walk in shower under construction with a new base, a level and a bucket](/img/heroes/z2-how-to-install-a-new-shower.jpg)
+
 ### Tools
 
 * Adjustable wrench and pipe wrench

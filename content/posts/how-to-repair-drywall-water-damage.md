@@ -50,6 +50,8 @@ A decent [pin-type moisture meter](https://www.amazon.com/s?k=pin+type+moisture+
 
 Water damage in drywall falls into roughly three categories, and treating them the same is where people go wrong.
 
+![A rectangular opening cut in drywall showing pink insulation, with a utility knife and dust mask on the floor](/img/heroes/z2-how-to-repair-drywall-water-damage.jpg)
+
 **Surface staining only.** The drywall feels firm, no soft spots, no bubbling, no mold. The paper face is intact. This means the water came through fast and dried before it fully saturated the core. This typically appears after a one-time event like a burst pipe that got caught quickly, or a small roof leak that dried between rainstorms. This is paintable. Clean the stain with a diluted bleach solution (one cup bleach per gallon of water), let it dry completely, prime with a [shellac-based stain blocker](https://www.amazon.com/s?k=shellac+based+stain+blocker+primer&tag=contentportfo-20) (Zinsser BIN is a reliable choice), and paint. Total materials: under $30. Time: one afternoon.
 
 **Compromised drywall core.** Press the area with your thumb. If it gives even slightly, if it feels spongy or crumbly, or if you see paper delaminating from the gypsum core, you're looking at replacement, not repair. Wet gypsum loses structural integrity fast and it doesn't fully recover when it dries. Skim coating over soft drywall is money wasted. You'll need to cut it out.

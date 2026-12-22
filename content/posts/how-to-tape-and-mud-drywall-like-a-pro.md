@@ -35,6 +35,8 @@ The tape reinforces seams so they don't crack over time. [Joint compound](https:
 
 Gather everything before you start so you're not running to the hardware store mid-project. The right tools make a real difference.
 
+![A putty knife spreading white joint compound along a drywall seam](/img/heroes/z2-how-to-tape-and-mud-drywall-like-a-pro.jpg)
+
 * **Joint compound (mud):** Pre-mixed or powdered (pre-mixed is easier if you're just starting)
 * **[Drywall tape](https://www.amazon.com/s?k=drywall+tape+paper+mesh&tag=contentportfo-20)**, paper tape or fiberglass mesh tape
 * **6-inch [drywall knife](https://www.amazon.com/s?k=drywall+knife+6+inch+10+inch&tag=contentportfo-20)**, for detail work and first coats

@@ -53,6 +53,8 @@ Quick diagnostic logic, in order:
 
 If the GFCI and breaker checks came up empty, you're likely looking at a loose wire connection or a failed receptacle. Both are fixable. Neither requires an electrician unless you find something unexpected inside the box.
 
+![A white wall outlet with a black flashlight on the floor beneath it](/img/heroes/z2-how-to-fix-an-outlet-that-stopped-working.jpg)
+
 Before you touch anything, cut the power at the breaker, then verify it's off with a [non-contact voltage tester](https://www.amazon.com/s?k=non-contact+voltage+tester&tag=contentportfo-20). A basic model like the Klein Tools NCVT-3 is a good pick and costs about $23, which makes it one of the most useful tools you can keep in a toolbox. Check that the tester lights up on a known live outlet first, so you know it works. Don't trust the breaker label. Test the outlet anyway. Labels in older panels lie.
 
 Once you've confirmed zero voltage, remove the [outlet cover plate](https://www.amazon.com/s?k=electrical+outlet+cover+plate&tag=contentportfo-20) (one screw, usually), then unscrew the receptacle from the box with a flathead or #2 Phillips. Pull it out carefully. You've got several inches of wire in there, so don't yank.

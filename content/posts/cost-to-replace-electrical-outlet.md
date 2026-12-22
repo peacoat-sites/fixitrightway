@@ -3,7 +3,8 @@ title: "Electrical Outlet Replacement Cost: What to Budget"
 date: 2026-12-17T13:55:13.993161+00:00
 draft: false
 description: "Learn what you'll pay to replace an electrical outlet, including labor costs, outlet types, and factors that affect pricing."
-image: "/img/heroes/6519918.jpg"
+image: "/img/heroes/z-cost-to-replace-electrical-outlet.jpg"
+image_alt: "A white wall outlet with a screwdriver at its cover plate"
 categories: ["Electrical"]
 tags: ["repair costs", "outlets and switches"]
 author: "Fix It Right Way Editorial Team"

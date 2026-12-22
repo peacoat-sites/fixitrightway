@@ -38,6 +38,8 @@ Look for mold too. Black, green, or fuzzy patches are a huge red flag that need 
 
 Fix the leak, let the area dry for 24 to 48 hours, then match the repair to the damage. A hard, stained ceiling needs cleaning, stain-blocking primer and paint. Soft, crumbling or flexing drywall must be cut out and patched.
 
+![A white ceiling with a large brown ring shaped water stain above a stepladder](/img/heroes/z2-how-to-fix-a-water-damaged-ceiling.jpg)
+
 **Quick decision guide**
 
 | What you find | What to do |

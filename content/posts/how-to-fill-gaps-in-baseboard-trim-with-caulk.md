@@ -46,6 +46,8 @@ One thing you'll notice when you get down close: gaps at the wall-to-trim line a
 
 As of July 2026, the two products best suited to most baseboard jobs are [DAP Alex Plus](https://www.amazon.com/s?k=dap+alex+plus+caulk&tag=contentportfo-20) (about $5 per tube at most home improvement stores) and [GE Siliconized Latex Sealant](https://www.amazon.com/s?k=ge+siliconized+latex+sealant&tag=contentportfo-20) (around $7). Both are paintable, which matters because clear silicone, while more waterproof, will never accept latex paint properly and you'll end up with a glossy line that catches light and looks terrible.
 
+![A caulking gun and a foam backer rod roll beside a white baseboard on a wood floor](/img/heroes/z2-how-to-fill-gaps-in-baseboard-trim-with-caulk.jpg)
+
 Here's a quick comparison of the common products for this job:
 
 | Product | Price (2026) | Paintable | Flexibility | Best For | Notes |

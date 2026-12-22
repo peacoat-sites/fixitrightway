@@ -41,6 +41,8 @@ There's also the practical side. Old countertops collect bacteria in cracks and 
 
 Get everything gathered before you start. You'll thank yourself for not having to hunt down a tool mid-project.
 
+![A butcher block countertop clamped on white kitchen cabinets with a tape measure](/img/heroes/z2-how-to-replace-a-kitchen-countertop.jpg)
+
 Here's what you need:
 
 * [Utility knife or box cutter](https://www.amazon.com/s?k=utility+knife+box+cutter&tag=contentportfo-20)

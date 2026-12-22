@@ -48,6 +48,8 @@ There are two fundamental categories: penetrating sealers and topical sealers. T
 
 Penetrating sealers (silane, siloxane, silane-siloxane blends) soak into the concrete and chemically bond with it. They don't change the look of the surface at all. They're invisible. They're the right call for raw concrete in freeze-thaw climates, for anyone who doesn't want a shiny finish, and for surfaces that see heavy traffic. The [Siloxa-Tek 8500](https://www.amazon.com/s?k=siloxa-tek+8500+concrete+sealer&tag=contentportfo-20) from Ghostshield runs about $89 for a 1-gallon jug and covers roughly 200 to 400 square feet depending on how porous your concrete is. It is a strong choice for climates like Minnesota or Vermont.
 
+![A long handled squeegee on a concrete slab](/img/heroes/z2-how-to-seal-a-concrete-driveway-diy.jpg)
+
 Topical sealers (acrylic, polyurethane, epoxy) sit on top of the surface and form a film. They give you that wet, glossy look if you want it, and they're better at resisting oil stains. The tradeoff: they need to be reapplied every 2 to 5 years, they can peel if moisture gets trapped underneath, and they get slippery when wet unless you add a non-slip additive. Foundation Armor AR350, a solvent-based acrylic, is popular in the DIY market at around $75 per gallon and covers about 200 to 300 square feet.
 
 Here's a breakdown of what you're actually looking at across sealer types:

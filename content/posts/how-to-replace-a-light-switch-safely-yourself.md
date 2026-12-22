@@ -61,6 +61,8 @@ Experienced electricians and homeowners often skip this step because they're "ju
 
 Go to your electrical panel, find the breaker that controls the room or circuit you're working on, and flip it off. Then go back to the switch and try to turn the light on. If nothing happens, you're good. If it still works, you've got the wrong breaker. Don't touch anything in that box until the light is dead.
 
+![A white light switch on a pale wall with a screwdriver on the ledge below](/img/heroes/z2-how-to-replace-a-light-switch-safely-yourself.jpg)
+
 After that, grab a [non-contact voltage tester](https://www.amazon.com/s?k=non-contact+voltage+tester&tag=contentportfo-20) before you touch a single wire. You can get a reliable one, like the Klein Tools NCVT-1, for about $18 at any hardware store. Hold it near the wires once you've pulled the switch out of the wall. If it beeps or lights up, stop. There's still live power somewhere, possibly a multi-switch circuit or a wiring configuration you weren't expecting.
 
 ---
