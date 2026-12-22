@@ -115,12 +115,6 @@ Once the board is in, the cut edges need to be clean and square enough to tape. 
 
 Finishing is where most people's patience runs out. Plan for it before you start, and you'll avoid the most common regret: a clean cut in a wall that looks worse after the mud.
 
-## Sources
-
-- [OSHA](https://www.osha.gov): Occupational safety guidance for handling and cutting building materials, including silica and dust exposure from drywall work.
-- [EPA asbestos guidance](https://www.epa.gov/asbestos): Guidance on asbestos in older building materials and how to get a sample tested.
-- [USG Sheetrock Brand Installation and Finishing Guide](https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/sheetrock-gypsum-panels-installation-guide-en-J371.pdf): Manufacturer installation and cutting guidance for its gypsum board products.
-
 ### Do I need a permit to cut drywall?
 
 Usually not for a small patch or a standard outlet cutout. Permits become likely when you remove or alter a wall, change electrical or plumbing runs, or work on a fire-rated or load-bearing wall. Call your local building department before you start.
@@ -140,5 +134,13 @@ Use a stud finder, trace visible wires and boxes, and check for plumbing by look
 ### Is it worth buying a whole sheet for a small patch?
 
 Often yes, since most lumberyards and home centers sell full sheets and won't break them down for you. Keep the offcut, since it'll cover the next small repair.
+
+## Sources
+
+- [OSHA](https://www.osha.gov): Occupational safety guidance for handling and cutting building materials, including silica and dust exposure from drywall work.
+- [EPA asbestos guidance](https://www.epa.gov/asbestos): Guidance on asbestos in older building materials and how to get a sample tested.
+- [USG Sheetrock Brand Installation and Finishing Guide](https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/sheetrock-gypsum-panels-installation-guide-en-J371.pdf): Manufacturer installation and cutting guidance for its gypsum board products.
+
+---
 
 *Photo: [kaboompics](https://www.pexels.com/@karola-g) via Pexels*

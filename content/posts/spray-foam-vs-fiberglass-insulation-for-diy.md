@@ -86,7 +86,3 @@ The IRC (International Residential Code) has specific requirements by climate zo
 Pick the project you can actually do well, not the most ambitious one. A properly installed attic with air sealing and fiberglass batts will outperform a sloppy spray foam job every time. Know your limits. Know your climate. Spend the money where it moves the needle.
 
 *Photo: [Kindel Media](https://www.pexels.com/@kindelmedia) via Pexels*
-
-## Sources
-
-- [Kindel Media](https://www.pexels.com/@kindelmedia)

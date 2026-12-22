@@ -102,12 +102,10 @@ You've snaked it, it cleared, and it came back within a week. This pattern usual
 
 ## What This Costs vs. Calling a Plumber
 
-## Sources
-
-- [Thomas Shockey](https://www.pexels.com/@thomas-shockey-14125561)
-
 A plumber will charge $150 to $300 to snake a bathroom sink drain, depending on your market and whether it's a weekend call. In major metro areas, that low end is often $200 now. The Husky hand snake is $25, handles bathroom sinks, laundry standpipes, and tub drains, and lasts ten-plus years with basic care. Even if you only use it twice, the math is obvious.
 
 The one situation where skipping the DIY and calling a professional immediately makes sense: PVC drainpipes under a bathroom added as an addition or in an older renovation, where the P-trap connections look questionable or a joint was taped over at some point. In that case, don't snake it. That's a drain ripe for leaking the moment cable tension is introduced. Have someone on hand who can also replace fittings.
+
+---
 
 *Photo: [Thomas Shockey](https://www.pexels.com/@thomas-shockey-14125561) via Pexels*

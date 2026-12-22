@@ -78,10 +78,6 @@ For flat paint, you're in luck. Flat hides sheen variation better than any other
 
 ## When to Repaint the Whole Wall
 
-## Sources
-
-- [Blue Bird](https://www.pexels.com/@blue-bird)
-
 Sometimes the honest answer is that a touch-up won't work. If the wall paint is more than eight years old, has been repainted over several different products, or the original color is significantly faded from sun exposure, no amount of careful technique will make a small patch disappear. You're better off repainting the entire wall, floor to ceiling, corner to corner.
 
 A full wall repaint on an average 10x12 room runs $200 to $400 in materials if you're DIYing it, or $600 to $900 for a professional painter in most Midwest and Southeast markets. On the coasts, add 30 to 50 percent. That sounds like a lot compared to dabbing on a little touch-up paint, but it's the right answer when the wall has aged past the point where spot repairs are invisible.
@@ -89,5 +85,7 @@ A full wall repaint on an average 10x12 room runs $200 to $400 in materials if y
 Sometimes a full repaint is the better call than a touch-up, and it isn't about doing more work than necessary. A bad touch-up that screams at you every time you walk in the room is worse than the original damage. If the wall is old, has been repainted with several products, or is faded from sun, plan on repainting the whole wall.
 
 The difference between a touch-up that's invisible and one that bugs you for the next five years mostly comes down to patience at each step: letting things dry, applying thin coats, and being willing to repaint the whole wall when the situation has moved past what a touch-up can fix. That last part is the hardest to accept, because it means admitting the quick fix won't work. Decide early, before you open the can, whether the wall's age and condition give a small patch a fair chance.
+
+---
 
 *Photo: [Blue Bird](https://www.pexels.com/@blue-bird) via Pexels*

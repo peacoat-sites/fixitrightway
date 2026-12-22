@@ -142,13 +142,3 @@ Painting your brick fireplace is one of the most rewarding projects you can do y
 The key is time. Don't rush the cleaning and priming. That's where the magic happens. The painting itself is straightforward after that. Whether you go classic white or bold charcoal, your newly painted fireplace becomes the centerpiece your room deserves.
 
 Photo by [Point3D Commercial Imaging Ltd.](https://unsplash.com/@3dottawa?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-
----
-
-## Sources
-
-- [Lotus Design N Print](https://unsplash.com/@lotusdnp?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Zac Gudakov](https://unsplash.com/@zacgudakov?utm_source=seniorstrength&utm_medium=referral)
-- [PAN XIAOZHEN](https://unsplash.com/@zhenhappy?utm_source=seniorstrength&utm_medium=referral)
-- [Point3D Commercial Imaging Ltd.](https://unsplash.com/@3dottawa?utm_source=seniorstrength&utm_medium=referral)

@@ -90,9 +90,3 @@ If you see paint buildup, the right call is to strip the edge back to bare wood 
 The fix that works is almost always the simplest one: tight hinges, a little planing, a coat of paint on the exposed edge. Sometimes $6 in toothpicks and wood glue can solve what seems like a $400 problem. Take twenty minutes to actually diagnose it before you do anything else. That's the whole trick.
 
 *Photo: [Curtis Adams](https://www.pexels.com/@curtis-adams-1694007) via Pexels*
-
----
-
-## Sources
-
-- [Curtis Adams](https://www.pexels.com/@curtis-adams-1694007)

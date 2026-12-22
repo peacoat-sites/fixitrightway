@@ -77,10 +77,6 @@ Let it cure. Silicone needs 24 hours before light water exposure and a full 72 h
 
 ## What Goes Wrong (And How to Avoid It)
 
-## Sources
-
-- [Castorly Stock](https://www.pexels.com/@castorlystock)
-
 Mold behind the new bead, within weeks. Almost always means moisture was trapped during application, either the surface wasn't dry, or the caulk was applied over residue that held moisture. Start over, prep better.
 
 Caulk that peels away cleanly in one strip after a few months. That's an adhesion failure, and it usually comes from a dirty or contaminated surface. Soap film, body oils, even residue from cleaning products can prevent silicone from bonding. Alcohol wipe before you caulk, every time.
@@ -92,5 +88,7 @@ A bead that cracks within a year. On a brand-new tub install, this is often beca
 ---
 
 A well-done caulk joint is one of those things that nobody notices. Which is exactly the point. Get it right and it'll quietly protect your walls and subfloor for years. Get it wrong and you'll be back here in six months, wondering why it's already peeling. Follow the prep steps even when they feel tedious, use real silicone, fill the tub first, and wait the full cure time. That's genuinely most of it.
+
+---
 
 *Photo: [Castorly Stock](https://www.pexels.com/@castorlystock) via Pexels*

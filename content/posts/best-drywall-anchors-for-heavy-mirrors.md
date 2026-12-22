@@ -85,11 +85,6 @@ One more thing: if your drywall feels soft or spongy around where you're drillin
 
 ## What about those specialty mirror-hanging systems?
 
-## Sources
-
-- [Nic Wood](https://www.pexels.com/@nic-scrollstoppingphotos)
-- TOGGLER's own testing
-
 OOK and Hillman both make mirror-specific hanging hardware, usually a J-hook or D-ring system with multiple anchor points built into a plate. These work fine for mirrors with a dedicated wire or French cleat back, and they spread the load better than a single anchor point. I'd use them for mid-weight mirrors (20-50 pounds) where I can't hit studs and want a clean look. They're not magic, though. They're still relying on the same drywall anchor principles.
 
 Monkey Hooks are another option: inexpensive, quick to install, and require no drill. They're rated for up to 35 pounds and work well for lightweight framed prints and small mirrors under 15 pounds. For heavier items like a 40-pound mirror, they're not suitable.
@@ -97,5 +92,11 @@ Monkey Hooks are another option: inexpensive, quick to install, and require no d
 ---
 
 Take the extra 20 minutes to do this correctly. A mirror is heavy, it's often irreplaceable, and if it comes down wrong it can hurt someone. The SnapToggle costs $2 more than the plastic anchor. That math is easy.
+
+## Sources
+
+- TOGGLER's own testing
+
+---
 
 *Photo: [Nic Wood](https://www.pexels.com/@nic-scrollstoppingphotos) via Pexels*

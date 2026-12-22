@@ -126,5 +126,3 @@ Call a pro if:
 Plaster walls, which are common in homes built before 1950, have a completely different repair process involving bonding agents and plaster compound. A doorknob hole in plaster should be assessed differently than drywall.
 
 The whole job, done right, takes about two days if you count drying time. Your actual hands-on time is maybe 90 minutes. The patch blends in, you paint it, you install the door stop, and you're done. Take your time on the coats, don't skip the primer, and your wall will look like nothing ever happened.
-
----

@@ -101,15 +101,13 @@ Consistent stock positioning matters. Don't nest the crown at the spring angle f
 
 Save yourself a ruined piece by test-cutting in pine or MDF scraps that match your molding's thickness before touching the real material. Save on scrap material costs by reading our guide to crown molding estimating.
 
+One more thing worth saying: your first inside corner probably won't be perfect, and that's not a reflection of whether you should be doing this. Even finish carpenters make two or three cope cuts before one sits exactly right. The material is cheap enough to practice on. What you're building is the spatial intuition for how the profile of the molding translates to the saw cut, and that intuition sticks once it clicks. It always clicks.
+
 ## Sources
 
 - [Fine Homebuilding](https://www.finehomebuilding.com/): Home construction tips, tool reviews, and remodeling advice, including trim carpentry.
 - [BuildingAdvisor](https://buildingadvisor.com/): Practical building and remodeling advice, including interior trim installation.
 
 ---
-
----
-
-One more thing worth saying: your first inside corner probably won't be perfect, and that's not a reflection of whether you should be doing this. Even finish carpenters make two or three cope cuts before one sits exactly right. The material is cheap enough to practice on. What you're building is the spatial intuition for how the profile of the molding translates to the saw cut, and that intuition sticks once it clicks. It always clicks.
 
 *Photo: [La Miko](https://www.pexels.com/@lamiko) via Pexels*

@@ -94,10 +94,6 @@ If you genuinely can't find a match and the plank is in a visible area, steal a 
 
 ## When to Call a Pro
 
-## Sources
-
-- [Pixabay](https://www.pexels.com/@pixabay)
-
 Most single-plank repairs don't require a pro. But a few situations warrant it.
 
 If the damage came from water and you're not sure how far it spread, you need to know before you close that floor back up. Water under laminate is a mold situation waiting to happen. A moisture meter (you can rent one from Home Depot for about $30 a day, or buy a decent one like the General Tools MMD7NP for around $25) will tell you whether the subfloor is actually dry.
@@ -107,5 +103,7 @@ If the subfloor itself is damaged, soft, or bouncy, that's a structural repair b
 And if your floor was installed as a glue-down (some older laminate and most engineered hardwood was), the whole approach changes. Glue-down plank removal requires a floor scraper and considerably more time. That one I'd price out with a professional first, because labor on glue-down removal is legitimately messy.
 
 One more thing: the repair you do this weekend doesn't have to be perfect forever. If you get it 90% right, that's a floor that looks good and performs well. Laminate is forgiving in a lot of ways, and a solid repair with decent technique will hold up for years. Don't let the pursuit of a perfect match or a flawless seam keep you from actually fixing the thing.
+
+---
 
 *Photo: [Pixabay](https://www.pexels.com/@pixabay) via Pexels*

@@ -117,6 +117,3 @@ One open question is how regional humidity (Gulf Coast versus the Mountain West,
 - [Paint Quality Institute](https://www.paintquality.com): Industry organization with information on paint quality and performance.
 - [American Coatings Association (ACA)](https://www.paint.org/): Trade association for the paint and coatings industry.
 - [HUD Healthy Homes Program](https://www.hud.gov/program_offices/healthy_homes): HUD Office of Lead Hazard Control and Healthy Homes resources on healthy housing.
-
----
-

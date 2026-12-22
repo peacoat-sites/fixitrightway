@@ -24,7 +24,7 @@ So yes, you might be wondering: can an average homeowner actually pull this off 
 
 Let's start with the money, because that's what's driving this conversation. A professionally installed heat pump mini-split system runs $8,000 to $20,000 before any rebates, depending on capacity, brand, and your local labor market. The federal 25C tax credit is no longer available for property placed in service after December 31, 2025, so utility and state rebates are now the main incentive programs to check, but you still need the cash up front, and contractor markups remain steep. Zone Air estimates DIYers save $3,000 to $5,000 versus a comparable contractor-installed system, and that's a credible range given what installation labor actually costs right now.
 
-Here's some context on why contractor pricing is where it is. The construction trades are short roughly 500,000 workers in 2026. When skilled labor is scarce, it's expensive. And [lumber tariffs on Canadian softwood](/how-2026-tariffs-are-changing-the-math-on-summer-diy-projects/) are sitting near 35.9%, which has contributed to lumber prices rising 5.11% in Q2 2026 alone, a ninth consecutive quarter of year-over-year growth. That affects everything in a renovation budget, even projects that are mostly equipment. The cost environment is genuinely pushing more homeowners toward doing more themselves.
+Here's some context on why contractor pricing is where it is. The construction trades are short roughly 500,000 workers in 2026. When skilled labor is scarce, it's expensive. And [lumber tariffs on Canadian softwood](/building-material-prices/) are sitting near 35.9%, which has contributed to lumber prices rising 5.11% in Q2 2026 alone, a ninth consecutive quarter of year-over-year growth. That affects everything in a renovation budget, even projects that are mostly equipment. The cost environment is genuinely pushing more homeowners toward doing more themselves.
 
 ## What Makes These DIY Systems Actually DIY
 
@@ -75,5 +75,3 @@ The DIY mini-split category has genuinely matured. Zone Air entering the market 
 - [Lumber, Trading Economics](https://tradingeconomics.com/commodity/lumber) (July 3, 2026)
 
 *Photo: [Sergey  Meshkov](https://www.pexels.com/@19x14) via Pexels*
-
----

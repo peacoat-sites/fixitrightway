@@ -93,10 +93,6 @@ Don't use a foam roller on curved or detailed trim like fluted casings, chair ra
 
 ## Common Mistakes That Undo Good Technique
 
-## Sources
-
-- [Ikke mist deg selv Goshawk](https://www.pexels.com/@ikke-mist-deg-selv-goshawk-66352007)
-
 **Painting in direct sunlight or a warm room.** Heat accelerates drying time dramatically. If the room is above 75 degrees or direct sun is hitting the trim, your working time shortens to almost nothing. Paint in the morning, work in cooler temperatures when possible.
 
 **Using paint straight from a cold garage.** Cold paint is thick paint. It won't level properly and will show every stroke. Let your paint sit at room temperature for at least an hour before opening the can.
@@ -108,5 +104,7 @@ Don't use a foam roller on curved or detailed trim like fluted casings, chair ra
 **Using the wrong sheen.** Semi-gloss is the standard for trim because it's durable and easy to clean. High-gloss looks stunning in photos but shows every surface imperfection and every brush mark with brutal clarity. If your trim surface isn't perfectly smooth, high-gloss will actually look worse than semi-gloss even with good technique.
 
 Smooth trim comes down to three things: the right paint with enough open time to level itself, a quality brush that you load and use correctly, and enough patience to sand between coats and not go back over tacking paint. None of it is complicated once you know what's actually causing the problem. Do those things, and your trim will look like it was sprayed.
+
+---
 
 *Photo: [Ikke mist deg selv Goshawk](https://www.pexels.com/@ikke-mist-deg-selv-goshawk-66352007) via Pexels*

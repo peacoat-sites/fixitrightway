@@ -16,7 +16,7 @@ slug: "the-deferred-repair-backlog-which-fixes-to-tackle-first"
 affiliate_disclosure: true
 ---
 
-Nearly 7 in 10 American homeowners are sitting on a pile of unfinished repairs [right now](/how-to-shop-for-materials-right-now-and-beat-tariff-price-hikes/). That's not a rough estimate. Hippo's 2026 Homeowner Anxiety Report, released in May, put the number at 69%, and what surprised me when I read through the full report was how honest people were about *why*. It's not ignorance. Most homeowners know exactly what's wrong with their house. They're just paralyzed by the list, the cost, or both. And with summer finally here, a lot of people are ready to stop avoiding it. The question isn't whether to start. It's where.
+Nearly 7 in 10 American homeowners are sitting on a pile of unfinished repairs [right now](/building-material-prices/). That's not a rough estimate. Hippo's 2026 Homeowner Anxiety Report, released in May, put the number at 69%, and what surprised me when I read through the full report was how honest people were about *why*. It's not ignorance. Most homeowners know exactly what's wrong with their house. They're just paralyzed by the list, the cost, or both. And with summer finally here, a lot of people are ready to stop avoiding it. The question isn't whether to start. It's where.
 
 The answer is not "whatever's cheapest." I'll be honest: that instinct is how a $400 plumbing fix becomes a $12,000 subfloor replacement. Urgency and cost are different axes entirely, and treating your backlog like a to-do list you can just work through top to bottom is one of the most expensive mistakes I see homeowners make.
 

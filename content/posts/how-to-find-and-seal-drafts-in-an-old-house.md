@@ -27,7 +27,7 @@ faqs:
 lastmod: 2026-11-16T16:00:00Z
 ---
 
-Most homeowners who complain about high heating bills are blaming their insulation. Nine times out of ten, the real culprit is air leakage. I've reinsulated attics for clients who still had $400 winter gas bills, only to find later that their old double-hung windows were basically open slots to the outside. Fixing drafts first, before you spend a dime on new insulation or HVAC equipment, is almost always the right call.
+Most homeowners who complain about high heating bills are blaming their insulation. In an old house, air leakage is often the bigger problem. New attic insulation won't do much if the old double-hung windows are basically open slots to the outside. Fixing drafts first, before you spend a dime on new insulation or HVAC equipment, is almost always the right call.
 
 Old houses are a different animal from new construction. A 1920s craftsman or a 1950s cape cod wasn't built with anything approaching air sealing in mind. They relied on drafts. Actual drafts, intentional ones, for combustion air and moisture management. That building science has since been turned on its head, but the houses are still standing, still leaking, and still costing their owners money every month.
 
@@ -91,8 +91,6 @@ Air sealing is one of the more genuinely DIY-friendly things in home performance
 Houses with older combustion appliances (gas furnaces, water heaters, boilers) need combustion air. Seal a house too tight without understanding the mechanical ventilation picture and you can create back-drafting, where flue gases including carbon monoxide are drawn back into the living space. This is a real danger. If your house has any atmospheric-draft combustion appliances and you're planning serious air sealing beyond weatherstripping, get that blower door test first and have an HVAC tech assess your combustion safety afterward.
 
 Also: if you find significant rot, failed flashing, or signs of chronic moisture infiltration while you're poking around looking for drafts, stop and get a contractor or building inspector in before you start sealing. Trapping moisture is worse than the drafts.
-
----
 
 ---
 

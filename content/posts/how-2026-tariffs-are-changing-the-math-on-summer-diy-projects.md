@@ -79,5 +79,3 @@ The summer of 2026 isn't a great time to stretch your budget to the edge on a bi
 - [Lumber Prices in 2026: What Builders and Homeowners Need to Know Now](https://www.lumbercapital.com/post/lumber-prices-in-2026-what-builders-and-homeowners-need-to-know-now) (December 15, 2025)
 
 *Photo: [Nishant Aneja](https://www.pexels.com/@nishantaneja) via Pexels*
-
----

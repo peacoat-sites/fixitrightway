@@ -95,10 +95,6 @@ The product is only part of the equation. Application matters more than most DIY
 
 ## What It Actually Costs to Do This Right
 
-## Sources
-
-- [Faruk Tokluoğlu](https://www.pexels.com/@faruktokluoglu)
-
 Let me give you real numbers rather than vague ranges.
 
 A 1,500 square foot home with dark walls in four rooms, roughly 800 square feet of wall space to repaint, will use approximately 2 gallons of primer at proper coverage rates. Shellac covers about 300 to 400 square feet per gallon on porous or problem surfaces; water-based high-hide gets you closer to 400 to 450 square feet.
@@ -115,5 +111,7 @@ If you're hiring out the priming, expect to add $1.50 to $2.50 per square foot i
 ---
 
 The mistake most people make isn't buying the wrong primer. It's buying primer without understanding what specific problem they're solving. Dark pigment bleed-through and simple opacity are different problems. A wall that's midnight blue needs different chemistry than one that's deep red, and both need something different than a wall that's just a darker version of what you're painting next. Spend ten minutes figuring out exactly what you're dealing with before you're standing in the paint aisle, and you'll make a smarter call. The right primer, properly applied, can make a one-coat transformation possible. It just takes buying the right one.
+
+---
 
 *Photo: [Faruk Tokluoğlu](https://www.pexels.com/@faruktokluoglu) via Pexels*

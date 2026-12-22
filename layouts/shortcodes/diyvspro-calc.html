@@ -44,7 +44,7 @@
       <div class="rc"><span class="rl">Pro Cost</span><span class="rv" id="dvp-pro-total">—</span><span class="rs">your quote</span></div>
     </div>
     <div class="dvp-verdict" id="dvp-verdict"></div>
-    <p class="dvp-note">Material estimates are averages and vary by region and product quality. Pro quotes include labor and often materials. Time value is subjective — only you know how you'd rather spend a weekend.</p>
+    <p class="dvp-note">Material estimates are averages and vary by region and product quality. Pro quotes include labor and often materials. Time value is subjective, and only you know how you'd rather spend a weekend.</p>
   </div>
 </div>
 
@@ -71,7 +71,7 @@ function dvpCalc(){
   var timeCost=hrs*hrval;
   var diyTotal=mats+timeCost;
   var savings=proq-diyTotal;
-  var beHours = proq>mats ? (proq-mats)/hrval : 0;
+  var beWage = proq>mats && hrs>0 ? (proq-mats)/hrs : 0;
 
   document.getElementById('dvp-mats').textContent=fmt(mats);
   document.getElementById('dvp-time').textContent=fmt(timeCost);
@@ -84,7 +84,7 @@ function dvpCalc(){
     verdict='<b>DIY saves you '+fmt(savings)+'</b> on this project. You\'d spend '+hrs+' hour'+(hrs!==1?'s':'')+' doing it yourself, but walk away with '+fmt(savings)+' more in your pocket.';
   } else if(savings<0){
     var flip=Math.abs(savings);
-    verdict='<b>Hiring a pro saves you '+fmt(flip)+'</b> once your time is valued at '+fmt(hrval)+'/hr. DIY would only be worth it if your time is worth less than '+fmt(beHours>0?Math.round(beHours/hrs*10)/10:0)+'/hr.';
+    verdict='<b>Hiring a pro saves you '+fmt(flip)+'</b> once your time is valued at '+fmt(hrval)+'/hr. '+(beWage>0?'DIY comes out ahead if you value your time at less than '+fmt(beWage)+'/hr.':'The materials alone cost more than the quote.');
   } else {
     verdict='<b>DIY and Pro cost the same</b> at your current hourly value. The choice comes down to whether you enjoy the work.';
   }

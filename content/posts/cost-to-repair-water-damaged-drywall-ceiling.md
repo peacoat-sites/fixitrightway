@@ -105,5 +105,3 @@ For example, consider a burst supply line to an upstairs toilet. If the owner ca
 ---
 
 *Photo: [Krakograff Textures](https://www.pexels.com/@krakograff-textures-124842124) via Pexels*
-
----

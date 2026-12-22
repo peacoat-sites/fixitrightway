@@ -102,12 +102,6 @@ Cut your drywall patch to fit, screw it to the studs, tape and mud the seams. If
 
 ## The Real Cost Breakdown
 
-## Sources
-
-- [Pavel Danilyuk](https://www.pexels.com/@pavel-danilyuk)
-- Do I have to open up my wall for this? Sometimes
-
-
 Cartridge replacement, DIY: $20 to $60 in parts.
 
 Cartridge replacement, plumber: $150 to $300 total.
@@ -121,5 +115,11 @@ Full repair with drywall and tile work by a contractor: $800 to $2,500 depending
 The DIY savings are real. But only if you stop when you're in over your head. The most expensive mistake I see is a homeowner who starts the job, gets stuck at the soldering step, leaves the water off for two weeks, and eventually calls a plumber who now has to undo the partial work first.
 
 Get the diagnosis right before you commit to any of this. The cartridge fix is genuinely accessible for most people willing to take their time. The in-wall work is where you need to be honest about your skill level. There's no shame in calling a plumber for the valve replacement and doing the drywall patch yourself. That's how you get the job done right without paying twice.
+
+## Sources
+
+- Do I have to open up my wall for this? Sometimes
+
+---
 
 *Photo: [Pavel Danilyuk](https://www.pexels.com/@pavel-danilyuk) via Pexels*

@@ -113,8 +113,6 @@ I say this as someone who thinks DIY is great. But I also know the things worth 
 
 ---
 
----
-
 ## Sources
 
 - USG Corporation, "Orange Peel and Textured Finishes Application Guide": Technical specifications for spray pressures, application distances, and drying times for drywall texture products.

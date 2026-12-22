@@ -81,5 +81,3 @@ The deck math changed this year. Working with the new numbers rather than the ol
 - [Commodity Price Volatility Hits Homebuilders as Tariffs Reshape Costs | HousingWire](https://www.housingwire.com/articles/builder-material-costs-tariffs/) (February 2026)
 
 *Photo: [Ron Lach](https://www.pexels.com/@ron-lach) via Pexels*
-
----

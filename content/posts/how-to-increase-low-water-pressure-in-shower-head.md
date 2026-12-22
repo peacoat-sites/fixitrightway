@@ -88,15 +88,6 @@ As of July 2026, these fixtures are widely available and the quality at the $60-
 
 Scenario: Apartment in an older building in Chicago with building-wide pressure issues (tenant couldn't address root cause). Installed a Speakman S-2005-HB at 1.8 gpm, optimized for low pressure. Result: noticeably stronger spray despite no change in supply pressure. Cost: $68.
 
-## Sources
-
-- [U.S. Environmental Protection Agency WaterSense Program](https://www.epa.gov/watersense): Federal standards for shower head flow rates and efficiency labeling, including the 2.0 gpm WaterSense threshold.
-- [International Plumbing Code (IPC), 2021 Edition]: Covers minimum residential water pressure requirements and PRV installation standards.
-- [American Water Works Association (AWWA)](https://www.awwa.org): Industry data on residential water pressure norms, typically 45-80 psi for municipal supply.
-- [HomeAdvisor / Angi Cost Guides (current as of 2026)](https://www.angi.com): Aggregated contractor pricing for PRV replacement, repiping, and plumbing service calls across US markets.
-
----
-
 ### FAQ
 
 #### Can a water softener affect shower pressure?
@@ -118,5 +109,14 @@ If you adjust the screw (turn clockwise to raise pressure) and pressure doesn't 
 #### My shower pressure is fine in the morning but drops by evening. What causes that?
 
 Peak demand. If your area has high usage in the evenings, municipal supply pressure can drop 10-15 psi during those windows. You can verify this by measuring pressure at the hose bib at different times of day. If it tracks with time of day, it's a supply issue you can't fix yourself, but a PRV with a pressure-boosting pump system can compensate for it. That's a plumber conversation, but it is solvable.
+
+## Sources
+
+- [U.S. Environmental Protection Agency WaterSense Program](https://www.epa.gov/watersense): Federal standards for shower head flow rates and efficiency labeling, including the 2.0 gpm WaterSense threshold.
+- [International Plumbing Code (IPC), 2021 Edition]: Covers minimum residential water pressure requirements and PRV installation standards.
+- [American Water Works Association (AWWA)](https://www.awwa.org): Industry data on residential water pressure norms, typically 45-80 psi for municipal supply.
+- [HomeAdvisor / Angi Cost Guides (current as of 2026)](https://www.angi.com): Aggregated contractor pricing for PRV replacement, repiping, and plumbing service calls across US markets.
+
+---
 
 *Photo: [www.kaboompics.com](https://www.pexels.com/@karola-g) via Pexels*

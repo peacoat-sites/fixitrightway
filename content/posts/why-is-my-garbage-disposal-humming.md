@@ -27,7 +27,7 @@ faqs:
     a: "Bones larger than small chicken bones, fibrous materials like celery or artichoke leaves, grease, and anything hard and non-food (bottle caps, glass, silverware). These cause the majority of jams I see in the field."
 ---
 
-A humming [disposal that](/how-to-fix-a-garbage-disposal-that-wont-turn-on/) won't grind is one of the most common service calls I get, and almost nobody talks about the actual cause breakdown. Here's the number that should reframe how you think about this problem: roughly 80% of "dead" garbage disposals that still hum are not broken at all. They're jammed. The motor is alive, the impellers are stuck, and the whole thing can be fixed in under five minutes with a [hex key](https://www.amazon.com/s?k=1%2F4+inch+allen+wrench&tag=contentportfo-20) you probably already own.
+A humming [disposal that](/categories/kitchen/) won't grind is one of the most common service calls I get, and almost nobody talks about the actual cause breakdown. Here's the number that should reframe how you think about this problem: roughly 80% of "dead" garbage disposals that still hum are not broken at all. They're jammed. The motor is alive, the impellers are stuck, and the whole thing can be fixed in under five minutes with a [hex key](https://www.amazon.com/s?k=1%2F4+inch+allen+wrench&tag=contentportfo-20) you probably already own.
 
 The other 20% are worth understanding too, because misdiagnosing them costs people money. A common mistake is buying a new $200 disposal without trying the reset button first. On the flip side, resetting won't help if the motor is burned out and needs replacement anyway. Knowing which situation you're in matters.
 

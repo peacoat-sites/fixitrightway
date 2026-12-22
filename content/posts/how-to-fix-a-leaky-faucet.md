@@ -66,11 +66,6 @@ Knowing exactly where the water is coming from will tell you which parts to buy 
 | **Fix dripping faucet** | $5-$25 | $100-$250 |
 | **Replace outdoor faucet** | $15-$40 | $100-$250 |
 
-| | DIY (parts only) | Professional |
-|---|---|---|
-| **Fix dripping faucet** | $5-$25 | $100-$250 |
-| **Replace outdoor faucet** | $15-$40 | $100-$250 |
-
 Most faucet repairs cost under $25 in parts. A plumber typically charges $100-$250 for the same job. See the [full home repair cost guide](/home-repair-cost-guide/) to compare costs across 30+ repairs.
 
 ## How to Fix the Most Common Types (Step by Step)
@@ -137,5 +132,3 @@ The plumber costs above assume a standard single-visit repair in a typical marke
 What most people don't realize is that plumbers often charge a minimum service call fee of $75-150 just to show up, before they've touched anything. For a $6 washer replacement, that math doesn't work in your favor.
 
 Fixing a leaky faucet is one of those home repairs that rewards you for doing it yourself. Not just because you save money, though you will, but because you learn something about how your house actually works. Once you've done it once, it stops being intimidating. You'll hear that drip at 2 a.m. and think "cartridge, probably" instead of lying there calculating how much a plumber costs. That shift is worth something.
-
----

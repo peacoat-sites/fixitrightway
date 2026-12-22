@@ -52,7 +52,7 @@ The voltage tester is the one item where "I'll skip it this time" isn't an optio
 
 On materials: a standard 15-amp duplex outlet costs about $1.50. A 20-amp outlet runs $3 to $6. GFCI outlets (more on those shortly) range from $15 to $25. Grab a wall plate while you're at it, roughly $1, because the old one is probably cracked or painted over anyway.
 
-Before you buy anything, check the amperage of the circuit. If the breaker is labeled 20 amps, you need a 20-amp outlet. A 20-amp outlet has a T-shaped slot on the left side. A 15-amp outlet has two vertical slots. Mixing these up isn't immediately dangerous, but it's wrong and it will fail inspection.
+Before you buy anything, check the amperage of the circuit. A 20-amp outlet has a T-shaped slot on the left side; a 15-amp outlet has two vertical slots. On a 15-amp breaker, use only 15-amp outlets. On a 20-amp breaker, 15-amp outlets are allowed as long as the circuit feeds more than one receptacle, and a standard duplex outlet already counts as two. A 20-amp circuit with one single receptacle needs a 20-amp outlet.
 
 ---
 
@@ -115,5 +115,3 @@ Replacing a like-for-like outlet in a modern, grounded system is squarely DIY te
 ---
 
 The job itself is simple. The discipline around it, verifying the power is actually dead, documenting before disconnecting, testing after reconnecting, is what separates a clean five-minute task from a hospital visit or a call to an electrician to fix what you started. Do the boring parts right and the rest takes care of itself.
-
----

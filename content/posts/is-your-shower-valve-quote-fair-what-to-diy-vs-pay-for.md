@@ -78,5 +78,3 @@ Here's what I'll leave you with. The homeowner in that Reddit thread probably do
 - [Cost to Repair Shower Valve, Homewyse 2026 Calculator](https://www.homewyse.com/services/cost_to_repair_shower_valve.html) (May 2026)
 
 *Photo: [Anıl Karakaya](https://www.pexels.com/@anilkarakaya) via Pexels*
-
----

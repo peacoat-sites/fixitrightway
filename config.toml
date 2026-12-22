@@ -46,16 +46,12 @@ enableEmoji = true
   hero_color_2 = "#1a0c00"
   hero_color_3 = "#ea580c"
   hero_color_4 = "#080400"
-  monthly_readers = 52000
-  research_hours = 420
-  satisfaction = 96
   trust_extra = "Sources linked in every guide"
   impact_verification = ""
   impact_tracking_id = ""
   persona_name = "Dave Pruitt"
   persona_title = "DIY Home Repair Editor"
   persona_bio = "Self-taught home repair enthusiast who has tackled hundreds of DIY projects over 20 years of homeownership. Dave writes step-by-step guides that explain the why behind every fix."
-  persona_initials = "DP"
   disclaimer = "This content is for informational and educational purposes only. Always follow manufacturer instructions and local building codes. When in doubt, consult a licensed contractor."
 
 [taxonomies]

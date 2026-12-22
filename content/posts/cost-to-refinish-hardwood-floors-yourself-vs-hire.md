@@ -134,5 +134,3 @@ That last one is where DIY really pays off. But notice the person doing it had r
 ---
 
 *Photo: [Magda Ehlers](https://www.pexels.com/@magda-ehlers-pexels) via Pexels*
-
----

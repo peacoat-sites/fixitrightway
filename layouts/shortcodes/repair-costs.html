@@ -1,15 +1,15 @@
 {{/* Repair cost comparison table. Usage: {{< repair-costs >}} */}}
-{{ $rc := site.Data.repair_costs }}
+{{ $rc := index site.Data "repair-costs" }}
 {{ if $rc }}
 <div class="repair-cost-wrap">
-  <p class="rc-meta">Last updated: {{ $rc.updated }} &mdash; {{ $rc.source_note }}</p>
+  <p class="rc-meta">Last updated: {{ $rc.updated }}. {{ $rc.source_note }}</p>
   <div class="rc-controls">
     <label for="rc-filter">Filter by category:</label>
     <select id="rc-filter" onchange="rcFilter()">
       <option value="">All categories</option>
       {{ range $rc.repairs | uniq }}{{ end }}
     </select>
-    <input type="search" id="rc-search" placeholder="Search repairs…" oninput="rcFilter()" />
+    <input type="search" id="rc-search" aria-label="Search repairs" placeholder="Search repairs…" oninput="rcFilter()" />
   </div>
   <div class="rc-table-wrap">
     <table class="repair-cost-table" id="rc-table">
@@ -31,8 +31,8 @@
         <tr data-cat="{{ .category }}" data-name="{{ .name | lower }}">
           <td class="rc-name"><strong>{{ .name }}</strong><div class="rc-tip">{{ .tip }}</div></td>
           <td>{{ .category }}</td>
-          <td class="rc-diy">${{ .diy_low }}–${{ .diy_high }}</td>
-          <td class="rc-pro">${{ .pro_low }}–${{ .pro_high }}</td>
+          <td class="rc-diy">${{ .diy_low }} to ${{ .diy_high }}</td>
+          <td class="rc-pro">${{ .pro_low }} to ${{ .pro_high }}</td>
           <td class="rc-save">up to ${{ $save_high }}</td>
           <td><span class="rc-diff rc-diff-{{ .difficulty | lower }}">{{ .difficulty }}</span></td>
           <td class="rc-time">{{ .time }}</td>

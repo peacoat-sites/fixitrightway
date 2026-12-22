@@ -81,10 +81,6 @@ Here's an opinion you might push back on: I actually prefer hardwired disposals 
 
 ## Mounting and Final Connections
 
-## Sources
-
-- [Jan van der Wolf](https://www.pexels.com/@jan-van-der-wolf-11680885)
-
 Lift the disposal up to the mounting assembly (this is the heavy part, get help or prop it on a bucket to stage it), align the mounting tabs with the mounting ring slots, and rotate clockwise until it locks. Some units have a set point, others twist until they tighten. InSinkErator models lock with a distinct click.
 
 Reconnect the drain elbow to the P-trap. Hand-tighten first, then snug it up with channel-locks. Don't gorilla-grip it; the slip nuts are plastic and they'll crack. Reconnect the dishwasher drain hose and tighten the clamp.
@@ -92,5 +88,7 @@ Reconnect the drain elbow to the P-trap. Hand-tighten first, then snug it up wit
 Before you turn the water or power on, look at the disposal from below with a flashlight. Everything seated evenly? No pinched wires? Drain connections tight?
 
 Turn the water on at the shutoff valve. Run cold water into the sink for 30 seconds while looking under the cabinet. No drips. Now flip the breaker back on and test the disposal. Let it run for a minute and check again for leaks. Done.
+
+---
 
 *Photo: [Jan van der Wolf](https://www.pexels.com/@jan-van-der-wolf-11680885) via Pexels*

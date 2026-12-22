@@ -39,7 +39,7 @@ Leaks from the base of the spout or from around the handle are a different probl
 
 A quick test: with the handle off, look for drips from the spout itself. If the spout drips and the base is dry, the cartridge is the likely cause.
 
-It's worth fixing soon. The EPA's WaterSense program notes that a [faucet dripping](/why-is-my-faucet-dripping/) at one drip per second can waste more than 3,000 gallons per year. A cartridge costs far less than that.
+It's worth fixing soon. The EPA's WaterSense program notes that a [faucet dripping](/how-to-replace-kitchen-faucet-cartridge/) at one drip per second can waste more than 3,000 gallons per year. A cartridge costs far less than that.
 
 {{< ib "decide" />}}
 

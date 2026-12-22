@@ -101,5 +101,3 @@ The top of the door frame, where it meets the header, often gets missed. Heat lo
 None of this insulation works if you have a broken seal at the bottom or gaps around the frame that let outside air push straight through. Seal the envelope first, then insulate.
 
 *Photo: [Jan van der Wolf](https://www.pexels.com/@jan-van-der-wolf-11680885) via Pexels*
-
----

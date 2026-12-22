@@ -3,7 +3,7 @@ title: "How to fix a refrigerator that won&#8217;t cool"
 date: 2026-05-25T20:42:35.265306+00:00
 googlebot_noindex: true
 draft: true
-description: "Is your refrigerator won&#8217;t cool? Follow this step-by-step guide to diagnose and fix the most common causes: from dirty coils to defrost issues,  and g"
+description: "Is your refrigerator won&#8217;t cool? Follow this step-by-step guide to diagnose and fix the most common causes: from dirty coils to defrost issues, and g"
 image: "/img/heroes/8146160.jpg"
 categories: ["kitchen"]
 slug: "how-to-fix-a-refrigerator-that-wont-cool"
@@ -136,17 +136,10 @@ Many appliance repair companies offer free or cheap diagnostic visits. Always ge
 
 ## You've Got This
 
-## Sources
-
-- [Florencia Potter](https://unsplash.com/@florenciapotter?utm_source=seniorstrength&utm_medium=referral)
-- [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
-- [Franco Debartolo](https://unsplash.com/@francotheshooter?utm_source=seniorstrength&utm_medium=referral)
-- [Richard Williams](https://unsplash.com/@richardjw?utm_source=seniorstrength&utm_medium=referral)
-- [Zac Gudakov](https://unsplash.com/@zacgudakov?utm_source=seniorstrength&utm_medium=referral)
-
-
 A warm refrigerator is stressful, but you've got a clear path forward. Most of these fixes take under an hour and cost almost nothing.
 
 Start simple, work methodically, call a pro when it's beyond you. You can handle this.
+
+---
 
 Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)

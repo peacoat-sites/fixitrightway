@@ -97,9 +97,3 @@ Interior basement walls with horizontal cracking, especially if the wall has any
 If you're looking at more than about 50-60 square feet of deteriorated joints, especially overhead work or anything above the first story, the time and physical toll start to outweigh the savings. DIY makes sense in many situations. This is one where the math changes pretty quickly once the scale gets up.
 
 *Photo: [Blue Arauz](https://www.pexels.com/@blue) via Pexels*
-
----
-
-## Sources
-
-- [Blue Arauz](https://www.pexels.com/@blue)

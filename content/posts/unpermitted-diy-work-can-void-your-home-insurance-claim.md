@@ -85,5 +85,3 @@ The confidence driving this summer's DIY boom is genuinely good. People are capa
 - [10 DIY Statistics Shaping Home Improvement (2026-2028), Farnsworth Group](https://www.thefarnsworthgroup.com/blog/10-diy-statistics-shaping-home-improvement) (February 12, 2026)
 
 *Photo: [tnfeez desgin](https://www.pexels.com/@tanfeez) via Pexels*
-
----

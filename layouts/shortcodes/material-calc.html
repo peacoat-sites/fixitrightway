@@ -23,7 +23,7 @@
 <div class="mcalc">
   <div class="mcalc-head">
     <span>DIY Material Calculator</span>
-    <select id="mc-mode" onchange="mcSwitch(this.value)">
+    <select id="mc-mode" aria-label="Project type" onchange="mcSwitch(this.value)">
       <option value="paint">Paint</option>
       <option value="floor">Flooring / Tile</option>
       <option value="concrete">Concrete</option>
@@ -84,7 +84,7 @@
         <div class="rc"><span class="rl">Boxes needed</span><span class="rv" id="f-boxes">—</span><span class="rs">round up</span></div>
       </div>
       <div class="mc-callout" id="f-callout"></div>
-      <p class="mc-note">Always round boxes up — buying extra prevents mismatched dye lots if you need more later.</p>
+      <p class="mc-note">Always round boxes up. Buying extra prevents mismatched dye lots if you need more later.</p>
     </div>
 
     <!-- CONCRETE -->
@@ -196,21 +196,21 @@ function calcFloor(){
   document.getElementById('f-net').textContent=net.toFixed(1)+' sqft';
   document.getElementById('f-waste-v').textContent=total.toFixed(1)+' sqft';
   document.getElementById('f-boxes').textContent=boxes;
-  document.getElementById('f-callout').innerHTML='<b>Order '+boxes+' box'+(boxes!==1?'es':'')+' ('+total.toFixed(1)+' sq ft with '+waste+'% waste)</b> — that\'s '+net.toFixed(1)+' sq ft room area plus cutting allowance.';
+  document.getElementById('f-callout').innerHTML='<b>Order '+boxes+' box'+(boxes!==1?'es':'')+' ('+total.toFixed(1)+' sq ft with '+waste+'% waste)</b>. That is '+net.toFixed(1)+' sq ft room area plus cutting allowance.';
 }
 
 function calcConcrete(){
   var l=v('c-len'),w=v('c-wid'),dep=v('c-dep');
   var cf=l*w*(dep/12);
   var cy=cf/27;
-  var bags60=ceil(cy*45);
-  var bags80=ceil(cy*34);
+  var bags60=ceil(cf/0.45-1e-9);
+  var bags80=ceil(cf/0.6-1e-9);
   document.getElementById('c-cy').textContent=cy.toFixed(2)+' yd³';
   document.getElementById('c-60').textContent=bags60;
   document.getElementById('c-80').textContent=bags80;
   document.getElementById('c-callout').innerHTML=cy>=1
-    ? '<b>'+cy.toFixed(2)+' cubic yards</b> — consider ordering ready-mix concrete for pours this size.'
-    : '<b>'+cy.toFixed(2)+' cubic yards</b> — bagged concrete works well for this volume. Choose '+bags80+' bags of 80 lb for fewer trips.';
+    ? '<b>'+cy.toFixed(2)+' cubic yards</b>. Consider ordering ready-mix concrete for pours this size.'
+    : '<b>'+cy.toFixed(2)+' cubic yards</b>. Bagged concrete works well for this volume. Choose '+bags80+' bags of 80 lb for fewer trips.';
 }
 
 function calcDrywall(){
@@ -232,13 +232,13 @@ function calcMulch(){
   var bags=ceil(cy*13.5);
   document.getElementById('m-cy').textContent=cy.toFixed(2)+' yd³';
   document.getElementById('m-bags').textContent=bags;
-  document.getElementById('m-callout').innerHTML='<b>'+cy.toFixed(2)+' cubic yards</b> of mulch needed — that\'s about <b>'+bags+' bags</b> (2 cu ft each) or consider bulk delivery if over 3 yards.';
+  document.getElementById('m-callout').innerHTML='<b>'+cy.toFixed(2)+' cubic yards</b> of mulch needed. That is about <b>'+bags+' bags</b> (2 cu ft each) or consider bulk delivery if over 3 yards.';
 }
 
 function calcFence(){
   var ft=v('fe-len'),spacing=v('fe-spacing'),rails=v('fe-rails');
-  var posts=Math.floor(ft/spacing)+1;
-  var sections=posts-1;
+  var sections=spacing>0?ceil(ft/spacing):0;
+  var posts=sections?sections+1:0;
   var totalRails=sections*rails;
   var pickets=ceil(ft*12/6);
   document.getElementById('fe-posts').textContent=posts;

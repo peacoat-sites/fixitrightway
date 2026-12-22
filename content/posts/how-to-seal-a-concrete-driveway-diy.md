@@ -115,5 +115,3 @@ For example, imagine a homeowner with a 650-square-foot driveway that has not be
 ---
 
 *Photo: [Nenyasha Manzvera](https://www.pexels.com/@nenmanz) via Pexels*
-
----

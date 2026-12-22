@@ -67,7 +67,7 @@ You should hire this out if the room needs to be built from scratch, you've neve
 
 What most people don't realize is that the hybrid approach often makes the most sense. Do the kit assembly yourself. Hire the electrician for the 240V circuit. Pull the permit yourself (it's allowed in most states for owner-occupied work). You capture the labor savings where you can actually deliver them and outsource the part where licensing and liability actually matter.
 
-The sauna boom of 2026 is real, and the products available to homeowners [right now](/how-to-shop-for-materials-right-now-and-beat-tariff-price-hikes/) are genuinely better than they were even three years ago. That $2,847 custom build exists. So does the project that cost someone $14,000 after permits, electrical surprises, and a contractor to fix the ventilation they'd done wrong. The difference, almost always, is honest self-assessment before the first nail goes in.
+The sauna boom of 2026 is real, and the products available to homeowners [right now](/building-material-prices/) are genuinely better than they were even three years ago. That $2,847 custom build exists. So does the project that cost someone $14,000 after permits, electrical surprises, and a contractor to fix the ventilation they'd done wrong. The difference, almost always, is honest self-assessment before the first nail goes in.
 
 ## Sources
 
