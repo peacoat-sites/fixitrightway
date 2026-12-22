@@ -1,0 +1,80 @@
+{
+ "decide": {
+  "title": "Is your floor a good DIY candidate?",
+  "intro": "Answer two questions to see what this article says about your floor and tile.",
+  "start": "floor_type",
+  "nodes": {
+   "floor_type": {
+    "q": "What is under the tile?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Concrete slab or solid plywood",
+      "next": "tile_type"
+     },
+     {
+      "label": "Second-story wood floor",
+      "next": "wood_floor"
+     },
+     {
+      "label": "Old vinyl or linoleum",
+      "next": "old_vinyl"
+     }
+    ]
+   },
+   "tile_type": {
+    "q": "What tile are you planning to use?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Large-format, over about 15 inches a side",
+      "next": "large_tile"
+     },
+     {
+      "label": "Natural stone",
+      "next": "stone_tile"
+     },
+     {
+      "label": "Porcelain or glazed ceramic, standard size",
+      "next": "easy_tile"
+     }
+    ]
+   },
+   "wood_floor": {
+    "tone": "stop",
+    "tag": "Call a pro",
+    "title": "Second-story wood floor",
+    "text": "Wood moves with humidity and seasons, which will crack rigid tile and grout. Hire a pro unless you have a clear plan for stiffening the floor.",
+    "cost": ""
+   },
+   "old_vinyl": {
+    "tone": "warn",
+    "tag": "Check before you start",
+    "title": "Tile over old vinyl",
+    "text": "This is possible but risky. Confirm the old layer is well bonded and the floor underneath is flat.",
+    "cost": ""
+   },
+   "large_tile": {
+    "tone": "warn",
+    "tag": "Less forgiving",
+    "title": "Large-format tile",
+    "text": "It needs a flatter floor, more precise layout, and often a leveling mortar.",
+    "cost": ""
+   },
+   "stone_tile": {
+    "tone": "warn",
+    "tag": "Take extra care",
+    "title": "Natural stone",
+    "text": "Some marbles and limestones stain, etch, or crack more easily. Sealing and cutting take more care.",
+    "cost": ""
+   },
+   "easy_tile": {
+    "tone": "ok",
+    "tag": "Good first choice",
+    "title": "Porcelain or glazed ceramic",
+    "text": "These are the most forgiving choices for a first floor.",
+    "cost": ""
+   }
+  }
+ }
+}
