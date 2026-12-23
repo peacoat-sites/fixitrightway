@@ -89,6 +89,10 @@ If your exhaust fan vents into the attic instead of outside, you've got a design
 
 Caulk lifespan in a well-maintained shower is typically 5 to 10 years for quality silicone. If you're recaulking every 2 years, something in the moisture or substrate situation needs attention, not just better caulk.
 
+## Further reading
+
+- [Mold Cleanup in Your Home (EPA)](https://www.epa.gov/mold/mold-cleanup-your-home)
+
 ---
 
 *Photo: [Curtis Adams](https://www.pexels.com/@curtis-adams-1694007) via Pexels*

@@ -115,3 +115,8 @@ Replacing a like-for-like outlet in a modern, grounded system is squarely DIY te
 ---
 
 The job itself is simple. The discipline around it, verifying the power is actually dead, documenting before disconnecting, testing after reconnecting, is what separates a clean five-minute task from a hospital visit or a call to an electrician to fix what you started. Do the boring parts right and the rest takes care of itself.
+
+## Further reading
+
+- [National Electrical Code, NFPA 70 (National Fire Protection Association)](https://www.nfpa.org/product/nfpa-70-national-electrical-code-nec/p0070code)
+- [Home Electrical Safety Checklist (CPSC)](https://www.cpsc.gov/s3fs-public/513.pdf)

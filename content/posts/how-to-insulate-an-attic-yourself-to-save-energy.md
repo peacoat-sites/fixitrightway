@@ -95,6 +95,11 @@ If you have vermiculite or any suspect material in the existing insulation. If t
 
 Blown-in insulation is also a legitimate option for professionals to install in walls through a process called dense-pack, where they drill holes and pressure-pack cellulose in. That's not really a DIY job. It requires special equipment and technique. But attic floors? You can do this.
 
+## Further reading
+
+- [Guide to Durable Attics (U.S. Department of Energy)](https://www.energy.gov/sites/default/files/guide_to_durable_attics.pdf)
+- [Consumer Guide to Air Sealing the Home (U.S. Department of Energy)](https://www.osti.gov/biblio/1812431)
+
 ---
 
 *Photo: [Raymond Petrik](https://www.pexels.com/@raymond-petrik-1448389535) via Pexels*

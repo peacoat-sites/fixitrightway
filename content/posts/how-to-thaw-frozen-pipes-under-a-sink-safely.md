@@ -91,6 +91,10 @@ Most freeze-prevention advice focuses on insulation, and insulation is good, but
 
 The traditional advice to "seal drafts" under kitchen sinks to keep cold air out is correct when the cold air is coming from outside (around pipe penetrations through the exterior wall, for example). But sometimes homeowners go further and fully seal the cabinet interior from the room, which cuts off the warm indoor air that was keeping the pipe from freezing. The goal is to block outside cold air while allowing indoor warm air to circulate. It's a subtle distinction but it matters.
 
+## Further reading
+
+- [Preventing and Thawing Frozen Pipes (American Red Cross)](https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm/frozen-pipes.html)
+
 ---
 
 *Photo: [Magda Ehlers](https://www.pexels.com/@magda-ehlers-pexels) via Pexels*

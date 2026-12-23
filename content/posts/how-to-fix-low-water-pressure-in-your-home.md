@@ -169,6 +169,11 @@ Galvanized pipes are gray, magnetic, and often look dull or corroded. Copper pip
 
 Not usually. But if you see water stains on ceilings or walls, or if pressure drops suddenly after the shutoff valves are fully open, call a plumber the same day. These could signal a serious leak.
 
+## Further reading
+
+- [Bathroom Faucets (EPA WaterSense)](https://www.epa.gov/watersense/bathroom-faucets)
+- [Showerheads (EPA WaterSense)](https://www.epa.gov/watersense/showerheads)
+
 ---
 
 *Photo: Point3D Commercial Imaging Ltd. on Unsplash*

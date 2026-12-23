@@ -29,3 +29,8 @@ The best home fixers aren't the ones who DIY everything. They're the ones who kn
 Wondering if it's worth your time? Here's a breakdown of 30+ repairs with DIY material costs, what contractors actually charge, and how hard each one is. Use this before you commit.
 
 {{< repair-costs >}}
+
+## Further reading
+
+- [Lead Renovation, Repair and Painting Program (EPA)](https://www.epa.gov/lead/lead-renovation-repair-and-painting-program)
+- [A Brief Guide to Mold, Moisture, and Your Home (EPA)](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)

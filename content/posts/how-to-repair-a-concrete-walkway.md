@@ -123,3 +123,8 @@ Take it one step at a time. Don't rush preparation or curing. Be proud of the wo
 ---
 
 Photo by [Vitaly Gariev](https://unsplash.com/@silverkblack?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+
+## Further reading
+
+- [Guide to Concrete Repair, ACI 546R-14 (American Concrete Institute)](https://www.concrete.org/publications/internationalconcreteabstractsportal/m/details/id/51687319)
+- [Evaluation and Repair of Concrete Structures (U.S. Army Corps of Engineers, 1995)](https://www.publications.usace.army.mil/portals/76/publications/engineermanuals/em_1110-2-2002.pdf)

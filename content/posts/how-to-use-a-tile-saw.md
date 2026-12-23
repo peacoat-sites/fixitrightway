@@ -119,3 +119,8 @@ With some preparation and patience, you'll be making precise, professional-looki
 ---
 
 Photo by [Graciela Martin](https://unsplash.com/@gmart?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+
+## Further reading
+
+- [Silica: Safe Work Practices (NIOSH)](https://www.cdc.gov/niosh/silica/work/index.html)
+- [Respirable Crystalline Silica Standard (OSHA)](https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1153)

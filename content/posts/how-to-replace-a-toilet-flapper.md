@@ -124,3 +124,7 @@ Your wallet will thank you. Your water bill will thank you. Your household will 
 ---
 
 Photo by [Steven Ungermann](https://unsplash.com/@steveungermann?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+
+## Further reading
+
+- [Residential Toilets (EPA WaterSense)](https://www.epa.gov/watersense/residential-toilets)

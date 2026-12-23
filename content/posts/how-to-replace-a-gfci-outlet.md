@@ -124,3 +124,8 @@ There's zero shame in bringing in a pro when something feels beyond your comfort
 Replacing a GFCI outlet is a satisfying fix that boosts your family's safety and keeps you from paying for a service call. Confirm the power is off, follow each step carefully, double-check your connections. You can do this.
 
 Take your time. Don't skip the voltage test. Consult an electrician if anything looks odd. Every DIY win reminds you that you're more capable than you think.
+
+## Further reading
+
+- [Home Electrical Safety Checklist (CPSC)](https://www.cpsc.gov/s3fs-public/513.pdf)
+- [National Electrical Code, NFPA 70 (National Fire Protection Association)](https://www.nfpa.org/product/nfpa-70-national-electrical-code-nec/p0070code)

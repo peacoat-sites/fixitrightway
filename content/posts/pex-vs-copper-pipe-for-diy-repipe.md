@@ -82,4 +82,8 @@ For copper, the approach is trunk-and-branch: a main three-quarter trunk from th
 
 Pressure test before you close up any walls. For PEX, cap all your open ends, pressurize the system to 80 to 100 PSI with an [air compressor](https://www.amazon.com/s?k=air+compressor+pressure+test&tag=contentportfo-20), and let it sit for two hours. Any drop tells you there's a problem. Find it before the drywall goes up.
 
+## Further reading
+
+- [International Plumbing Code, 2018 edition (International Code Council)](https://www.iccsafe.org/products-and-services/i-codes/2018-i-codes/ipc/)
+
 *Photo: [Marcelo Chagas](https://www.pexels.com/@marcelochagas) via Pexels*

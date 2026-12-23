@@ -101,6 +101,11 @@ And if peeling happens throughout an entire house and the moisture source can't 
 
 Peeling paint feels overwhelming when you're staring at a wall that looks like it's molting. It rarely is. Most of the time it's a straightforward repair that takes a weekend and the right sequence of steps. Get the moisture situation handled first, scrape more than you think you need to, and don't shortchange the primer. The painting part is actually the easy part.
 
+## Further reading
+
+- [A Brief Guide to Mold, Moisture, and Your Home (EPA)](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)
+- [Lead Renovation, Repair and Painting Program (EPA)](https://www.epa.gov/lead/lead-renovation-repair-and-painting-program)
+
 ---
 
 *Photo: [Saifee Art](https://www.pexels.com/@saifee-art-1727821618) via Pexels*

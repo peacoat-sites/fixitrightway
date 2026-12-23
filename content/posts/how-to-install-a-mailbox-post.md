@@ -128,3 +128,7 @@ Take breaks when you need to. Don't hesitate to ask a friend to help with the he
 ---
 
 Photo by [Vitaly Gariev](https://unsplash.com/@silverkblack?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+
+## Further reading
+
+- [How to Install a Mailbox (USPS)](https://www.usps.com/manage/mailboxes.htm)

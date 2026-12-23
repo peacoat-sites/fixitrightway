@@ -132,3 +132,7 @@ The plumber costs above assume a standard single-visit repair in a typical marke
 What most people don't realize is that plumbers often charge a minimum service call fee of $75-150 just to show up, before they've touched anything. For a $6 washer replacement, that math doesn't work in your favor.
 
 Fixing a leaky faucet is one of those home repairs that rewards you for doing it yourself. Not just because you save money, though you will, but because you learn something about how your house actually works. Once you've done it once, it stops being intimidating. You'll hear that drip at 2 a.m. and think "cartridge, probably" instead of lying there calculating how much a plumber costs. That shift is worth something.
+
+## Further reading
+
+- [Bathroom Faucets (EPA WaterSense)](https://www.epa.gov/watersense/bathroom-faucets)

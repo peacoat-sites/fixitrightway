@@ -150,3 +150,7 @@ The key is patience. Fix the leak first. Let everything dry thoroughly. Don't ru
 ---
 
 Photo by [Brett Jordan](https://unsplash.com/@brett_jordan?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+
+## Further reading
+
+- [Mold Cleanup in Your Home (EPA)](https://www.epa.gov/mold/mold-cleanup-your-home)

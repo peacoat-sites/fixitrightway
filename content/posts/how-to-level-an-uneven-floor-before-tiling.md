@@ -134,3 +134,7 @@ Take your time, follow each step carefully, and don't rush the drying process. Y
 ---
 
 Photo by [Ronnie George](https://unsplash.com/@realestateron?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+
+## Further reading
+
+- [Tile Installation Standards A108, A118 and A136.1 (Tile Council of North America)](https://tcnatile.com/publication-type/ansi-a108-a118-a136-1/)

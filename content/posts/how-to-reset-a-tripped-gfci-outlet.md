@@ -88,6 +88,11 @@ If your GFCI outlet trips repeatedly with nothing plugged in, call an electricia
 
 Also, if you reset the outlet and you see burn marks on the face, smell anything strange, or the outlet feels warm, stop using it. That's past GFCI territory. That's a fire hazard conversation.
 
+## Further reading
+
+- [Home Electrical Safety Checklist (CPSC)](https://www.cpsc.gov/s3fs-public/513.pdf)
+- [National Electrical Code, NFPA 70 (National Fire Protection Association)](https://www.nfpa.org/product/nfpa-70-national-electrical-code-nec/p0070code)
+
 ---
 
 *Photo: [Jakub Zerdzicki](https://www.pexels.com/@jakubzerdzicki) via Pexels*

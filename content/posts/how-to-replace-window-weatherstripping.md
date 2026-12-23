@@ -147,3 +147,7 @@ Start with just one window if you're feeling unsure. Once you see how straightfo
 ---
 
 Photo by [Priscilla Du Preez 🇨🇦](https://unsplash.com/@priscilladupreez?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+
+## Further reading
+
+- [Consumer Guide to Air Sealing the Home (U.S. Department of Energy)](https://www.osti.gov/biblio/1812431)

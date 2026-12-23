@@ -156,3 +156,8 @@ Take it one window at a time. Ask for help when you need it. Enjoy the warmth yo
 ---
 
 Photo by [Ed Wingate](https://unsplash.com/@ed_wingate?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+
+## Further reading
+
+- [Consumer Guide to Air Sealing the Home (U.S. Department of Energy)](https://www.osti.gov/biblio/1812431)
+- [Residential Windows, Doors and Skylights (ENERGY STAR)](https://www.energystar.gov/products/res_windows_doors_skylights)

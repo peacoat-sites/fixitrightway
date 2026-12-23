@@ -138,3 +138,7 @@ Wipe everything down. You did it.
 Replacing a kitchen countertop is one of the most satisfying projects you can tackle. You get immediate results, you know exactly what you did, and your kitchen actually feels new.
 
 Take your time. Get help when you need it. And if the plumbing makes you nervous, there's no shame in calling a professional for that part. Every step gets you closer to a kitchen you actually like being in. Enjoy your new countertop, you earned it.
+
+## Further reading
+
+- [Silica: Safe Work Practices (NIOSH)](https://www.cdc.gov/niosh/silica/work/index.html)

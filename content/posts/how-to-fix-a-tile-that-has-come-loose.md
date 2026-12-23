@@ -134,3 +134,7 @@ These usually mean something deeper is wrong. A licensed tile contractor diagnos
 A loose tile looks like a daunting problem, but it's manageable with the right approach. Take your time on each step, use quality materials, and your floor will feel solid and look sharp again quickly.
 
 Every successful repair builds confidence for the next one. Give yourself credit for doing this yourself, your home, your safety, and your wallet all win. Now go fix that tile.
+
+## Further reading
+
+- [Silica: Safe Work Practices (NIOSH)](https://www.cdc.gov/niosh/silica/work/index.html)
