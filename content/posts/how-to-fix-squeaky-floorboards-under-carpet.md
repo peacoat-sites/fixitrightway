@@ -35,7 +35,7 @@ Before you do anything, walk the squeaky area slowly and map it. Mark the spots 
 
 ## What's Actually Causing It
 
-The squeak is friction. Something is moving when it shouldn't be, and the motion produces sound. Three sources account for the vast majority of carpet squeaks:
+The squeak is friction. Something is moving when it shouldn't be, and the motion produces sound. Three sources cause most carpet squeaks:
 
 **Subfloor fastener failure.** The original nails or screws holding the plywood or OSB subfloor to the joists have backed out or lost grip. The panel lifts slightly under foot pressure, then drops, and the nail shank rubs against the wood fiber. This is by far the most common cause in homes built after the 1980s.
 

@@ -72,7 +72,7 @@ The bottom sweep goes on last. With a screw-on sweep, close the door, hold the s
 
 Work through the full perimeter, close the door, and run your hand along the edge. You'll feel immediately if there's still a gap somewhere. On an old wood door that's racked or warped, you might not get a perfect seal everywhere without also adjusting the hinges or strike plate, but that's a separate job.
 
-**A useful comparison:** Typical scenario on a 1970s exterior wood door, full perimeter foam tape replacement done every two years costs roughly $9 x 10 years = $90 over a decade with constant redoing. Switching to V-strip sides plus a screw-on sweep averages $38 total, lasts 7+ years, and insulates better. The energy math matters too: according to the U.S. Department of Energy, drafts around doors and windows can account for 25-30% of heating and cooling losses in older homes.
+Drafts around doors and windows can be a significant source of energy loss. According to the U.S. Department of Energy, they can account for 25-30% of heating and cooling losses in older homes.
 
 ## When to Call a Pro
 

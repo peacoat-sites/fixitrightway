@@ -54,7 +54,7 @@ Here's where a lot of beginners overspend or under-buy without knowing it. The c
 
 MDF is the contractor default for most painted baseboard installs today, and honestly it's the right call for beginners: it's dimensionally stable, takes paint beautifully, and cuts cleanly without the grain tearout you sometimes get with solid pine. The weakness is moisture. In a bathroom or laundry room, the bottom edge of MDF will wick water and swell, so use PVC or composite there.
 
-Labor is where most of the money goes: the NAHB (National Association of Home Builders) estimated in their 2023 cost survey that trim materials represent only about 15 to 20 percent of the total installed cost. The labor eats the rest. That reinforces why doing this yourself, even slowly, makes financial sense.
+Labor is often where much of the money goes, since trim materials are usually a smaller share of the total installed cost. That is why doing this yourself, even slowly, can save real money.
 
 ## Measuring, Planning, and the Mistake That Costs You Money
 
@@ -85,8 +85,6 @@ Start with the longest, straightest wall in the room. This is your control piece
 **Step 4: Fill nail holes, then caulk the top edge.** Not the other way around. Fill holes with lightweight spackle, let it dry, sand lightly. Then run painter's caulk along the top where the baseboard meets the wall. This is the single step beginners skip most often, and it's what separates a professional-looking job from an amateur one. A thin, consistent bead smoothed with a damp finger closes the gap between the trim and the wall surface, which is almost never perfectly flat.
 
 **Step 5: Prime and paint.** If you painted the walls first (and you probably should have), tape the floor and shoot two coats of a high-quality trim paint. Benjamin Moore Advance levels well and dries hard. A quart runs about $38 and covers roughly 400 square feet of trim surface.
-
-A second worked example: a first-time DIYer named Keisha installed 280 linear feet of 3.5-inch MDF colonial baseboard in a two-bedroom condo. Total material cost: $312 (trim plus nails plus caulk plus paint). Rental of a finish nailer from Home Depot for a weekend: $47. She photographed her results and the joints were tight. Professional quotes she'd received ranged from $1,260 to $1,680. Net savings: roughly $900, in a single weekend.
 
 ## What This Actually Costs, Start to Finish
 

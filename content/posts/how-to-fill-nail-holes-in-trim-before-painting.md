@@ -73,8 +73,6 @@ This is the most skipped step and it bites people every time. DAP Plastic Wood s
 **Step 5: Spot-prime.**
 This is the step homeowners most commonly skip, and it's the reason they end up with shiny spots or uneven sheen in the final coat. Wood filler and spackle both absorb primer and paint differently than the surrounding wood or previous paint film. If you don't spot-prime, you'll often get what painters call "flashing," where the filler spot looks slightly different in reflectivity from every other angle. A quick dab of your topcoat primer on each filled spot (Zinsser Bulls Eye 1-2-3 works for most trim), let it dry 30 minutes, and you're set.
 
-Worked example: Client painting her own kitchen trim for the first time, about 80 linear feet of base and casing. She had maybe 60 nail holes to fill. Followed this process exactly using Elmer's Carpenter's Wood Filler and Zinsser primer spot-coats. Final result was a dead-flat, professional-looking finish she said looked better than when the house was built. Total material cost for filling and priming: under $20.
-
 ---
 
 ## When the Hole Is Bigger Than a Nail Hole
@@ -94,8 +92,6 @@ Assuming you've filled and spot-primed correctly, painting over the repairs is j
 Use a brush, not a roller, for finish coats on trim. A 2.5" angled sash brush gives you control and leaves a cleaner edge. Foam rollers leave a texture that doesn't match brush-applied paint and the filled spots will look different.
 
 Semi-gloss is the traditional trim finish and for good reason: it's washable and holds up to contact. But it's less forgiving of surface imperfections than satin. If your filling and sanding were anything less than perfect, a satin sheen will hide it better. Redoing the filling properly is usually the better route than dropping down a sheen level, but the option exists.
-
-Worked example: Contractor on a flip property skipped spot-priming on 40+ nail holes in pine door casings, painted with Sherwin-Williams Emerald Urethane in semi-gloss. Every single filler patch flashed differently. Had to re-sand, spot-prime, and repaint the entire casing set. Estimate of extra time lost: 4 hours. Extra material cost: about $35 in primer and paint. All preventable.
 
 ---
 

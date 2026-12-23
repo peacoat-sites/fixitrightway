@@ -26,7 +26,7 @@ faqs:
     a: "Look at the outlet itself. A 15-amp outlet has two vertical slots and a ground hole. A 20-amp outlet has one vertical slot and one T-shaped slot. The breaker in your panel will also be labeled 15A or 20A. You can replace a 20-amp outlet with a 15-amp outlet on a 20-amp circuit (common and code-legal), but you should never put a 20-amp outlet on a 15-amp circuit."
 ---
 
-Forty percent of dead outlets aren't actually broken. Most of the time, someone's microwave tripped a GFCI outlet in a bathroom three rooms away, and the homeowner thinks they need an electrician.
+Many dead outlets aren't actually broken. Often a GFCI outlet elsewhere in the house has tripped, cutting power to the outlet in question, and the homeowner assumes they need an electrician.
 
 So before you call anyone, before you open a single electrical panel, let's figure out what you're actually dealing with.
 
@@ -45,7 +45,7 @@ If it trips again the moment it is flipped back, stop. Don't keep resetting it. 
 Quick diagnostic logic, in order:
 
 1. Does the device work elsewhere? (Rules out the device)
-2. Is there a tripped GFCI outlet somewhere in the house? (Solves ~40% of cases)
+2. Is there a tripped GFCI outlet somewhere in the house? (Solves many cases)
 3. Is there a tripped breaker? (Solves another 25%)
 4. Is it a bad outlet? (Now you're actually dealing with the outlet itself)
 

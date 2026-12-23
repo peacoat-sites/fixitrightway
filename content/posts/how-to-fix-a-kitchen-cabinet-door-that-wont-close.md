@@ -42,7 +42,7 @@ The three culprits, in order of how often they cause the problem:
 2. European-style cup hinge out of adjustment (the three-screw adjustable hinges on virtually every cabinet built since the mid-1990s)
 3. The door itself warped or the cabinet box racked
 
-That third one is the expensive one. But before you go there, you need to rule out the first two, because they masquerade as a structural problem 90% of the time.
+That third one is the expensive one. But before you go there, you need to rule out the first two, because they often look like a structural problem.
 
 ## The Two-Minute Diagnosis
 
@@ -64,7 +64,7 @@ Remove the screw. Stuff the hole with [wooden toothpicks](https://www.amazon.com
 
 For really blown-out holes, go up one screw size. A #8 x 1-1/4 inch screw instead of the original #6 often gives you all the bite you need without any toothpick gymnastics.
 
-For example, a lower cabinet door that has dropped so far it hits the drawer below may have had its hinge screws tightened before without success. The toothpick-and-glue repair on both lower hinge mounting points, followed by adequate cure time before re-hanging, can realign the door and keep it stable through seasonal wood movement.
+For example, suppose a lower cabinet door has dropped so far that it hits the drawer below, and tightening the hinge screws has not helped. A toothpick-and-glue repair on both lower hinge mounting points, followed by adequate cure time before re-hanging, can often realign the door and keep it stable through seasonal wood movement.
 
 ## Fix #2: Adjusting European Cup Hinges
 
@@ -87,8 +87,6 @@ Sometimes the hinge itself is bent, corroded, or the arm's spring tension is gon
 Replacement is straightforward if you match the hinge correctly. The critical specs: overlay (how far the door overlaps the cabinet face frame, typically 1/2 inch, 3/8 inch, or full overlay), cup diameter (almost universally 35mm on European hinges), and arm length. Take the old hinge to a hardware store or look up the brand number. Blum Clip Top hinges run $3.50 to $6 each at Rockler or Lee Valley. Generic versions at big box stores go for $1.50 to $2.50 but the adjustment feel is mushier.
 
 The snap-in cup style means you often don't even need a screwdriver for the door side: push the arm onto the cup, clip, done. The cabinet-side baseplate usually stays put unless you're swapping to a completely different hinge brand.
-
-Worked example: Older kitchen, 2007 builder-grade cabinet installation, hinge arm snapped at the pivot point (a known failure mode on some no-name hinges under heavy door weight). Replacement with Blum Clip Top 110-degree hinges, $4.80 per pair. Total parts cost for four doors: $19.20. Install time: 22 minutes. Owner had previously received a quote of $280 for a cabinetmaker visit.
 
 ## What It Actually Costs (Current as of July 2026)
 

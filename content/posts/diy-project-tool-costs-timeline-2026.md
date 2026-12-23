@@ -24,8 +24,6 @@ author_bio: "Fix It Right Way Editorial Team is the single byline for every arti
 
 Most DIY projects fail because people underestimate either **tool costs** or **timeline**.
 
-You budget 300 for a tile backsplash. Forgot to budget the [wet saw](https://www.amazon.com/s?k=wet+saw+rental&tag=contentportfo-20) rental (+50). Thought it would take a weekend. It took three.
-
 This guide shows real tool costs and realistic timelines for the 9 most common home projects. So you can plan ahead.
 
 {{< diy-project-guide >}}
@@ -47,5 +45,7 @@ Low projects are always worth doing yourself.
 ## Tool Strategy
 
 Buy [hand tools](https://www.amazon.com/s?k=hand+tools+set&tag=contentportfo-20). Rent specialty tools. Power tools depend on frequency.
+
+If you budget $300 for a tile backsplash, remember to add the [wet saw](https://www.amazon.com/s?k=wet+saw+rental&tag=contentportfo-20) rental (about $50).
 
 A [basic power drill](https://www.amazon.com/s?k=basic+power+drill+100&tag=contentportfo-20) ($100) pays for itself after 2-3 projects. A circular saw? Rent unless you are a regular builder.

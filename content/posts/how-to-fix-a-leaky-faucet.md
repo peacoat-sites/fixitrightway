@@ -111,7 +111,7 @@ Most faucet repairs are DIY-able. But there are specific situations where you sh
 - You open up the faucet and find the valve seat is cracked or the faucet body itself is damaged. At that point, you're often better off replacing the entire faucet, which is still a DIY-possible job for many people but jumps in complexity.
 - You're not comfortable working with the plumbing at all. A plumber charging $100-200 for an hour of work is still cheaper than the water damage from a botched repair.
 
-The honest truth is that if you can follow instructions and you're not intimidated by turning a wrench, 80% of leaky faucet repairs are within reach. What most people don't realize is that the actual repair work is less than 20 minutes. It's the prep, the parts run, and the reassembly that take time.
+The honest truth is that if you can follow instructions and you're not intimidated by turning a wrench, most leaky faucet repairs are within reach. What most people don't realize is that the actual repair work is less than 20 minutes. It's the prep, the parts run, and the reassembly that take time.
 
 ## The Real Costs: Parts vs. Pro Labor
 

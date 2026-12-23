@@ -28,7 +28,7 @@ The rest of this guide lists the tools and materials, explains how to choose an 
 
 Standard doorknob locks are surprisingly easy to defeat. A deadbolt adds a solid metal bolt that extends deep into your door frame, making forced entry significantly harder.
 
-Security experts report that homes without deadbolts are up to three times more likely to be targeted by burglars. Adding one is a simple, affordable upgrade that pays for itself in safety and confidence.
+Homes without deadbolts are often easier targets for burglars. Adding one is a simple, affordable upgrade that pays for itself in safety and confidence.
 
 Deadbolts resist kicking, prying, and picking far better than spring-latch locks. They cost between $20 and $80 at most hardware stores. Most standard doors are already pre-drilled or easy to drill for a deadbolt. Installation requires no special electrical or plumbing knowledge.
 

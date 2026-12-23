@@ -109,7 +109,7 @@ This one step fixes low pressure for tons of homeowners. Do it before anything e
 
 ## Step 4: Inspect and Adjust Your Pressure Regulator
 
-Most homes built after the 1970s have a **pressure reducing valve (PRV)** installed where the main water line enters the house. It's a bell-shaped device with an adjustment screw on top. A regulator set too low will crush pressure throughout your entire home.
+Many homes have a **pressure reducing valve (PRV)** installed where the main water line enters the house. It's a bell-shaped device with an adjustment screw on top. A regulator set too low will crush pressure throughout your entire home.
 
 * Locate the PRV near the main shutoff valve
 * Find the bolt or screw on top, that's your adjustment screw

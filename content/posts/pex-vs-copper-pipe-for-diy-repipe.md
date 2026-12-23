@@ -40,7 +40,7 @@ Copper still wins in exactly one scenario: you're doing a small repair on an exi
 
 PEX is cross-linked polyethylene tubing. It comes in three types: PEX-A (made with the Engel method), PEX-B (silane method), and PEX-C (electron beam). Most DIYers should use PEX-A. It's the most flexible, it has the best freeze resistance, and it's the only type that works with expansion fittings, which are stronger than the pipe itself at the joint. Uponor (formerly Wirsbo) and Rehau make the best PEX-A on the market. PEX-B from brands like SharkBite or Watts is fine for repairs and short runs, but it is not the best choice for a whole house when PEX-A exists.
 
-Copper breaks down into type M, L, or K. For residential work, you're almost always using Type M (thinnest walls, cheapest) or Type L (thicker, better for hot water lines under higher pressure). Type K is overkill for anything inside a house wall. Most plumbing supply houses and big-box stores stock Type M and L in half-inch and three-quarter-inch, which covers 90% of residential repipe work.
+Copper breaks down into type M, L, or K. For residential work, you're almost always using Type M (thinnest walls, cheapest) or Type L (thicker, better for hot water lines under higher pressure). Type K is overkill for anything inside a house wall. Most plumbing supply houses and big-box stores stock Type M and L in half-inch and three-quarter-inch, which covers most residential repipe work.
 
 Here's the honest take: copper is a known quantity. It's been in walls since the 1950s, code officials understand it, and a bad copper joint is usually visible because it drips or shows a green stain. PEX failures are rarer but when they happen, they're often slower and harder to catch.
 

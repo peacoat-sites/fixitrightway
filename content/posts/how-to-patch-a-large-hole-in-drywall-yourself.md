@@ -34,7 +34,7 @@ Patching a large hole in drywall is more forgiving than many people assume. You 
 
 The threshold is straightforward. Anything up to about 12 inches across? That's DIY territory. There are options, time is on your side, and even if the first attempt goes wrong, the fix is straightforward. Beyond that, or if the damage has actually broken studs behind the drywall, it's time to call a professional. A stud-level repair requires cutting out entire sections and anchoring new drywall to framing, and unless you've done this before, you'll eat up an afternoon learning rather than fixing.
 
-For example, a hole seven inches across with ragged edges can be repaired in about two hours using the compound-and-patch method, including drying time between coats, costing roughly $12 in materials. A contractor would charge $200 to $350 for the same repair.
+For example, suppose a hole about seven inches across has ragged edges. A compound-and-patch repair is usually manageable in a single session, though drying time between coats adds to the total.
 
 Also check what's behind the hole. Knock around it gently. If you hear hollow thumping, it's just air and maybe some studs spaced out. If you hit something solid immediately, you might be up against pipes or electrical conduit. Take a photo and ask an electrician or plumber before you start. Nobody wants to accidentally slice into live wire or water lines.
 

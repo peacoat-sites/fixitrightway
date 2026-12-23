@@ -111,7 +111,7 @@ This is where most of you will live. Here's exactly what to do.
 
 **Step 8:** Gently fold the wires back into the box and screw the switch in. Replace the cover plate. Flip the breaker back on and test.
 
-For example, a loose connection on a 1990s single-pole switch can cause an overhead light to flicker. A $6 Leviton replacement from a hardware store and about 20 minutes of work can resolve the problem entirely, compared to an electrician's service call that typically runs $125 to $175 for the same job.
+For example, suppose an overhead light flickers because of a loose connection on an old single-pole switch. Replacing that switch is often a modest job that many people handle themselves, while an electrician's service call usually costs considerably more for the same work.
 
 ---
 

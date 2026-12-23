@@ -78,11 +78,9 @@ Smooth it immediately, before a skin forms. Use your finger, slightly damp (not 
 
 Let it dry completely before painting. DAP Alex Plus says 30 minutes to skin over, but wait at least 2 hours before painting, and overnight if you're not in a rush. Painting over wet caulk causes it to wrinkle as it finishes curing, and that wrinkle will show through your paint.
 
-## Where It Goes Wrong: Three Real Scenarios
+## Where It Goes Wrong: Common Mistakes
 
 For large gaps (5/8" or wider), a common mistake is skipping backer rod. Without it, caulk bridges the gap with no support underneath and will crack. The fix: press backer rod into the gap first, then apply flexible caulk like GE Siliconized Latex over it in a smooth bead. This prevents cracking and also improves the seal's energy efficiency.
-
-*Scenario 2:* New construction townhome, fresh drywall, painter wanted to caulk baseboards before painting. He used 100% silicone (the gun was already loaded from a bathroom job). Paint wouldn't adhere to it. Every spot he'd caulked, the paint beaded and ran. Had to cut out and re-caulk with paintable sealant, adding half a day to the job. Always check the tube. "Paintable" needs to say "paintable."
 
 Paint applied too quickly over wet caulk can cause visible hairline cracks as the paint dries faster than the caulk underneath. Let caulk cure fully (check the product label, usually overnight) before painting.
 

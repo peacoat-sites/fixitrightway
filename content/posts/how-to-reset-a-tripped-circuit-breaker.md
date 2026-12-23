@@ -85,14 +85,6 @@ If your breaker resets cleanly and holds, your cost is zero dollars. If it trips
 
 The Federal Pacific and Zinsco panel note is one that should not be softened: if a home has a Stab-Lok panel (Federal Pacific's product), it has a documented history of breakers that fail to trip under fault conditions. The Consumer Product Safety Commission looked at this. The research, led by Jesse Aronstein and cited in multiple CPSC filings, found failure rates that no panel should have. For a home with one, the reset question is secondary to a larger conversation about replacement.
 
-Three real-world scenarios worth naming:
-
-Older house with a 100-amp panel, a new window AC unit installed in a bedroom, and a breaker that now trips every afternoon when the AC cycles on → Circuit was already near capacity, AC pushed it over → Adding a dedicated 20-amp circuit: $475 in labor and materials, problem solved.
-
-A 2019 townhouse, bathroom GFCI breaker tripping randomly, no obvious cause → Electrician found moisture intrusion behind the shower wall had reached a junction box → Repair: $340 for the plumbing fix plus $180 for the electrical work, total $520.
-
-Home office circuit tripping after new standing desk and monitor array added → Total draw calculated at 1,890 watts on a 15-amp circuit rated for 1,440 watts sustained → Moved the printer to a different circuit, problem hasn't recurred in six months.
-
 ## When to Stop and Call
 
 This bears stating clearly: if a breaker trips the moment it is reset, there's a fault on that circuit. Don't keep resetting it. Resetting repeatedly will not clear a short circuit.

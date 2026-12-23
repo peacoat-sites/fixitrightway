@@ -26,7 +26,7 @@ faqs:
     a: "Penetrating sealers typically last 5 to 10 years before reapplication. Topical acrylic sealers need reapplication every 2 to 4 years. Polyurethane and epoxy topicals fall somewhere in between. The water bead test is your best diagnostic: when water stops beading and starts absorbing, it's time."
 ---
 
-Roughly 45% of unsealed concrete driveways show significant surface deterioration within five years of installation. Not "some wear." Not "minor cracking." Significant, progressive damage that costs real money to repair. Many homeowners end up spending $3,000 to $8,000 on driveway resurfacing jobs that a $120 tube of sealant and a Saturday afternoon could have prevented.
+Many unsealed concrete driveways show significant surface deterioration within a few years of installation. Not "some wear." Not "minor cracking." Significant, progressive damage that costs real money to repair. Many homeowners end up spending $3,000 to $8,000 on driveway resurfacing jobs that a $120 tube of sealant and a Saturday afternoon could have prevented.
 
 You might be wondering whether sealing is actually worth the effort, or whether it's one of those things contractors push because it pads the bill. Fair question. The Portland Cement Association estimates that a properly sealed concrete driveway can last 30 or more years, while an unsealed one in a freeze-thaw climate might degrade seriously in half that time. The science behind it isn't complicated. Concrete is porous. Water gets in, freezes, expands by about 9%, and breaks the matrix from the inside. Do that 50 times a winter and you've got spalling, pitting, and cracking that no amount of sealing will fix after the fact.
 
@@ -88,7 +88,7 @@ For topical sealers, a 3/8-inch nap roller works well on smooth concrete; a 1/2-
 
 Keep foot traffic off for 24 hours, vehicle traffic off for at least 72 hours. If you're applying a solvent-based product, ventilate well and keep ignition sources away. This isn't just label-reading caution; the fumes from solvent-based acrylics are flammable.
 
-One thing that becomes clear with experience: don't seal in direct summer sun if you can help it. The surface gets too hot, the solvent flashes off too fast, and you'll get a milky, uneven finish. Early morning application is ideal.
+Avoid sealing in direct summer sun when you can. The surface gets too hot, the solvent flashes off too fast, and you can get a milky, uneven finish. Early morning application is ideal.
 
 ## What It Costs, Total
 

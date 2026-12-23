@@ -90,8 +90,6 @@ If mold remediation is involved, that's a separate line item. Expect $500 to $1,
 
 Labor rates on small drywall repairs have climbed in recent years, so budget accordingly. Today, a small ceiling patch in most metro areas runs $200 minimum, and in high cost-of-living cities like Denver or Boston it's closer to $300 to $400. Materials for the same patch have barely changed in price, so the difference comes almost entirely from skilled trade labor being harder to find. That gap is a good reason to handle a simple, dry, mold-free patch yourself.
 
-Worked example: A homeowner in Portland tried to save money by skipping professional mold testing after a washing machine supply line leak soaked a laundry room wall. She patched and painted. Four months later: visible mold bloom at the seam and a professional assessment that found mold behind the adjacent wall cavity. Remediation cost: $2,200. Original remediation quote, which she declined: $650. That's a painful lesson in false economy.
-
 ## When to Call a Pro
 
 Call a professional if: the affected area is larger than 10 square feet, if you find any mold (especially if you have respiratory sensitivities in the household), if the damage is in a ceiling and you can't confirm the source from above, if the framing members feel soft or spongy, or if you see any signs of structural compromise.

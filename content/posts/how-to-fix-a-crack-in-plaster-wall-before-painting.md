@@ -97,10 +97,6 @@ This section walks through a medium-width crack repair (1/8 inch or so), because
 
 **Step 7: Final sanding and paint.** Once your last coat is dry, sand with 150-grit, prime again, and paint. The repair should be invisible.
 
-Scenario 1: Living room in a 1952 ranch house with a 3-inch medium crack beside a window, previously patched twice with spackling that kept returning. Opened crack to V-shape, applied Durabond base, mesh tape, two skim coats, PVA primer. Repainted. As of 14 months later, zero cracking. Total material cost: under $30.
-
-Scenario 2: Kitchen in a 1930s bungalow with a network of hairline cracks (often called "map cracking" or crazing) across an entire wall section. Individual crack filling wasn't practical. Applied a skim coat of all-purpose compound over the entire wall section after priming with Gardz, sanded, then painted. Covered all hairlines, no individual crack work needed. Labor: about 4 hours including drying time. Total cost including materials and a quart of Gardz: around $55.
-
 ---
 
 ## The Priming Step That Almost Nobody Talks About
@@ -127,8 +123,6 @@ Call a professional when:
 - The crack is part of a larger moisture problem, where you see staining, bubbling, or efflorescence around it.
 
 Plastering work runs roughly $50-90 per hour for a skilled tradesperson in most U.S. markets as of this year. A small crack repair done by a pro might be a minimum call of $150-250. For complex repairs or full-room skim coating, budget $3-8 per square foot depending on your region.
-
-Scenario 3: A homeowner in suburban Chicago DIY'd crack repairs on 6 medium cracks in an older home before listing it. Material costs came to $42. A contractor quoted $600 for the same work. Repairs held through sale inspection with no issues flagged. That's not an argument against hiring out, it's just an honest look at what the gap looks like.
 
 ---
 

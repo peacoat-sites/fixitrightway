@@ -80,21 +80,21 @@ A lot of articles give you the product list and stop there. The application sequ
 
 **4. Let it dry fully.** Check the can. For BIN shellac, that's 45 minutes. For Kilz Original, give it at least an hour, longer in humid conditions.
 
-**5. Inspect before you topcoat.** This is the step people always skip. After the primer dries, look at the spot in raking light (a flashlight held at a low angle works great). If you can still see faint stain color in the primer, do a second coat of primer. One coat of shellac-based primer handles 90% of stains. The 10% that need a second coat are usually heavy smoke damage or severely saturated water stains.
+**5. Inspect before you topcoat.** This is the step people always skip. After the primer dries, look at the spot in raking light (a flashlight held at a low angle works great). If you can still see faint stain color in the primer, do a second coat of primer. Many stains need only one coat of shellac-based primer, but heavy smoke damage or severely saturated water stains often need a second coat.
 
 **6. Paint as normal.** Two coats of your finish paint, and you're done.
 
 ---
 
-## Worked Examples From Real Jobs
+## Hypothetical Examples
 
-**Example: Bathroom ceiling with a brown water stain ring, roughly 8 inches across, from a slow supply line drip that had been there for years.**
+**Example: Suppose a bathroom ceiling shows a brown water stain ring from a slow supply line drip.**
 For example, if you fix the leak first, clean with TSP substitute, and brush on one coat of Zinsser BIN, the stain will typically be completely invisible in the primer after about 40 minutes. Two coats of ceiling white latex finish the job, and the stain should not return.
 
-**Example: Living room wall with marker lines and crayon scribbles from a toddler, covering about 4 square feet of painted drywall.**
+**Example: Suppose a living room wall has marker and crayon marks on painted drywall.**
 For example, if two coats of premium latex have already failed to cover the marker, one coat of Zinsser BIN feathered out a foot beyond the marks on all sides will typically block bleed-through completely. One coat of matching wall color then blends within acceptable range, with total materials cost around $14 if you already have a partial can of BIN on hand.
 
-**Example: Kitchen ceiling with grease staining near the stove, approximately 3 square feet of yellowish, glossy residue.**
+**Example: Suppose a kitchen ceiling near the stove has yellowish, glossy grease staining.**
 For example, after a TSP substitute wash dried overnight, a first coat of Kilz Original applied with a small roller may reduce visibility by about 70% without fully blocking the stain. A second coat of Kilz Original typically finishes the job, followed by two coats of ceiling paint. Total time investment runs about 3 hours spread over two days, and a quart of Kilz Original costs around $19.
 
 ---

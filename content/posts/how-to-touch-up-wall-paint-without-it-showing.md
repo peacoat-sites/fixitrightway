@@ -54,7 +54,7 @@ One thing to skip: the $6 oops cans at the hardware store. The temptation is und
 
 ## The Feathering Technique, Done Right
 
-Here's the actual method, worked out over a lot of trial and error.
+Here's the method that works for most touch-ups.
 
 Clean the spot first. Grease, dust, and skin oil all cause adhesion problems and color variation. A damp rag with a little dish soap, rinsed clean, then let it dry completely. Completely means completely. Wait an hour if you need to.
 
