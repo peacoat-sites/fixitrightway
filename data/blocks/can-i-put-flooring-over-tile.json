@@ -1,0 +1,87 @@
+{
+ "steps": {
+  "title": "Prep a tile floor for new flooring",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "watch": {
+   "3": "People often skip step 3 with floating floors and then wonder why the floor clicks up and down over grout ridges.",
+   "6": "A floor that sits in a cold garage or unheated room before install can shift badly once the house warms up.",
+   "2": "Covering a bad tile floor just hides the failure until the new floor starts to lift."
+  }
+ },
+ "decide": {
+  "title": "Check your tile before you buy",
+  "intro": "Answer these based on the checks above.",
+  "start": "tile_check",
+  "nodes": {
+   "tile_check": {
+    "q": "How does the tile feel and sound?",
+    "hint": "Tap with a coin or knuckle, and press on the tile corners.",
+    "options": [
+     {
+      "label": "Solid and firm",
+      "next": "flat_check"
+     },
+     {
+      "label": "Hollow or loose in several spots",
+      "next": "repair_first"
+     },
+     {
+      "label": "Black grout along the baseboard or a musty smell",
+      "next": "moisture_stop"
+     }
+    ]
+   },
+   "flat_check": {
+    "q": "Is the tile flat within the product's tolerance?",
+    "hint": "Check with a 6 or 10 foot straightedge and shims underneath.",
+    "options": [
+     {
+      "label": "Yes, it is flat enough",
+      "next": "floating_ok"
+     },
+     {
+      "label": "No, it has high spots or dips",
+      "next": "level_first"
+     }
+    ]
+   },
+   "repair_first": {
+    "tone": "warn",
+    "tag": "Repair first",
+    "title": "Fix the tile before covering it",
+    "text": "If more than a handful of tiles are hollow or loose, don't cover the floor. Pull the affected tiles and re-set them, or remove the whole installation.",
+    "cost": ""
+   },
+   "moisture_stop": {
+    "tone": "stop",
+    "tag": "Find the moisture source",
+    "title": "Find the water source first",
+    "text": "Covering that hides the problem and lets it spread. Find the source first.",
+    "cost": ""
+   },
+   "floating_ok": {
+    "tone": "ok",
+    "tag": "Good candidate",
+    "title": "A floating floor suits this tile",
+    "text": "For most homeowners, a floating floor is the easiest path. It doesn't bond to the tile, so you only need the surface reasonably flat and clean.",
+    "cost": ""
+   },
+   "level_first": {
+    "tone": "warn",
+    "tag": "Level before installing",
+    "title": "Level the surface first",
+    "text": "For glue-down products, most installers level the entire surface with a patching or self-leveling compound. Flat, sound tile matters most for glue-down products.",
+    "cost": ""
+   }
+  }
+ }
+}
