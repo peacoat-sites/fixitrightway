@@ -13,7 +13,7 @@ faqs:
   - q: "Can I repair a sagging ceiling without replacing the drywall?"
     a: "Yes, in many cases. If the drywall is still firm and undamaged but has simply pulled away from the joists, you can refasten it with drywall screws and cover the repairs with joint compound. However, if the panel is water-damaged, soft, or crumbling, replacement is the only safe option."
   - q: "How do I prevent my ceiling from sagging again after repair?"
-    a: "The best prevention is addressing the root cause, fix any roof leaks, plumbing issues, or ventilation problems that allow moisture to reach your ceiling. Use the correct drywall thickness (5/8 inch in bathrooms and humid spaces) and fasten panels with screws rather than nails. Checking your attic annually for signs of moisture also helps you catch problems early before they become expensive repairs. A sagging ceiling can feel like a major problem, but with the right approach, it’s a very manageable DIY repair. Take your time to diagnose the cause, gather your materials, and work methodically t"
+    a: "The best prevention is addressing the root cause, fix any roof leaks, plumbing issues, or ventilation problems that allow moisture to reach your ceiling. Use the correct drywall thickness (5/8 inch in bathrooms and humid spaces) and fasten panels with screws rather than nails. Checking your attic annually for signs of moisture also helps you catch problems early before they become expensive repairs. A sagging ceiling can feel like a major problem, but with the right approach, it’s a very manageable DIY repair."
 author: "Fix It Right Way Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"

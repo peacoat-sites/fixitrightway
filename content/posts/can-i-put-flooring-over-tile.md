@@ -91,7 +91,7 @@ Doors may stop clearing. An interior door that barely swung over the old floor m
 
 Transitions to adjacent rooms become visible too. You may need a reducer or a new threshold strip, which is a small cost, but it's a cost.
 
-**Example:** Suppose you have a 200-square-foot kitchen with old ceramic tile, and you choose a glue-down vinyl plank at $6 per square foot installed. Materials and labor come to $1,200 before prep. If the floor is out of flat, you add a leveling compound at, say, $150 in materials and a half day of labor. If you also need to trim two interior doors at $150 each and replace a threshold for $80, the total lands near $1,630. The flooring price looked like the whole job, but the prep and height changes added about a third to the cost.
+**Example:** Suppose you have a 200-square-foot kitchen with old ceramic tile, and you choose a glue-down vinyl plank at $6 per square foot installed. Materials and labor come to $1,200 before prep. If the floor is out of flat, you add a leveling compound at, say, $150 in materials and a half day of labor. If you also need to trim two interior doors at $150 each and replace a threshold for $80, the total comes to $1,730 before that half day of labor. The flooring price looked like the whole job, but the prep and height changes added more than 40% on top of it.
 
 ## Permits and licensed trades
 
