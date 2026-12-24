@@ -2,7 +2,7 @@
 title: "How to fix a tile that has come loose"
 date: 2026-05-25T19:36:03.868359+00:00
 draft: false
-description: "Learn how to complete a loose floor tile repair yourself with this easy step-by-step guide. Includes tools list, pro tips, safety advice, and an FAQ to help"
+description: "Learn how to complete a loose floor tile repair yourself with this easy step-by-step guide."
 image: "/img/heroes/5769593.jpg"
 categories: ["Flooring"]
 slug: "how-to-fix-a-tile-that-has-come-loose"

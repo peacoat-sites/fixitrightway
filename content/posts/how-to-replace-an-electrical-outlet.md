@@ -2,7 +2,7 @@
 title: "Replace a Broken Outlet in 15 Minutes: DIY Guide"
 date: 2026-05-23T17:12:06.506826+00:00
 draft: false
-description: "Learn how to safely replace an electrical outlet with our step-by-step guide. We cover the tools needed, wiring tips, and safety precautions for a smooth DIY jo"
+description: "Learn how to safely replace an electrical outlet with our step-by-step guide."
 image: "/img/heroes/4981793.jpg"
 categories: ["Electrical"]
 tags: ["outlets and switches", "electrical"]

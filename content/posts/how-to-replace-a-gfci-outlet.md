@@ -2,7 +2,7 @@
 title: "How to replace a GFCI outlet"
 date: 2026-05-19T15:37:50.742751+00:00
 draft: false
-description: "Learn how to replace a GFCI outlet safely with this step-by-step guide. Covers tools needed, wire connections, safety tips, and when to call an electrician.<"
+description: "Learn how to replace a GFCI outlet safely with this step-by-step guide."
 image: "/img/heroes/36777554.jpg"
 categories: ["Electrical"]
 slug: "how-to-replace-a-gfci-outlet"

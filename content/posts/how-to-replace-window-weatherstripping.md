@@ -2,7 +2,7 @@
 title: "How to replace window weatherstripping"
 date: 2026-05-23T15:49:46.612537+00:00
 draft: false
-description: "Learn how to replace window weatherstripping step by step with this beginner-friendly guide. Save energy, stop drafts, and improve home comfort with simple D"
+description: "Learn how to replace window weatherstripping step by step with this beginner-friendly guide."
 image: "/img/heroes/14505032.jpg"
 categories: ["Doors & Windows"]
 slug: "how-to-replace-window-weatherstripping"

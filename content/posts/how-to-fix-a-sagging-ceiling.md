@@ -2,7 +2,7 @@
 title: "Sagging Ceiling? Here's How to Fix It Right"
 date: 2026-05-24T10:44:38.144101+00:00
 draft: false
-description: "Learn how to fix a sagging ceiling with this step-by-step guide covering diagnosis, drywall replacement, taping, and finishing for a smooth, professional res"
+description: "Learn how to fix a sagging ceiling with this step-by-step guide covering diagnosis, drywall replacement, taping, and finishing."
 image: "/img/heroes/36035073.jpg"
 categories: ["Drywall & Walls"]
 slug: "how-to-fix-a-sagging-ceiling"

@@ -2,7 +2,7 @@
 title: "Invisible Wall Paint Touch-Ups: The Pro Trick"
 date: 2026-06-10T10:44:43.188950+00:00
 draft: false
-description: "Learn how to touch up wall paint without it showing using expert blending techniques, the right tools, and colour-matching tips for a flawless, invisible finish"
+description: "Learn how to touch up wall paint invisibly using expert blending techniques, the right tools, and colour-matching tips."
 image: "/img/heroes/7218037.jpg"
 categories: ["Painting"]
 tags: ["painting", "wall repair"]

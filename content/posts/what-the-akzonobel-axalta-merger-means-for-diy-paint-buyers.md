@@ -2,7 +2,7 @@
 title: "What the AkzoNobel-Axalta Merger Means for DIY Paint Buyers"
 date: 2026-11-16T16:03:05.922470+00:00
 draft: false
-description: "AkzoNobel and Axalta merger impacts DIY paint market. Learn how this acquisition affects paint quality, pricing, and consumer choices for home improvement proje"
+description: "AkzoNobel and Axalta merger impacts the DIY paint market. Learn how this acquisition affects paint quality, pricing, and choices for home improvement projects."
 image: "/img/heroes/15013713.jpg"
 categories: ["trending"]
 tags: ["painting", "industry news"]

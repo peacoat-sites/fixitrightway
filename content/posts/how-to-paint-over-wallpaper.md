@@ -2,7 +2,7 @@
 title: "Paint Over Wallpaper Without Damage or Peeling"
 date: 2026-05-29T16:38:13.670502+00:00
 draft: false
-description: "Learn exactly how to paint over wallpaper with this complete step-by-step guide. Discover the right primer, tools, and techniques to get a smooth, profession"
+description: "Learn exactly how to paint over wallpaper with this complete step-by-step guide."
 image: "/img/heroes/30925664.jpg"
 categories: ["painting"]
 slug: "how-to-paint-over-wallpaper"

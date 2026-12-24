@@ -2,7 +2,7 @@
 title: "Replace Your Kitchen Countertop: A Step-by-Step Guide"
 date: 2026-05-19T08:42:28.589552+00:00
 draft: false
-description: "Learn how to replace a kitchen countertop with this complete step-by-step guide. Includes tools list, safety tips, and expert advice for a successful DIY kit"
+description: "Learn how to replace a kitchen countertop with this complete step-by-step guide."
 image: "/img/heroes/7173661.jpg"
 categories: ["kitchen"]
 slug: "how-to-replace-a-kitchen-countertop"

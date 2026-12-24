@@ -2,7 +2,7 @@
 title: "How to level an uneven floor before tiling"
 date: 2026-05-27T05:56:58.040699+00:00
 draft: false
-description: "Learn how to tackle uneven floor leveling before tiling with this complete step-by-step guide covering tools, self-leveling compound, prep tips, and FAQs.</p"
+description: "Learn how to tackle uneven floor leveling before tiling with this complete step-by-step guide covering tools, self-leveling compound, and prep tips."
 image: "/img/heroes/4981810.jpg"
 categories: ["Flooring"]
 slug: "how-to-level-an-uneven-floor-before-tiling"

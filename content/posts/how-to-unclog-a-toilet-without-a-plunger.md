@@ -2,7 +2,7 @@
 title: "How to unclog a toilet without a plunger"
 date: 2026-05-22T03:54:06.446717+00:00
 draft: false
-description: "Learn how to unclog a toilet without a plunger using simple household items like dish soap, baking soda, and hot water. Step-by-step methods that really work"
+description: "Learn how to unclog a toilet without a plunger using simple household items like dish soap, baking soda, and hot water."
 image: "/img/heroes/8089093.jpg"
 categories: ["plumbing"]
 slug: "how-to-unclog-a-toilet-without-a-plunger"

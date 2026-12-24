@@ -2,7 +2,7 @@
 title: "Patch Large Drywall Holes Without Hiring a Pro"
 date: 2026-07-03T09:47:23.695254+00:00
 draft: false
-description: "Learn how to patch large drywall holes yourself with this step-by-step guide. Discover the tools, materials, and techniques needed for professional-looking repa"
+description: "Learn how to patch large drywall holes yourself with this step-by-step guide."
 image: "/img/heroes/28380061.jpg"
 categories: ["Drywall & Walls"]
 tags: ["drywall", "wall repair"]

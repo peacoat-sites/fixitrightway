@@ -2,7 +2,7 @@
 title: "Home Depot Has a New CEO: What It Means for DIYers"
 date: 2026-11-22T14:53:08.371067+00:00
 draft: false
-description: "Home Depot appoints new CEO. Learn what leadership changes mean for DIY enthusiasts, store policies, product selection, and the future of your favorite home imp"
+description: "Home Depot appoints new CEO. Learn what leadership changes mean for DIY enthusiasts, store policies, and product selection."
 image: "/img/heroes/36880517.jpg"
 categories: ["trending"]
 tags: ["industry news", "project planning"]

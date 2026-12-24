@@ -2,7 +2,7 @@
 title: "Concrete Walkway Repair: Fix Cracks Before They Spread"
 date: 2026-05-18T02:09:20.283207+00:00
 draft: false
-description: "Learn how to tackle concrete walkway repair with this complete step-by-step guide. Covers tools, crack filling, patching, curing, and sealing for long-lastin"
+description: "Learn how to tackle concrete walkway repair with this complete step-by-step guide."
 image: "/img/heroes/26255834.jpg"
 categories: ["trending"]
 slug: "how-to-repair-a-concrete-walkway"

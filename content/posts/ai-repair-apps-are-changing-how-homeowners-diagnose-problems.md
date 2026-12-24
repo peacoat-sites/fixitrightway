@@ -2,7 +2,7 @@
 title: "AI Repair Apps Are Changing How Homeowners Diagnose Problems"
 date: 2026-07-02T09:50:37.211542+00:00
 draft: false
-description: "Discover how AI repair apps help homeowners quickly diagnose household problems, save money on service calls, and tackle fixes with confidence using smart techn"
+description: "Discover how AI repair apps help homeowners quickly diagnose household problems, save money on service calls, and tackle fixes with confidence."
 image: "/img/heroes/9242887.jpg"
 categories: ["trending"]
 tags: ["ai tools", "project planning", "repair costs"]

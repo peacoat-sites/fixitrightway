@@ -2,7 +2,7 @@
 title: "Paint Vinyl Siding Without Damage or Peeling"
 date: 2026-05-19T12:05:10.189221+00:00
 draft: false
-description: "Learn exactly how to paint vinyl siding with this complete step-by-step guide. Discover the best paints, tools, prep tips, and expert advice for a long-lasti"
+description: "Learn exactly how to paint vinyl siding with this complete step-by-step guide."
 image: "/img/heroes/7434627.jpg"
 categories: ["painting"]
 slug: "how-to-paint-vinyl-siding"

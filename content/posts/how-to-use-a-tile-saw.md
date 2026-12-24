@@ -2,7 +2,7 @@
 title: "How to use a tile saw"
 date: 2026-05-22T17:46:02.076686+00:00
 draft: false
-description: "Learn how to use a tile saw safely and confidently with this step-by-step guide. Includes setup tips, cutting techniques, safety advice, and answers to commo"
+description: "Learn how to use a tile saw safely and confidently with this step-by-step guide."
 image: "/img/heroes/14124893.jpg"
 categories: ["trending"]
 slug: "how-to-use-a-tile-saw"

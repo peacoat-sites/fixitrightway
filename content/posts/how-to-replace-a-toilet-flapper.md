@@ -2,7 +2,7 @@
 title: "Stop Wasting Water: Replace Your Toilet Flapper in Minutes"
 date: 2026-05-24T09:25:37.860550+00:00
 draft: false
-description: "Learn how to replace a toilet flapper in 5 easy steps. This beginner-friendly guide covers tools needed, step-by-step instructions, and expert tips to stop y"
+description: "Learn how to replace a toilet flapper in five easy steps. This beginner-friendly guide covers the tools you need and expert tips to stop water waste."
 image: "/img/heroes/6899357.jpg"
 categories: ["plumbing"]
 slug: "how-to-replace-a-toilet-flapper"
