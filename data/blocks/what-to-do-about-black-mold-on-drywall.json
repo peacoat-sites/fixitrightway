@@ -1,0 +1,90 @@
+{
+ "steps": {
+  "title": "Remove mold from a small drywall area",
+  "sub": "Tick steps off as you go. Your progress stays on this device.",
+  "titles": [
+   "Contain the room",
+   "Wear proper protection",
+   "Mist the area lightly",
+   "Cut out the drywall",
+   "Inspect framing and cavity",
+   "Clean and dry fully",
+   ""
+  ],
+  "watch": {
+   "1": "Running a fan that pulls air through the room and into the HVAC return. Always check which way the air moves.",
+   "4": "Cutting too little. The visible edge is not the real edge.",
+   "6": "Closing up wet framing. If you rebuild before the wood is dry, the mold comes right back behind the new board."
+  }
+ },
+ "decide": {
+  "title": "Should you DIY or call a pro?",
+  "intro": "Answer these checks before you start tearing anything out.",
+  "start": "mold_size",
+  "nodes": {
+   "mold_size": {
+    "q": "How big is the moldy area?",
+    "hint": "Count the cut area, not just the stain.",
+    "options": [
+     {
+      "label": "Under about 10 square feet",
+      "next": "water_source"
+     },
+     {
+      "label": "About 10 square feet or more",
+      "next": "outcome_pro"
+     }
+    ]
+   },
+   "water_source": {
+    "q": "Is the moisture source found and stopped?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Yes, it is fixed",
+      "next": "hvac_check"
+     },
+     {
+      "label": "No, or it keeps coming back",
+      "next": "outcome_hidden_water"
+     }
+    ]
+   },
+   "hvac_check": {
+    "q": "Is mold in HVAC ducts or structural framing?",
+    "hint": "Check the ceiling cavity too.",
+    "options": [
+     {
+      "label": "Yes",
+      "next": "outcome_pro"
+     },
+     {
+      "label": "No",
+      "next": "outcome_diy"
+     }
+    ]
+   },
+   "outcome_diy": {
+    "tone": "ok",
+    "tag": "Weekend job",
+    "title": "Handle it yourself",
+    "text": "If the area is small, the water source is stopped, and no HVAC ducts or structural framing are affected, you can usually handle it yourself with basic protective gear.",
+    "cost": ""
+   },
+   "outcome_pro": {
+    "tone": "stop",
+    "tag": "Call a pro",
+    "title": "Hire a remediation company",
+    "text": "Anything bigger than about 10 square feet belongs with a remediation contractor. Mold that has spread into HVAC or the ceiling cavity also needs a pro.",
+    "cost": ""
+   },
+   "outcome_hidden_water": {
+    "tone": "stop",
+    "tag": "Find the leak first",
+    "title": "Find the water source first",
+    "text": "If you can't find the source, or the water comes back after the wall is dry, stop and get a licensed plumber, roofer, or building inspector involved.",
+    "cost": ""
+   }
+  }
+ }
+}
