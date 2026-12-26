@@ -115,25 +115,6 @@ Once the board is in, the cut edges need to be clean and square enough to tape. 
 
 Finishing is where most people's patience runs out. Plan for it before you start, and you'll avoid the most common regret: a clean cut in a wall that looks worse after the mud.
 
-### Do I need a permit to cut drywall?
-
-Usually not for a small patch or a standard outlet cutout. Permits become likely when you remove or alter a wall, change electrical or plumbing runs, or work on a fire-rated or load-bearing wall. Call your local building department before you start.
-
-### What's the easiest way to cut drywall without making a mess?
-
-Score and snap for straight cuts, and use a drywall saw for openings. Work over a clean drop cloth and vacuum the dust as you go, since gypsum dust gets everywhere fast.
-
-### Can I cut drywall with a regular saw?
-
-You can, but it's a poor choice. A circular or jigsaw throws a lot of dust, can kick back, and makes it harder to control the cut. A utility knife and straightedge give cleaner edges for most jobs.
-
-### How do I know what's behind the wall before cutting?
-
-Use a stud finder, trace visible wires and boxes, and check for plumbing by looking at adjacent fixtures and the layout of the house. If you can't confirm the path, stop and get a licensed pro to look first.
-
-### Is it worth buying a whole sheet for a small patch?
-
-Often yes, since most lumberyards and home centers sell full sheets and won't break them down for you. Keep the offcut, since it'll cover the next small repair.
 
 ## Sources
 

@@ -51,17 +51,17 @@ Finally, look at the grout and the edges. Hairline grout cracks are often cosmet
 
 Not every floor suits this approach. The type of new flooring determines how much prep you need.
 
-| Flooring type | Works over tile? | Prep needed | Typical installed cost (materials and labor, rough range) |
+| Flooring type | Works over tile? | Prep needed | Installed cost, materials and labor (HomeGuide) |
 | --- | --- | --- | --- |
-| Floating laminate (click-lock) | Yes, with underlayment | Flatten high spots, add foam or cork underlayment | $3 to $7 per sq ft |
-| Floating luxury vinyl plank (click-lock) | Yes | Flatten, grind or fill grout lines if needed | $4 to $9 per sq ft |
-| Glue-down luxury vinyl plank or tile | Yes, if tile is flat and sound | Clean, degloss, skim with leveler | $5 to $10 per sq ft |
-| Sheet vinyl | Possible, but tricky | Full bond, often a leveler coat | $4 to $8 per sq ft |
+| Floating laminate (click-lock) | Yes, with underlayment | Flatten high spots, add foam or cork underlayment | $4 to $14 per sq ft |
+| Floating luxury vinyl plank (click-lock) | Yes | Flatten, grind or fill grout lines if needed | $4 to $16 per sq ft |
+| Glue-down luxury vinyl plank or tile | Yes, if tile is flat and sound | Clean, degloss, skim with leveler | $4 to $16 per sq ft |
+| Sheet vinyl | Possible, but tricky | Full bond, often a leveler coat | $2 to $7 per sq ft |
 | Solid hardwood (nailed) | Generally no | Requires a wood subfloor to nail into | Not recommended over tile |
-| Engineered hardwood (floating or glued) | Sometimes, with a floating or glue approach | Manufacturer approval needed | $6 to $14 per sq ft |
-| Carpet with pad | Yes, usually | Fairly forgiving, with a pad | $3 to $8 per sq ft |
+| Engineered hardwood (floating or glued) | Sometimes, with a floating or glue approach | Manufacturer approval needed | $7 to $20 per sq ft |
+| Carpet with pad | Yes, usually | Fairly forgiving, with a pad | $2 to $8 per sq ft |
 
-These price ranges are general and shift with region, material grade, and labor rates. Treat them as a starting point, not a quote.
+The prices are the national ranges in [HomeGuide's 2026 flooring cost guide](https://homeguide.com/costs/flooring-installation-cost), not quotes for work over tile. Region, material grade, and labor rates move them, and leveling or tile repair can add to the bill.
 
 For most homeowners, a floating floor is the easiest path. It doesn't bond to the tile, so you only need the surface reasonably flat and clean. Expect to need an underlayment, which also helps with sound and small surface irregularities. Glue-down products give a more solid, quieter feel, but the bond depends entirely on the tile being sound and properly prepared, and removing them later is harder.
 
@@ -109,6 +109,7 @@ Who should not do this without serious thought: anyone with a tile floor over a 
 
 ## Sources
 
+- [HomeGuide, Flooring Installation Cost](https://homeguide.com/costs/flooring-installation-cost): Installed price ranges per square foot by flooring type.
 - [EPA Mold resources](https://www.epa.gov/mold): Guidance on identifying and addressing moisture and mold problems in homes, useful if you suspect water under tile.
 - [TCNA Handbook for Ceramic, Glass, and Stone Tile Installation](https://tcnatile.com/publication-type/tcna-handbook/): The standard reference for tile setting, bonding, and substrate requirements.
 - [ANSI A108/A118/A136 Standards (TCNA)](https://tcnatile.com/resource-center/ansi-standards/): Specifications for mortar, setting materials, and substrate flatness used by tile and installation professionals.
