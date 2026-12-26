@@ -1,5 +1,5 @@
 ---
-title: "Black Mold on Drywall: How to Remove It and Prevent Return"
+title: "Black Mold on Drywall: How to Remove It and Keep It Away"
 date: 2026-12-26T13:50:06.452329+00:00
 draft: false
 description: "Learn how to safely remove black mold from drywall, when to call a professional, and steps to prevent it from coming back."
@@ -71,7 +71,7 @@ If the source is fixed and the area is small, here's the sequence. Read it throu
 
 Stick to the 12-inch margin even if your visible patch looks tiny. Mold roots extend past the stain, and a clean-looking edge is misleading.
 
-**Example:** Suppose you find a 3-foot by 2-foot patch of growth on a bathroom wall below a window. You cut out the patch plus 12 inches on every side, which makes a 5-foot by 4-foot opening, or 20 square feet of drywall removed. That's bigger than the 10-square-foot guideline, so the area itself is already past the DIY range even though the stain looked small. Count the cut area, not the stain.
+**Example:** Suppose you find a 3-foot by 2-foot patch of growth on a bathroom wall below a window. That's 6 square feet of mold, under the 10-square-foot guideline. Cutting 12 inches past it on every side makes a 5-foot by 4-foot opening, so plan on replacing 20 square feet of drywall. If the growth behind the board turns out to be larger than the stain in front, measure again. More than 10 square feet of mold in total is the point to call a pro.
 
 ## When to hire a remediation pro
 
