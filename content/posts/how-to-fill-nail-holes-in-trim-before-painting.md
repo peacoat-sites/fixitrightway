@@ -42,7 +42,7 @@ Whether you've got a single doorframe to touch up or you're painting every piece
 
 Here's where most people go wrong: they reach for whatever spackle is closest. DAP Lightweight Spackle, the stuff in the pink tub that goes white when it dries, is everywhere and it's fine for drywall repairs. But on trim, especially painted wood trim that flexes slightly with temperature and humidity, it can crack out of the hole within a season. The warning sign is hairline cracks radiating from the filled holes, often showing up months after painting. If you see them, the filler was the wrong product for the job, and the fix is to dig it out and refill with a flexible wood filler.
 
-What you actually want for trim is a **flexible, paintable wood filler**. My two go-to products as of June 2026:
+What you actually want for trim is a **flexible, paintable wood filler**. Two products to look at as of June 2026:
 
 **[DAP Plastic Wood](https://www.amazon.com/s?k=dap+plastic+wood+filler&tag=contentportfo-20)** (the solvent-based version in the tan tube) is the top pick for most trim situations. It grabs well, sands cleanly, takes primer and paint without telegraphing, and it flexes just enough. A 4-oz tube runs about $6-7 at any hardware store.
 
