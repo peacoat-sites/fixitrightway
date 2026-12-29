@@ -34,7 +34,7 @@ Yes, you can scrape a popcorn ceiling yourself, and it's one of the more managea
 
 This is the step people skip, and it's the one that matters most. Popcorn texture, sometimes called acoustic or cottage cheese ceiling, was widely sprayed on through the mid-20th century, and some of those mixes contained asbestos. Federal restrictions on spray-applied asbestos products took effect in the 1970s, but leftover stock and older homes mean you can't assume a ceiling is safe from the year alone. Asbestos is only dangerous when fibers get into the air, and scraping is exactly how that happens.
 
-The EPA's guidance on asbestos in the home is clear: if you think the material may contain asbestos, leave it alone, or have it tested by a qualified person before disturbing it. Testing usually means a small sample taken by an accredited inspector or a lab, and you'll want to ask about turnaround time before you schedule anything. Some people try to sample the ceiling themselves. That's allowed in some places and risky in others, because a sloppy sample can release fibers. If you're going to sample it yourself, wet the spot first, wear an appropriate respirator, and seal the sample in a container immediately. Check your state's rules before you do.
+If you're planning work that will disturb the texture, have a trained and accredited asbestos professional take the sample. The [EPA says taking samples yourself is not recommended](https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos), because sampling done wrong can be more hazardous than leaving the material alone. Ask about lab turnaround time before you schedule anything else, and don't scrape, sand or drill the ceiling while you wait.
 
 If the test comes back positive, the job changes. Disturbing asbestos-containing material in a home is regulated in many states, and removal often has to be done by a licensed abatement contractor. Don't argue your way around that. If the test is negative, you can proceed, but keep the lab report on file.
 
@@ -46,7 +46,7 @@ Scraping is only one of three real options, and it isn't always the best one.
 
 **Scrape and skim.** You remove the texture, then fill and smooth the ceiling so it looks like a flat drywall surface. This gives the cleanest result and the most work. You're essentially doing a drywall finish job on a ceiling.
 
-**Overlay.** You leave the texture in place and cover it with new drywall, or with a skim coat over the existing surface in some cases. This avoids disturbing the old material, but it adds weight, lowers the ceiling slightly, and can complicate light fixtures and crown molding. It also doesn't work well if the existing texture is loose or damaged, and it's usually not the right move if you suspect asbestos, since you'd still be leaving it in place without an encapsulation plan.
+**Overlay.** You leave the texture in place and cover it with new drywall, or with a skim coat over the existing surface in some cases. This avoids disturbing the old material, but it adds weight, lowers the ceiling slightly, and can complicate light fixtures and crown molding. It also doesn't work well if the existing texture is loose or damaged. Screwing new panels through the texture disturbs it too, so test for asbestos before an overlay as well.
 
 **Leave it.** Popcorn texture is not structurally dangerous if it's intact and unbothered. Plenty of people live with it for decades. If your goal is to paint or to change the look of the room, you may be able to get there with better paint and better lighting.
 
@@ -55,7 +55,7 @@ Most homeowners who scrape end up happy with the result. The ones who regret it 
 | Option | Disturbs the old texture | Mess and dust | Skill needed | Best for |
 | --- | --- | --- | --- | --- |
 | Scrape and skim | Yes, fully | High, for several days | Moderate; finishing is the hard part | Clean flat ceiling, you're willing to do the work |
-| Overlay with drywall | No, but adds layers | Moderate, mostly cutting and hanging | Moderate to high | Damaged or unsafe-feeling texture, or no testing yet with a plan to leave it |
+| Overlay with drywall | A little, where screws go through | Moderate, mostly cutting and hanging | Moderate to high | Solid, tested texture you don't want to scrape |
 | Leave it and repaint | No | Low | Low | Ceilings in good shape, or when cost and time matter more than appearance |
 
 ## Step by step: scraping
@@ -80,13 +80,13 @@ Plan on working in one room at a time. Clear the room completely, or move everyt
 
 Most of the labor in this project happens after the texture is off. The ceiling will have a rough surface, joint compound residue, and possibly nail pops or small gouges. You'll need to skim coat the entire ceiling with joint compound, usually in one or two thin coats, then sand and prime before painting.
 
-The Gypsum Association publishes GA-214, a recommended guide to levels of finish for gypsum board surfaces. It's worth reading before you decide how smooth you need the ceiling to be. A ceiling with strong side lighting, like a window running along one wall, will show every flaw, so it may need a higher level of finish than a room with diffuse light. Flat paint shows imperfections more than eggshell or satin.
+The Gypsum Association's [GA-214 guide](https://pabcogypsum.com/cms/resources/media/2022/12/GA-214-2021-PDF.pdf) sorts drywall finishes into levels. Level 4 is typical under flat paint. Level 5, which adds a skim coat over the whole surface, is for glossier paint, dark colors or strong side light, like a window running along one wall. Flat ceiling paint hides small flaws best, and the more sheen a paint has, the more it shows.
 
 Expect to sand more than you think. Use a pole sander and a dust-collecting vacuum if you have one, and wear your respirator the whole time. Sanding joint compound makes fine dust that goes everywhere.
 
 ## Cleanup and disposal
 
-Scraped popcorn texture is heavy, wet, and messy. Don't let it dry on the floor. Scoop wet debris into heavy contractor bags as you go, and double bag anything from a test-positive ceiling if you somehow end up in that situation. Check your local waste rules before you put scraped material in the trash, because some areas handle construction debris differently from household waste, and asbestos-containing material has its own rules anywhere it's allowed at all.
+Scraped popcorn texture is heavy, wet, and messy. Don't let it dry on the floor. Scoop wet debris into heavy contractor bags as you go. Check your local waste rules before you put scraped material in the trash, because some areas handle construction debris differently from household waste, and asbestos-containing material has its own rules anywhere it's allowed at all.
 
 Wipe down surfaces with a damp cloth rather than sweeping, which throws dust into the air. Vacuum with a HEPA-rated vacuum if you have access to one. Don't use a regular shop vac for fine dust. A common mistake is ending the day with dust settled on every surface in the house, then discovering it hours later in the air ducts and on bedding.
 
@@ -114,5 +114,4 @@ Cosmetic ceiling texture work usually doesn't need a permit on its own. Adding n
 - [EPA Renovation, Repair and Painting Program](https://www.epa.gov/lead/lead-renovation-repair-and-painting-program): Rules for lead-safe work in homes built before 1978, including certification requirements for contractors.
 - [OSHA Asbestos Standard for Construction, 29 CFR 1926.1101](https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.1101): The federal construction standard covering asbestos exposure and work practices for workers.
 - [Gypsum Association GA-214 Levels of Finish](https://pabcogypsum.com/cms/resources/media/2022/12/GA-214-2021-PDF.pdf): A reference for choosing the right finish level before you skim a ceiling.
-- [CPSC Bans Use Of Asbestos In Certain Consumer Products](https://cpsc.gov/content/cpsc-bans-use-of-asbestos-in-certain-consumer-products): The Consumer Product Safety Commission's background on asbestos in consumer products, including historical restrictions on spray-applied materials.
 
