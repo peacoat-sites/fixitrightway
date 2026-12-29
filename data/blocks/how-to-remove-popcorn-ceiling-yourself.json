@@ -1,0 +1,69 @@
+{
+ "decide": {
+  "title": "Check your ceiling before scraping",
+  "intro": "Answer a few questions to see what the asbestos test step means for your ceiling.",
+  "start": "when_installed",
+  "nodes": {
+   "when_installed": {
+    "q": "When was the popcorn texture installed?",
+    "hint": "Popcorn texture was widely sprayed on through the mid-20th century.",
+    "options": [
+     {
+      "label": "Before the late 1970s, or I can't confirm",
+      "next": "test_result"
+     },
+     {
+      "label": "Installed after the late 1970s",
+      "next": "year_no_guarantee"
+     }
+    ]
+   },
+   "test_result": {
+    "q": "What did the asbestos test show?",
+    "hint": "",
+    "options": [
+     {
+      "label": "Positive for asbestos",
+      "next": "hire_abate"
+     },
+     {
+      "label": "Negative for asbestos",
+      "next": "scrape_ok"
+     },
+     {
+      "label": "Not tested yet",
+      "next": "no_test"
+     }
+    ]
+   },
+   "year_no_guarantee": {
+    "tone": "warn",
+    "tag": "Test before scraping",
+    "title": "The year alone is not proof",
+    "text": "You can't assume a ceiling is safe from the year alone. Get it tested before you disturb the texture.",
+    "cost": ""
+   },
+   "no_test": {
+    "tone": "warn",
+    "tag": "Test first",
+    "title": "Get it tested before scraping",
+    "text": "If you think the material may contain asbestos, leave it alone, or have it tested by a qualified person before disturbing it.",
+    "cost": ""
+   },
+   "scrape_ok": {
+    "tone": "ok",
+    "tag": "Proceed with care",
+    "title": "You can proceed",
+    "text": "If the test is negative, you can proceed, but keep the lab report on file.",
+    "cost": ""
+   },
+   "hire_abate": {
+    "tone": "stop",
+    "tag": "Call a licensed pro",
+    "title": "Stop and hire an abatement contractor",
+    "text": "Disturbing asbestos-containing material in a home is regulated in many states, and removal often has to be done by a licensed abatement contractor. Don't argue your way around that.",
+    "cost": ""
+   }
+  }
+ }
+}
