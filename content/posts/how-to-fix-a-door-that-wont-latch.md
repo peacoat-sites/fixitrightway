@@ -69,7 +69,7 @@ You probably own half of these already. No power tools required. No special skil
 
 ## Step 1: Diagnose the Alignment Problem
 
-Photo by [John Cardamone](https://unsplash.com/@john_cardamone?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [John Cardamone](https://unsplash.com/@john_cardamone) on [Unsplash](https://unsplash.com/)
 
 Figure out where the latch is actually hitting (or missing) the strike plate. This is simpler than you think.
 
@@ -101,7 +101,7 @@ This one fix handles most latching problems. Try closing the door after tighteni
 
 ## Step 3: Adjust or Reposition the Strike Plate
 
-Photo by [Margarita Shtyfura](https://unsplash.com/@kvitka?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Margarita Shtyfura](https://unsplash.com/@kvitka) on [Unsplash](https://unsplash.com/)
 
 Still not latching? The strike plate probably needs to move or get bigger. That's the metal piece recessed into the frame where the bolt clicks.
 
@@ -134,7 +134,7 @@ Look for rubbing marks on the frame. You'll see worn paint or scuffs where the d
 
 ## Step 5: Lubricate and Repair the Latch Mechanism
 
-Photo by [Possessed Photography](https://unsplash.com/@possessedphotography?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Possessed Photography](https://unsplash.com/@possessedphotography) on [Unsplash](https://unsplash.com/)
 
 Sometimes the bolt itself is the culprit. It's sticky, corroded, worn out. A latch that won't spring back won't engage the strike plate.
 
@@ -157,4 +157,4 @@ Take it one step. Be patient. Stop and ask for help if something feels wrong. Wi
 
 ---
 
-Photo by [Suraj Tomer](https://unsplash.com/@meditative?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Suraj Tomer](https://unsplash.com/@meditative) on [Unsplash](https://unsplash.com/)

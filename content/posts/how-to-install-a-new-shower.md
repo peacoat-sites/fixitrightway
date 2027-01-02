@@ -3,7 +3,7 @@ title: "Install a New Shower: A Step-by-Step Guide"
 date: 2026-05-19T10:50:58.139635+00:00
 draft: false
 description: "Shower installation from start to finish: removing the old unit, setting the base, hanging wall panels, connecting the valve, then sealing and adding a door."
-image: "/img/heroes/9376103.jpg"
+image: "/img/heroes/3990591.jpg"
 categories: ["Bathroom"]
 slug: "how-to-install-a-new-shower"
 affiliate_disclosure: true
@@ -68,7 +68,7 @@ Gather everything before you start. Running back to the hardware store mid-proje
 
 ## Step 1: Remove the Old Shower and Prepare the Space
 
-Photo by [Point3D Commercial Imaging Ltd.](https://unsplash.com/@3dottawa?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Point3D Commercial Imaging Ltd.](https://unsplash.com/@3dottawa) on [Unsplash](https://unsplash.com/)
 
 Turn off the water supply first. Locate the shut-off valves under the sink or at the main line and close them. Turn on the shower to release pressure in the pipes.
 
@@ -100,7 +100,7 @@ Once it's set, apply a silicone caulk bead around the perimeter where the base m
 
 ## Step 3: Install the Wall Panels and Backer Board
 
-Photo by [Point3D Commercial Imaging Ltd.](https://unsplash.com/@3dottawa?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Point3D Commercial Imaging Ltd.](https://unsplash.com/@3dottawa) on [Unsplash](https://unsplash.com/)
 
 Prefab wall panels are simple. Tiled walls need cement backer board first as a moisture-resistant base for tile adhesive.
 
@@ -132,7 +132,7 @@ Turn the water supply back on slowly. Check every connection for drips. Even a t
 
 ## Step 5: Seal, Caulk, and Install the Door or Curtain
 
-Photo by [jordi pujadas](https://unsplash.com/@jordipbu?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [jordi pujadas](https://unsplash.com/@jordipbu) on [Unsplash](https://unsplash.com/)
 
 This final step protects everything you've done. Caulking isn't optional. It's the difference between a shower lasting 20 years and one leaking within 12 months.
 
@@ -154,4 +154,4 @@ Take each step slowly. Don't skip the caulk. Ask for help when you need it. Whet
 
 ---
 
-Photo by [Alex Tyson](https://unsplash.com/@alextyson195?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Alex Tyson](https://unsplash.com/@alextyson195) on [Unsplash](https://unsplash.com/)

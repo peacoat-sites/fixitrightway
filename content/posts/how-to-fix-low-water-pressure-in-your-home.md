@@ -61,7 +61,7 @@ If you suspect corroded pipes or a pressure regulator issue, budget for a plumbe
 | Pressure Regulator Setting | 50-60 PSI | Too low | Turn screw clockwise |
 | Aerator/Showerhead Soak Time | Standard | Heavily corroded | 30 min-1 hour in vinegar |
 
-Photo by [Point3D Commercial Imaging Ltd.](https://unsplash.com/@3dottawa?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Point3D Commercial Imaging Ltd.](https://unsplash.com/@3dottawa) on [Unsplash](https://unsplash.com/)
 
 Measure your actual pressure. Normal household water pressure sits between **45 and 80 PSI (pounds per square inch)**. Below 40 PSI is low.
 
@@ -86,7 +86,7 @@ Turn both fully counterclockwise (round handles) or fully parallel to the pipe (
 
 ## Step 3: Clean or Replace Your Aerators and Showerheads
 
-Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov) on [Unsplash](https://unsplash.com/)
 
 Pressure fine at the main line but weak at specific faucets? It's almost certainly a clogged aerator or showerhead. Hard water deposits calcium and magnesium, slowly strangling flow.
 
@@ -121,7 +121,7 @@ If turning the screw does nothing, or if the valve is leaking or corroded, it ne
 
 ## Step 5: Look for Leaks and Pipe Problems
 
-Photo by [Babak Eshaghian](https://unsplash.com/@babak22ir?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Babak Eshaghian](https://unsplash.com/@babak22ir) on [Unsplash](https://unsplash.com/)
 
 A hidden leak anywhere steals pressure from every faucet. Even a pinhole leak inside a wall wastes water and pressure continuously.
 

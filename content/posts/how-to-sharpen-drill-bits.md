@@ -51,7 +51,7 @@ You don't need to spend a fortune. A basic [bench grinder](https://www.amazon.co
 
 ## Step 1: Inspect the Drill Bit
 
-Photo by [Sneaky Elbow](https://unsplash.com/@sneakyelbow?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Sneaky Elbow](https://unsplash.com/@sneakyelbow) on [Unsplash](https://unsplash.com/)
 
 Hold the drill bit up to good light and examine the tip carefully. A sharp bit has two symmetrical cutting edges that meet at a center point, typically at about 118 degrees for general-purpose bits.
 
@@ -69,7 +69,7 @@ Turn the grinder on and let it reach full speed before you bring the drill bit n
 
 ## Step 3: Grind the First Cutting Edge
 
-Photo by [Edo](https://unsplash.com/@photosbyedoardo?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Edo](https://unsplash.com/@photosbyedoardo) on [Unsplash](https://unsplash.com/)
 
 Hold the drill bit firmly between your thumb and forefinger. Position the cutting lip flat against the grinding wheel at approximately a 60-degree angle to the face of the wheel. This recreates the original point angle of the bit.
 
@@ -87,7 +87,7 @@ Take your time with this step. Rushing and removing too much from one side is th
 
 ## Step 5: Test and Fine-Tune the Sharpened Bit
 
-Photo by [Erik Mclean](https://unsplash.com/@introspectivedsgn?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Erik Mclean](https://unsplash.com/@introspectivedsgn) on [Unsplash](https://unsplash.com/)
 
 Once both cutting edges look even and sharp, do a quick test. Press the tip of the bit lightly against a piece of scrap wood and give it a slow turn by hand. A properly sharpened bit will bite into the wood and start to cut with minimal pressure.
 
@@ -119,4 +119,4 @@ Start with one old, dull bit and practice the steps in this guide. Before long, 
 
 ---
 
-Photo by [Ozkan Guner](https://unsplash.com/@dentistozkanguner?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Ozkan Guner](https://unsplash.com/@dentistozkanguner) on [Unsplash](https://unsplash.com/)

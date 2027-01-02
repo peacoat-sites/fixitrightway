@@ -61,7 +61,7 @@ For most home window projects, a combination of V-strip for the sides and foam o
 
 ## Tools and Materials You Will Need
 
-Photo by [Gary Meulemans](https://unsplash.com/@anakin1814?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Gary Meulemans](https://unsplash.com/@anakin1814) on [Unsplash](https://unsplash.com/)
 
 Gathering everything before you start saves time and frustration. Most of these items are inexpensive and available at any hardware or home improvement store.
 
@@ -96,7 +96,7 @@ Once the old material is removed, clean off any leftover adhesive residue with r
 
 ## Step 2: Measure and Cut Your New Weatherstripping
 
-Photo by [Denny Müller](https://unsplash.com/@redaquamedia?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Denny Müller](https://unsplash.com/@redaquamedia) on [Unsplash](https://unsplash.com/)
 
 Accurate measurements make the difference between a professional-looking result and gaps that still let in drafts. Measure each side of the window opening separately. Window frames are rarely perfectly uniform.
 
@@ -106,7 +106,7 @@ Cut your weatherstripping with sharp scissors or a utility knife. For clean, squ
 
 ## Step 3: Install the New Weatherstripping
 
-Photo by [Carl Tronders](https://unsplash.com/@allvar?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Carl Tronders](https://unsplash.com/@allvar) on [Unsplash](https://unsplash.com/)
 
 Now comes the satisfying part: putting the new material in place. The method depends on the type of weatherstripping you've chosen.
 
@@ -146,7 +146,7 @@ Start with just one window if you're feeling unsure. Once you see how straightfo
 
 ---
 
-Photo by [Priscilla Du Preez 🇨🇦](https://unsplash.com/@priscilladupreez?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Priscilla Du Preez 🇨🇦](https://unsplash.com/@priscilladupreez) on [Unsplash](https://unsplash.com/)
 
 ## Further reading
 

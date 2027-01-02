@@ -18,7 +18,7 @@ author: "Fix It Right Way Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-12-21T16:00:00Z
+lastmod: 2027-01-01T23:45:00Z
 ---
 **Water damaged ceiling repair depends on how far the moisture has gone:** a hard surface with only a stain may need just cleaning, primer and paint, while drywall that feels soft, crumbles or flexes has to be cut out and patched. Either way, the leak must be fixed first and the area allowed to dry, usually 24 to 48 hours, or the repair will fail within weeks. Black, green or fuzzy mold needs handling before any repair, and soft or rotted joists call for a contractor.
 
@@ -26,9 +26,16 @@ The rest of the article covers assessing the damage, the tools and materials nee
 
 ## Understanding the Extent of the Damage
 
-First thing: assess the actual damage before touching anything. Water damage ranges from a surface stain to deep structural rot in the drywall or joists above.
+**⚠️ Stop here first if the ceiling is wet, sagging or bulging:**
 
-Press gently on the affected area. If the drywall feels soft, crumbles, or flexes more than it should, it's absorbed too much moisture and needs to come out entirely. A hard surface with just a stain? Might only need cleaning, primer, and paint.
+- **Stay out from under it.** Water [can make a ceiling fall](https://www.weather.gov/safety/flood-after), and wet drywall is heavy. Keep people and pets out of the room, and don't press on a bulge or climb a ladder beneath it. Call a contractor or a water damage company.
+- **Don't touch a wet light or fan, or its switch.** Turn off that circuit at the breaker, but only if you can reach the panel without standing in water. [Never touch electrical equipment that's wet or while you're standing in water](https://www.ready.gov/floods). Have an electrician check the fixture and wiring before you turn the power back on.
+
+Older ceilings need one more check. Homes built before 1978 are [more likely to have lead-based paint](https://www.epa.gov/lead/protect-your-family-sources-lead), and older [patching compounds and textured paint on walls and ceilings](https://www.epa.gov/asbestos/learn-about-asbestos) can contain asbestos. Before you cut, scrape or sand, test the paint and [have a trained asbestos professional take a sample](https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos). Follow the [EPA's lead-safe steps](https://www.epa.gov/lead/renovation-repair-and-painting-program-do-it-yourselfers) if there's lead.
+
+Once the ceiling is safe to work under, assess the actual damage. Water damage ranges from a surface stain to deep structural rot in the drywall or joists above.
+
+If the ceiling is flat and not sagging, press gently on the affected area. If the drywall feels soft, crumbles, or flexes more than it should, it's absorbed too much moisture and needs to come out entirely. A hard surface with just a stain? Might only need cleaning, primer, and paint.
 
 Look for mold too. Black, green, or fuzzy patches are a huge red flag that need handling before repairs begin. Painting over mold just traps it underneath, which is a worse problem later.
 
@@ -48,10 +55,12 @@ Fix the leak, let the area dry for 24 to 48 hours, then match the repair to the 
 | Drywall soft, crumbling or flexing | Cut out the damaged section and install a new patch |
 | Black, green or fuzzy mold | Deal with the mold before any repair; never paint over it |
 | Joists soft, discolored or rotted | Stop and talk to a contractor |
+| Ceiling sagging or bulging | Keep everyone out from under it and call a contractor |
+| Water in or near a light or fan | Turn off the circuit if you can do it safely, then call an electrician |
 
 **Repair sequence for a patch**
 
-1. Fix the source of the leak and confirm dryness (a moisture meter helps).
+1. Shut off power to any light or fan near the wet area, fix the source of the leak and confirm dryness (a moisture meter helps).
 2. Cut out the damage in a clean rectangle, along the center of the nearest joists.
 3. Screw in a new drywall patch (½ inch is standard), adding backing boards if it is wider than about 12 inches.
 4. Tape the seams and apply joint compound, allowing about 24 hours of drying per coat. Sand with 120-grit paper.
@@ -93,7 +102,7 @@ Grab everything before you start. This prevents multiple hardware store runs and
 | 4 | Second & third coats + sanding | 24+ hours per coat |
 | 5 | Prime & paint | Varies by product |
 
-Photo by [Brina Blum](https://unsplash.com/@brina_blum?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Brina Blum](https://unsplash.com/@brina_blum) on [Unsplash](https://unsplash.com/)
 
 This is the step most DIYers skip because they're eager to start fixing. Don't. If you repair the ceiling without stopping the leak, you're throwing money at a problem that'll come right back.
 
@@ -113,7 +122,7 @@ Score the drywall with a utility knife, then use a drywall saw to cut cleanly al
 
 ## Step 3: Install the New Drywall Patch
 
-Photo by [Chandan Siddaramaia](https://unsplash.com/@chandan_siddu?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Chandan Siddaramaia](https://unsplash.com/@chandan_siddu) on [Unsplash](https://unsplash.com/)
 
 Cut your replacement drywall to fit the opening precisely. Measure twice and cut once. A piece that's a quarter inch too large won't fit, and a piece that's too small leaves gaps that are impossible to finish cleanly.
 
@@ -133,7 +142,7 @@ Once fully dry, sand the patched area with 120-grit sandpaper or a drywall sandi
 
 ## Step 5: Prime and Paint for a Seamless Finish
 
-Photo by [Jose Manuel Esp](https://unsplash.com/@jmespiga?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Jose Manuel Esp](https://unsplash.com/@jmespiga) on [Unsplash](https://unsplash.com/)
 
 Don't skip primer on water damaged ceilings. Use an oil-based or shellac-based stain-blocking primer, not latex. Water stains contain tannins and minerals that latex primer can't fully block.
 
@@ -149,8 +158,10 @@ The key is patience. Fix the leak first. Let everything dry thoroughly. Don't ru
 
 ---
 
-Photo by [Brett Jordan](https://unsplash.com/@brett_jordan?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Brett Jordan](https://unsplash.com/@brett_jordan) on [Unsplash](https://unsplash.com/)
 
 ## Further reading
 
+- [Lead-safe renovations for DIYers (EPA)](https://www.epa.gov/lead/renovation-repair-and-painting-program-do-it-yourselfers)
+- [Protect your family from exposures to asbestos (EPA)](https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos)
 - [Mold Cleanup in Your Home (EPA)](https://www.epa.gov/mold/mold-cleanup-your-home)

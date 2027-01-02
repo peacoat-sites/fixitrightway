@@ -1,9 +1,9 @@
 ---
-title: "Fix a Leaky Toilet Base in 20 Minutes for $30"
+title: "How to Fix a Leaky Toilet Base: Replace the Wax Ring Yourself"
 date: 2026-11-16T16:27:59.705977+00:00
 draft: false
 description: "Learn how to stop toilet base leaks with simple DIY repairs. We'll show you the tools and steps to fix the problem without calling a plumber."
-image: "/img/heroes/127726.jpg"
+image: "/img/heroes/3935352.jpg"
 categories: ["Plumbing"]
 tags: ["toilets", "plumbing"]
 author: "Fix It Right Way Editorial Team"

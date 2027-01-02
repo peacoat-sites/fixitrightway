@@ -51,7 +51,7 @@ You can find all of these at your local hardware store for under $50 total. Many
 
 ## Step 1: Soften the Old Caulk
 
-Photo by [immo RENOVATION](https://unsplash.com/@immorenovation?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [immo RENOVATION](https://unsplash.com/@immorenovation) on [Unsplash](https://unsplash.com/)
 
 Hard, old caulk is nearly impossible to remove without gouging the surface beneath it. Softening it first saves tremendous effort and reduces the risk of scratching your tub, sink, or tile.
 
@@ -71,7 +71,7 @@ For people who find gripping a utility knife uncomfortable, a plastic caulk remo
 
 ## Step 3: Pull Away the Old Caulk
 
-Photo by [Edgar Chaparro](https://unsplash.com/@echaparro?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Edgar Chaparro](https://unsplash.com/@echaparro) on [Unsplash](https://unsplash.com/)
 
 With both edges scored, the old caulk should now peel away in strips. Try to grab one end with your fingers or needle-nose pliers and pull steadily along the line. With luck, it'll come away in one satisfying piece.
 
@@ -94,7 +94,7 @@ This drying time is critical. Applying new caulk to a damp surface is one of the
 
 ## Step 5: Inspect and Prepare for Re-Caulking
 
-Photo by [Raze Solar](https://razesolar.com/?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Raze Solar](https://razesolar.com/) on [Unsplash](https://unsplash.com/)
 
 Before you apply new caulk, take a good look at the cleaned surface. Check for any cracks in the tile, damage to the grout, or signs of water damage on the wall behind where the caulk sat. If you spot anything concerning, address those issues before sealing everything up with new caulk.
 
@@ -122,8 +122,8 @@ Remember, the most important thing is not to rush. Give the softener time to wor
 
 ## Sources
 
-- [Raze Solar](https://razesolar.com/?utm_source=seniorstrength&utm_medium=referral)
+- [Raze Solar](https://razesolar.com/)
 
 ---
 
-Photo by [N1CE](https://unsplash.com/@n1ce?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [N1CE](https://unsplash.com/@n1ce) on [Unsplash](https://unsplash.com/)

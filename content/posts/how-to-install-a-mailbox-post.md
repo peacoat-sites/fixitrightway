@@ -58,7 +58,7 @@ Getting this right from the start means your mail carrier can reach your box eas
 
 ## Step 2: Remove the Old Post (If Applicable)
 
-Photo by [Muhammad Qayyum Abdul Rahman](https://unsplash.com/@qayyum_03?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Muhammad Qayyum Abdul Rahman](https://unsplash.com/@qayyum_03) on [Unsplash](https://unsplash.com/)
 
 If you're replacing an existing mailbox post, remove it cleanly before installing the new one. This step takes a bit of muscle, but it's very doable with the right approach.
 
@@ -91,7 +91,7 @@ Good drainage at the base prevents water from pooling around the post, which dra
 
 ## Step 4: Set the Post in Concrete
 
-Photo by [Age Cymru](https://unsplash.com/@agecymru?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Age Cymru](https://unsplash.com/@agecymru) on [Unsplash](https://unsplash.com/)
 
 This is the most important step. A properly set post stays straight and sturdy for many years, even through wind, frost, and the occasional bump from a snow plow.
 
@@ -127,7 +127,7 @@ Take breaks when you need to. Don't hesitate to ask a friend to help with the he
 
 ---
 
-Photo by [Vitaly Gariev](https://unsplash.com/@silverkblack?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Vitaly Gariev](https://unsplash.com/@silverkblack) on [Unsplash](https://unsplash.com/)
 
 ## Further reading
 

@@ -70,7 +70,7 @@ You probably have half these at home already. Budget $20-$50 total for most stan
 
 ## Step 1: Find Where the Cold Air Is Coming In
 
-Photo by [Cole Ankney](https://unsplash.com/@rcankney?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Cole Ankney](https://unsplash.com/@rcankney) on [Unsplash](https://unsplash.com/)
 
 You can't fix what you can't find. The biggest draft is often somewhere unexpected.
 
@@ -99,7 +99,7 @@ Open and close the window a few times to make sure the seal isn't too thick and 
 
 ## Step 3: Recaulk Around the Window Frame
 
-Photo by [Julia Rodriguez](https://unsplash.com/@julesrodr?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Julia Rodriguez](https://unsplash.com/@julesrodr) on [Unsplash](https://unsplash.com/)
 
 Old caulk shrinks and cracks, leaving tiny gaps between the frame and wall. Recaulking stops drafts and keeps moisture out.
 
@@ -132,7 +132,7 @@ The film comes off in spring when it warms up, and most kits leave zero residue.
 
 ## Step 5: Use Draft Snakes or Window Insulator Panels for Extra Protection
 
-Photo by [Rob Wingate](https://unsplash.com/@robwingate?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Rob Wingate](https://unsplash.com/@robwingate) on [Unsplash](https://unsplash.com/)
 
 After sealing gaps and recaulking, some windows, especially older single-pane ones, still let cold radiate through. A few extra layers help.
 
@@ -155,7 +155,7 @@ Take it one window at a time. Ask for help when you need it. Enjoy the warmth yo
 
 ---
 
-Photo by [Ed Wingate](https://unsplash.com/@ed_wingate?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Ed Wingate](https://unsplash.com/@ed_wingate) on [Unsplash](https://unsplash.com/)
 
 ## Further reading
 

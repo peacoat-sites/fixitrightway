@@ -48,7 +48,7 @@ The **blade** is the long, flexible strip that rolls out. Most tapes show measur
 
 ## Step 2: Learn to Read Inches and the Fractions Between Them
 
-Photo by [Brett Jordan](https://unsplash.com/@brett_jordan?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Brett Jordan](https://unsplash.com/@brett_jordan) on [Unsplash](https://unsplash.com/)
 
 This is where most people get stuck. Between each inch number on your tape, you'll see a series of smaller lines. Each one represents a fraction of an inch.
 
@@ -75,7 +75,7 @@ The black numbers are your standard inch markings. For most projects, you'll be 
 
 ## Step 4: Take an Accurate Measurement
 
-Photo by [Stephen Hui](https://unsplash.com/@stephenhui?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Stephen Hui](https://unsplash.com/@stephenhui) on [Unsplash](https://unsplash.com/)
 
 Understanding the markings is one thing. Actually taking a measurement correctly matters more than most people realize.
 
@@ -100,7 +100,7 @@ If your measurement lands three small lines past the 12 cm mark, you've got 12.3
 
 ## How to Measure Without a Helper
 
-Photo by [Samuel Lopez Cruz](https://unsplash.com/@fotogugu?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Samuel Lopez Cruz](https://unsplash.com/@fotogugu) on [Unsplash](https://unsplash.com/)
 
 Most of us do home projects solo, and holding the tape alone can feel tricky. But there are strategies that make it perfectly manageable.
 
@@ -120,4 +120,4 @@ Start simple. Measure a book, a table, or a doorway just for practice. Give your
 
 ---
 
-Photo by [CDC](https://unsplash.com/@cdc?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [CDC](https://unsplash.com/@cdc) on [Unsplash](https://unsplash.com/)

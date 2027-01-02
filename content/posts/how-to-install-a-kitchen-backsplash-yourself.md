@@ -61,7 +61,7 @@ You can rent a wet saw from most hardware stores for around $40 a day if you don
 
 ## Step 1: Prepare Your Wall Surface
 
-Photo by [Tran Nguyen](https://unsplash.com/@bestraan0712?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Tran Nguyen](https://unsplash.com/@bestraan0712) on [Unsplash](https://unsplash.com/)
 
 Proper prep is the secret to a backsplash that lasts decades. Clear everything off your countertops and remove outlet covers or switch plates from the backsplash area.
 
@@ -86,7 +86,7 @@ Do a dry run by placing tiles along the counter without adhesive. Check how the 
 
 ## Step 3: Apply the Adhesive and Set Your Tiles
 
-Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov) on [Unsplash](https://unsplash.com/)
 
 Now it gets satisfying. Using your notched trowel, spread tile adhesive on a small section, about two square feet at a time. Small sections prevent the adhesive from drying before you place your tiles.
 
@@ -109,7 +109,7 @@ For outlet openings, use a tile hole saw or make two straight cuts that meet at 
 
 ## Step 5: Grout, Seal, and Finish
 
-Photo by [Richard Sagredo](https://unsplash.com/@sagredophotography?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Richard Sagredo](https://unsplash.com/@sagredophotography) on [Unsplash](https://unsplash.com/)
 
 After the adhesive cures for 24 hours, remove all your spacers. Mix grout according to the package instructions until it's smooth and peanut butter-like. Don't make it too wet or it'll shrink and crack as it dries.
 
@@ -127,4 +127,4 @@ Take your time. Check your work frequently. A beautiful kitchen backsplash is wi
 
 ---
 
-Photo by [Lotus Design N Print](https://unsplash.com/@lotusdnp?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Lotus Design N Print](https://unsplash.com/@lotusdnp) on [Unsplash](https://unsplash.com/)

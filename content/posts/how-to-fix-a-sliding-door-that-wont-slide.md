@@ -56,7 +56,7 @@ Round up what you need before starting. Most of this is already in your home.
 
 ## Step 1: Inspect the Track for Dirt and Obstructions
 
-Photo by [Alessandro Chitarrini](https://unsplash.com/@chitvs?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Alessandro Chitarrini](https://unsplash.com/@chitvs) on [Unsplash](https://unsplash.com/)
 
 Start with the obvious. Dirt, pet hair, pebbles, and dried leaves collect in the bottom track and physically block the rollers. Get down and look at the full length. Even a small pebble wedged in the corner stops a heavy door cold.
 
@@ -81,7 +81,7 @@ Slide the door back and forth several times to work the lubricant into the rolle
 
 ## Step 3: Adjust the Roller Height
 
-Photo by [Sven Eisenschmidt](https://unsplash.com/@sveneisenschmidt?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Sven Eisenschmidt](https://unsplash.com/@sveneisenschmidt) on [Unsplash](https://unsplash.com/)
 
 If cleaning and lubrication didn't solve it, the rollers probably need adjusting. Most sliding doors have an adjustment screw that raises or lowers the rollers inside the frame.
 
@@ -112,7 +112,7 @@ Installing new rollers is simple. Most snap or screw into place in the housing a
 
 ## Step 5: Inspect and Repair a Bent Track
 
-Photo by [Sergio Aguirre](https://unsplash.com/@zeryozero?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Sergio Aguirre](https://unsplash.com/@zeryozero) on [Unsplash](https://unsplash.com/)
 
 The track itself could be the culprit. A bent or dented section stops the rollers every time, creating a hard stop or scraping noise.
 
@@ -133,4 +133,4 @@ Take your time. Get a helper for the heavy lifting. Don't hesitate to replace a 
 
 ---
 
-Photo by [Pix Tresa](https://unsplash.com/@pixtresa?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Pix Tresa](https://unsplash.com/@pixtresa) on [Unsplash](https://unsplash.com/)

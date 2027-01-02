@@ -54,7 +54,7 @@ Most drain kits run $10 to $40 at Home Depot or Lowe's. Take a photo of your old
 
 ## Step 1: Prepare Your Work Area
 
-Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov) on [Unsplash](https://unsplash.com/)
 
 Turn off the water supply to the tub. Find the shut-off valves behind the access panel if you can, or use the main house shut-off if not. You're working on the drain, not the pipes, but it's good practice.
 
@@ -84,7 +84,7 @@ Set the stopper aside. You might reuse it if it's still good, or your new kit mi
 
 ## Step 3: Remove the Old Drain Flange
 
-Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov) on [Unsplash](https://unsplash.com/)
 
 The flange is the threaded metal piece screwed into the pipe below your tub. This is what you're actually replacing.
 
@@ -104,7 +104,7 @@ Wipe away excess putty with a damp rag. If you used silicone, let it cure for 24
 
 ## Step 5: Reinstall the Stopper and Test Your Work
 
-Photo by [Masiyah](https://unsplash.com/@masiyah?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Masiyah](https://unsplash.com/@masiyah) on [Unsplash](https://unsplash.com/)
 
 Reverse your removal steps to put the stopper back in. Tighten any set screws and make sure it moves smoothly between open and closed.
 
@@ -126,4 +126,4 @@ Your shower's going to drain like it's supposed to now. That's worth celebrating
 
 ---
 
-Photo by [Kelli McClintock](https://unsplash.com/@kelli_mcclintock?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Kelli McClintock](https://unsplash.com/@kelli_mcclintock) on [Unsplash](https://unsplash.com/)

@@ -59,7 +59,7 @@ Your unit comes with an installation kit. Panels, screws, brackets, it's in the 
 | 250-400 | 10,000-12,000 | $200-$400 | 2 hours (DIY) |
 | 400-550 | 14,000-18,000 | $200-$400 | 2 hours (DIY) |
 
-Photo by [Turquo Cabbit](https://unsplash.com/@turquocabbit?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Turquo Cabbit](https://unsplash.com/@turquocabbit) on [Unsplash](https://unsplash.com/)
 
 Measure your window opening. Width. Height. Most AC units fit windows that are 23 to 36 inches wide. If yours is wider, you need bigger side panels or a different model.
 
@@ -82,7 +82,7 @@ Stick [foam weatherstripping](/how-to-replace-window-weatherstripping/) along th
 
 ## Step 3: Install the Side Accordion Panels
 
-Photo by [Yuri Krupenin](https://unsplash.com/@cubeofwood?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Yuri Krupenin](https://unsplash.com/@cubeofwood) on [Unsplash](https://unsplash.com/)
 
 Your unit comes with expandable side panels. Slide them into the tracks on each side of the unit and tighten them loosely. Don't crank the screws down yet. You'll adjust the width once the unit's in the window.
 
@@ -96,7 +96,7 @@ Slide it forward until it sits solidly on the sill. Lower the upper window sash 
 
 ## Step 5: Secure the Unit and Seal All Gaps
 
-Photo by [Chastagner Thierry](https://unsplash.com/@chasta03?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Chastagner Thierry](https://unsplash.com/@chasta03) on [Unsplash](https://unsplash.com/)
 
 Extend the side accordion panels until they touch the window frame on both sides. Screw them down tight.
 
@@ -134,4 +134,4 @@ Your comfort matters. You're not being lazy or wasteful by wanting to sleep at a
 
 ---
 
-Photo by [Vaibhav Surana](https://unsplash.com/@vaibhav_surana?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Vaibhav Surana](https://unsplash.com/@vaibhav_surana) on [Unsplash](https://unsplash.com/)

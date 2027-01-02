@@ -64,7 +64,7 @@ Don't just turn the thermostat off at the wall. The wiring behind it can still c
 | W | White | Heating |
 | C | Blue or black | Common wire |
 
-Photo by [Nikita Fursenko](https://unsplash.com/@fursenko?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Nikita Fursenko](https://unsplash.com/@fursenko) on [Unsplash](https://unsplash.com/)
 
 Most thermostats have two parts: a cover plate and a base plate attached to the wall. Pull or unclip the cover plate first, it usually snaps off or has a small screw at the bottom.
 
@@ -93,7 +93,7 @@ A solid mount matters. A wobbly thermostat won't make good contact and causes pr
 
 ## Step 4: Connect the Wires to the New Thermostat
 
-Photo by [Dusan Ristic](https://unsplash.com/@maximus23?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Dusan Ristic](https://unsplash.com/@maximus23) on [Unsplash](https://unsplash.com/)
 
 This is the critical step. Look at both your labeled wires and the wiring diagram from your new thermostat. The terminal letters should match your labels.
 
@@ -131,4 +131,4 @@ Take your time. Don't rush the wiring. Your phone photo of the original setup is
 
 ---
 
-Photo by [Siebe Warmoeskerken](https://unsplash.com/@devetpan?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Siebe Warmoeskerken](https://unsplash.com/@devetpan) on [Unsplash](https://unsplash.com/)

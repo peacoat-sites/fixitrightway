@@ -18,7 +18,7 @@ author: "Fix It Right Way Editorial Team"
 author_slug: "editorial-team"
 author_title: "Editorial team"
 author_bio: "Fix It Right Way Editorial Team is the single byline for every article on Fix It Right Way. Articles are drafted with AI writing tools from public sources, pass an automated accuracy check, and are maintained by the site owner; the process is explained in our editorial standards."
-lastmod: 2026-07-08
+lastmod: 2027-01-01T23:45:00Z
 ---
 Your windows look drafty, unfinished, or just plain bare. Something's missing. Learning **how to install window trim** is one of the most rewarding home improvement projects you can tackle because the results show up immediately and look professional. Whether you're updating an older home or finishing a new window installation, adding trim transforms a plain opening into something polished and intentional.
 
@@ -59,6 +59,8 @@ Most of these are available at any hardware store. Buy 10 to 15 percent more tri
 **Pro Tip:** Bring a photo of your room's existing woodwork to the hardware store. Matching the profile of your door casings and baseboards creates a cohesive look throughout your home without any extra effort.
 
 ## Step 1: Remove Old Trim and Prepare the Surface
+
+**⚠️ Check the paint before you pry.** Homes built before 1978 are [more likely to have lead-based paint](https://www.epa.gov/lead/protect-your-family-sources-lead), and old window trim is often painted. Prying, scraping and sanding it makes lead dust and chips. Test the paint first. If it has lead, hire a lead-safe certified contractor or follow the [EPA's lead-safe steps for DIYers](https://www.epa.gov/lead/renovation-repair-and-painting-program-do-it-yourselfers): seal off the room, keep the dust down and clean up fully. Older [patching compounds and textured paint on walls and ceilings](https://www.epa.gov/asbestos/learn-about-asbestos) can also contain asbestos, so don't sand unknown wall patches around the window until [a trained asbestos professional has taken a sample](https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos).
 
 If you're replacing existing trim, start by carefully removing the old pieces. Use a pry bar and work slowly to avoid damaging the drywall behind it.
 

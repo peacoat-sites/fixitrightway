@@ -61,7 +61,7 @@ Most of this stuff is already at home or costs just a few dollars at any hardwar
 
 ## Step 1: Sweep and Prepare the Area
 
-Photo by [JUNHYUNG PARK](https://unsplash.com/@nangmanist?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [JUNHYUNG PARK](https://unsplash.com/@nangmanist) on [Unsplash](https://unsplash.com/)
 
 Thoroughly sweep or vacuum the entire tiled area first. You want all loose dirt, dust, and debris gone before any moisture hits.
 
@@ -83,7 +83,7 @@ If you've got mold or mildew, spray undiluted white vinegar first and let it sit
 
 ## Step 3: Scrub the Grout Lines
 
-Photo by [Kamil Klyta](https://unsplash.com/@kamilklyta?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Kamil Klyta](https://unsplash.com/@kamilklyta) on [Unsplash](https://unsplash.com/)
 
 This is where the work happens. Using your stiff-bristled brush, scrub along each grout line with firm, back-and-forth motions.
 
@@ -106,7 +106,7 @@ Stand back and look at your progress. You'll likely be amazed at even one small 
 
 ## Step 5: Dry and Assess the Results
 
-Photo by [Spencer Plouzek](https://unsplash.com/@theguccer2100?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Spencer Plouzek](https://unsplash.com/@theguccer2100) on [Unsplash](https://unsplash.com/)
 
 Let the cleaned area dry completely before walking on it or sealing it. Open windows or turn on a bathroom exhaust fan to speed drying and prevent mold from creeping back.
 
@@ -146,4 +146,4 @@ Take your time, work in sections, and don't forget to seal. Your floors have a l
 
 ---
 
-Photo by [Bailey Alexander](https://unsplash.com/@baileyal3xander?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Bailey Alexander](https://unsplash.com/@baileyal3xander) on [Unsplash](https://unsplash.com/)

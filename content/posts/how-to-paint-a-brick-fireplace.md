@@ -61,7 +61,7 @@ You can find masonry primer and paint at any major home improvement store. Look 
 
 ## Step 1: Prepare and Clean the Brick Thoroughly
 
-Photo by [Lotus Design N Print](https://unsplash.com/@lotusdnp?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Lotus Design N Print](https://unsplash.com/@lotusdnp) on [Unsplash](https://unsplash.com/)
 
 This is where most people rush, and it's a mistake. Paint won't stick to dirty, dusty, or sooty brick. Spend the time here.
 
@@ -86,7 +86,7 @@ Cover the fireplace opening with plastic sheeting and tape it down tight. This k
 
 ## Step 3: Apply Masonry Primer
 
-Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov) on [Unsplash](https://unsplash.com/)
 
 Don't skip the primer. Brick is incredibly porous and will suck up paint unevenly without it. A good masonry primer seals the surface and makes the paint actually stick.
 
@@ -116,7 +116,7 @@ Let the first coat dry completely (typically two to four hours for latex), then 
 
 ## Step 5: Finishing Touches and Cleanup
 
-Photo by [PAN XIAOZHEN](https://unsplash.com/@zhenhappy?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [PAN XIAOZHEN](https://unsplash.com/@zhenhappy) on [Unsplash](https://unsplash.com/)
 
 Once the final coat is completely dry, carefully remove the painter's tape at a 45-degree angle. This gives you clean edges without pulling away paint. Step back in good lighting and look for any thin spots or missed areas.
 
@@ -141,4 +141,4 @@ Painting your brick fireplace is one of the most rewarding projects you can do y
 
 The key is time. Don't rush the cleaning and priming. That's where the magic happens. The painting itself is straightforward after that. Whether you go classic white or bold charcoal, your newly painted fireplace becomes the centerpiece your room deserves.
 
-Photo by [Point3D Commercial Imaging Ltd.](https://unsplash.com/@3dottawa?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Point3D Commercial Imaging Ltd.](https://unsplash.com/@3dottawa) on [Unsplash](https://unsplash.com/)

@@ -2,9 +2,9 @@
 title: "About Fix It Right Way"
 hide_title: true
 date: 2026-05-18
-lastmod: 2026-12-18
+lastmod: 2027-01-01
 draft: false
-description: "What Fix It Right Way covers, who writes it and how articles are produced."
+description: "What Fix It Right Way covers, who runs it and how articles are produced."
 layout: "about-page"
 ---
 
@@ -12,7 +12,11 @@ layout: "about-page"
 
 Fix It Right Way explains home repairs and maintenance for homeowners: what a job involves, what it costs, and when it makes sense to do it yourself.
 
-## Who writes here
+## Who runs this site
+
+Fix It Right Way is owned and run by Stephen Brenish, who is responsible for everything published here: choosing topics, the tools and data pages, the editorial process, and fixing errors readers report. Articles are not reviewed by a licensed contractor, so call one for any job you are not sure about.
+
+## Who writes here
 
 Every article is published under one byline, the Fix It Right Way Editorial Team. The site does not use individual author personas or author photos. [See all articles and how the team works](/editorial-team/).
 

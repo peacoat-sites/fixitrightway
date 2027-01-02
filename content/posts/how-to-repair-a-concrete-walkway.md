@@ -3,7 +3,7 @@ title: "Concrete Walkway Repair: Fix Cracks Before They Spread"
 date: 2026-05-18T02:09:20.283207+00:00
 draft: false
 description: "Learn how to tackle concrete walkway repair with this complete step-by-step guide."
-image: "/img/heroes/26255834.jpg"
+image: "/img/heroes/28713288.jpg"
 categories: ["trending"]
 slug: "how-to-repair-a-concrete-walkway"
 affiliate_disclosure: true
@@ -80,7 +80,7 @@ Apply a thin, even coat of bonding adhesive to the repair area with a brush or r
 
 ## Step 3: Fill Cracks and Small Holes
 
-Photo by [Steve Lieman](https://unsplash.com/@stevelieman?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Steve Lieman](https://unsplash.com/@stevelieman) on [Unsplash](https://unsplash.com/)
 
 For narrow cracks up to 1/4 inch wide, polyurethane caulk or liquid crack filler works beautifully and stays flexible enough to handle temperature changes. Squeeze the product into the crack, smooth it with a putty knife, and let it cure per the package directions.
 
@@ -122,7 +122,7 @@ Take it one step at a time. Don't rush preparation or curing. Be proud of the wo
 
 ---
 
-Photo by [Vitaly Gariev](https://unsplash.com/@silverkblack?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Vitaly Gariev](https://unsplash.com/@silverkblack) on [Unsplash](https://unsplash.com/)
 
 ## Further reading
 

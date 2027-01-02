@@ -47,7 +47,7 @@ No wrenches. No special tools. No plumbing degree required.
 
 ## Step 1: Turn Off the Water Supply
 
-Photo by [Centre for Ageing Better](https://unsplash.com/@ageing_better?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Centre for Ageing Better](https://unsplash.com/@ageing_better) on [Unsplash](https://unsplash.com/)
 
 Look behind your toilet near the floor or wall. You'll see a small oval valve connected to a thin pipe. That's your shut-off valve.
 
@@ -67,7 +67,7 @@ Notice how everything connects. Snap a quick phone photo if you want a reference
 
 ## Step 3: Remove the Old Flapper
 
-Photo by [Joshua Bartell](https://unsplash.com/@jjbart7?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Joshua Bartell](https://unsplash.com/@jjbart7) on [Unsplash](https://unsplash.com/)
 
 Unhook the chain from the flush handle arm first. The chain clips onto a small hole in the arm. Just slide or pop the clip free.
 
@@ -89,7 +89,7 @@ This chain length is the most important adjustment in the whole job. Clip it to 
 
 ## Step 5: Test Your Repair and Check for Leaks
 
-Photo by [Huy Phan](https://unsplash.com/@huyphan2602?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Huy Phan](https://unsplash.com/@huyphan2602) on [Unsplash](https://unsplash.com/)
 
 Turn the shut-off valve back on by rotating it counterclockwise (left). You'll hear the tank fill with water. That's normal and exactly what should happen.
 
@@ -123,7 +123,7 @@ Your wallet will thank you. Your water bill will thank you. Your household will 
 
 ---
 
-Photo by [Steven Ungermann](https://unsplash.com/@steveungermann?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Steven Ungermann](https://unsplash.com/@steveungermann) on [Unsplash](https://unsplash.com/)
 
 ## Further reading
 

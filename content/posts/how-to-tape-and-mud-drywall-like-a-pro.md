@@ -1,7 +1,7 @@
 ---
 title: "How to Mud Drywall and Tape Seams Step by Step"
 date: 2026-05-28T11:09:31.036669+00:00
-lastmod: 2026-12-14T16:00:00Z
+lastmod: 2027-01-01T23:45:00Z
 draft: false
 description: "Mud drywall by embedding tape in a thin first coat, then adding wider second and finish coats, drying fully between each, and sanding before primer."
 image: "/img/heroes/36035072.jpg"
@@ -53,7 +53,7 @@ Gather everything before you start so you're not running to the hardware store m
 
 ## Step 1: Prepare the Drywall Surface
 
-Photo by [Krakograff Textures](https://unsplash.com/@krakograff?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Krakograff Textures](https://unsplash.com/@krakograff) on [Unsplash](https://unsplash.com/)
 
 Proper prep is everything. Before any mud touches the wall, inspect every inch of your panels.
 
@@ -67,6 +67,8 @@ Check that all screws are slightly recessed below the surface, creating a small 
 Gaps larger than 1/4 inch need a foam backer rod or thin drywall strip first. This prevents mud from cracking as it dries.
 
 **⚠️ Safety:** Joint compound dust is a serious respiratory irritant. Always wear an N95 dust mask when sanding drywall, and ventilate your work area well. Keep windows open and use a box fan to direct dust outside. Wear safety glasses to protect your eyes from fine particles during sanding.
+
+**⚠️ Joining new drywall to old walls?** New board and new mud aren't the worry, but the old surface can be. Homes built before 1978 are [more likely to have lead-based paint](https://www.epa.gov/lead/protect-your-family-sources-lead), and older [patching compounds and textured paint on walls and ceilings](https://www.epa.gov/asbestos/learn-about-asbestos) can contain asbestos. Before you sand or scrape the old side of a seam, test the paint and [have a trained asbestos professional take a sample](https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos). A dust mask alone isn't enough for either one, so see the [EPA's lead-safe steps for DIYers](https://www.epa.gov/lead/renovation-repair-and-painting-program-do-it-yourselfers).
 
 ## Step 2: Apply the First Coat of Mud and Embed the Tape
 
@@ -85,7 +87,7 @@ Let this coat dry completely, typically 24 hours, depending on humidity and temp
 
 ## Step 3: Apply the Second (Fill) Coat
 
-Photo by [Erik Mclean](https://unsplash.com/@introspectivedsgn?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Erik Mclean](https://unsplash.com/@introspectivedsgn) on [Unsplash](https://unsplash.com/)
 
 Once your first coat is fully dry, lightly sand any ridges or high spots with your sanding sponge. Don't sand aggressively, just knock down the bumps. Wipe away dust with a dry cloth.
 
@@ -107,7 +109,7 @@ This coat will be nearly transparent in some areas, that's perfectly fine. You'r
 
 ## Step 5: Sand, Prime, and Inspect
 
-Photo by [fauve othon](https://unsplash.com/@fauve_othon?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [fauve othon](https://unsplash.com/@fauve_othon) on [Unsplash](https://unsplash.com/)
 
 Sanding is where patience pays off. Use a pole sander with 120-grit paper for large areas and a sanding sponge for corners and detail areas. Sand until the surface feels perfectly smooth.
 
@@ -125,4 +127,4 @@ Take pride in the process. Every smooth, paint-ready wall you create is a skill 
 
 ---
 
-Photo by [Tim Hüfner](https://unsplash.com/@huefnerdesign?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Tim Hüfner](https://unsplash.com/@huefnerdesign) on [Unsplash](https://unsplash.com/)

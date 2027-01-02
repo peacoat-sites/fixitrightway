@@ -55,7 +55,7 @@ Choose a film rated for residential use with a heat rejection rate of at least 4
 
 ## Step 1: Clean Your Windows Thoroughly
 
-Photo by [Sevda Celik](https://unsplash.com/@sevdacelik?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Sevda Celik](https://unsplash.com/@sevdacelik) on [Unsplash](https://unsplash.com/)
 
 This step matters more than you'd think. Any dirt, dust, or fingerprints trapped beneath the film will create bubbles and imperfections that you can't fix later.
 
@@ -73,7 +73,7 @@ One piece per window. Label each cut piece with painter's tape and a marker so y
 
 ## Step 3: Apply the Film to the Glass
 
-Photo by [Griffin Taylor](https://unsplash.com/@thejollyllama?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Griffin Taylor](https://unsplash.com/@thejollyllama) on [Unsplash](https://unsplash.com/)
 
 Start by misting your clean window generously with the soapy water solution, which is called the slip solution. It allows you to reposition the film while it goes on. The window should look wet and slightly soapy before you begin.
 
@@ -91,7 +91,7 @@ Once the film is smooth and secure, use your utility knife or scissors to trim a
 
 ## Step 5: Allow Proper Curing Time
 
-Photo by [Anna Stampfli](https://unsplash.com/@annastampfli?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Anna Stampfli](https://unsplash.com/@annastampfli) on [Unsplash](https://unsplash.com/)
 
 After application, small water bubbles may still be visible under the film. Don't panic. This is completely normal and expected. The water needs time to evaporate through the film before it disappears.
 
@@ -119,4 +119,4 @@ With a little patience and the right materials, you'll have beautifully tinted w
 
 ---
 
-Photo by [HYEWON HWANG](https://unsplash.com/@hyewonphotography?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [HYEWON HWANG](https://unsplash.com/@hyewonphotography) on [Unsplash](https://unsplash.com/)

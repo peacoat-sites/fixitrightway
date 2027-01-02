@@ -57,7 +57,7 @@ Having everything in one place keeps you from hunting mid-repair and helps you s
 
 ## Step 1: Identify the Type of Outdoor Faucet You Have
 
-Photo by [Vitaly Gariev](https://unsplash.com/@silverkblack?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Vitaly Gariev](https://unsplash.com/@silverkblack) on [Unsplash](https://unsplash.com/)
 
 Your outdoor faucet is one of two types, and knowing which one affects what you'll replace.
 
@@ -73,7 +73,7 @@ Find the shut-off valve on the same wall as your outdoor faucet (usually in the 
 
 ## Step 3: Disassemble the Faucet
 
-Photo by [Chris Bair](https://unsplash.com/@chrisbair?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Chris Bair](https://unsplash.com/@chrisbair) on [Unsplash](https://unsplash.com/)
 
 This part looks scarier than it actually is.
 
@@ -101,7 +101,7 @@ Three components cause most drips:
 
 ## Step 5: Reassemble and Test the Faucet
 
-Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov) on [Unsplash](https://unsplash.com/)
 
 Slide the stem back into the body. Hand-tighten the packing nut first, then use your wrench, snug, but not brutal. The rule: "snug plus a quarter turn."
 
@@ -125,4 +125,4 @@ A leaky outdoor faucet isn't complicated. You've got the tools, the steps, and n
 
 ---
 
-Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov) on [Unsplash](https://unsplash.com/)

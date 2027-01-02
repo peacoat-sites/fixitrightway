@@ -23,7 +23,7 @@ faqs:
    a: "Not necessarily, but flat or matte finishes hide repair work better than eggshell or semi-gloss. The sheen of higher-gloss paints highlights even slight texture differences between the repair and the original plaster. If you're set on eggshell or higher, apply two full coats and expect to do more careful sanding on the transition zones."
  - q: "Is it worth skim coating the whole wall instead of patching individual cracks?"
    a: "If you have more than 5-6 cracks across a single wall, skim coating the entire surface is often faster, cleaner, and more durable than chasing individual cracks. It also gives you a uniform base for paint that eliminates flashing issues. It's not a beginner skill, but it's learnable with practice and a YouTube session or two. The Gardz plus all-purpose compound approach works well for this."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:45:00Z
 ---
 
 Hairline cracks are lying to you.
@@ -83,6 +83,8 @@ Current material costs (June 2026): a 4.5-lb box of Durabond 45 runs about $12-1
 
 This section walks through a medium-width crack repair (1/8 inch or so), because that's the most common real-world situation and it covers the technique used for smaller and larger repairs too.
 
+**⚠️ Before you cut or sand an older wall:** Homes built before 1978 are [more likely to have lead-based paint](https://www.epa.gov/lead/protect-your-family-sources-lead), and opening or sanding a crack turns that paint into dust. Older [patching compounds and textured paint on walls and ceilings](https://www.epa.gov/asbestos/learn-about-asbestos) can also contain asbestos. If your home is that old, test the paint first and follow the [EPA's lead-safe steps for DIYers](https://www.epa.gov/lead/renovation-repair-and-painting-program-do-it-yourselfers). If you don't know what the old patching or texture is made of, leave it alone and [have a trained asbestos professional take a sample](https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos).
+
 **Step 1: Open the crack.** This sounds counterintuitive, but it works. Use a utility knife or a can opener to widen the crack into a "V" shape, about 1/8 inch wide at the surface and a little deeper than the crack itself. You're creating a mechanical pocket for the filler to grip. Brush out the dust with a dry brush.
 
 **Step 2: Dampen the area.** Old plaster is thirsty. If you apply compound to dry plaster, it'll suck the moisture out of your filler too fast and you'll get a weak bond. Mist the crack and the surrounding 6 inches with water from a spray bottle. Not soaking wet, just damp.
@@ -93,7 +95,7 @@ This section walks through a medium-width crack repair (1/8 inch or so), because
 
 **Step 5: Skim over the tape with all-purpose compound.** Using a wider knife (8 or 10 inches), skim a thin coat of pre-mixed all-purpose compound over the tape, feathering it out well beyond the tape edges. Let it dry fully, which means overnight in most conditions.
 
-**Step 6: Sand, prime, repeat if needed.** Sand lightly with 120-grit, prime the repair with a PVA primer (like Gardz or Zinsser Gardz Problem Surface Sealer), and assess. Most repairs need one more thin skim coat. PVA primer is non-negotiable here because it seals the porous compound and prevents the flat, sucked-out look you get when you paint directly over bare compound.
+**Step 6: Sand, prime, repeat if needed.** Sand lightly with 120-grit, prime the repair with a drywall primer or a sealer such as Zinsser Gardz, and assess. Gardz is a [clear, water-based acrylic sealer](https://www.rustoleum.com/-/media/20879290034B43B58B6563DE2E611CC6.ashx), not a PVA primer. Most repairs need one more thin skim coat. Don't skip this step, because it seals the porous compound and prevents the flat, sucked-out look you get when you paint directly over bare compound.
 
 **Step 7: Final sanding and paint.** Once your last coat is dry, sand with 150-grit, prime again, and paint. The repair should be invisible.
 
@@ -105,7 +107,7 @@ This is worth a closer look because it is the most skipped and most costly mista
 
 Joint compound and plaster repair material are extremely porous. When you paint over them without priming, the paint absorbs unevenly and the repaired area shows through as a flat or shiny spot, even if the texture is perfectly matched. Pros call this "flashing." It's maddening because it doesn't show up until the paint is dry, and sometimes not until the second coat.
 
-The fix is PVA primer applied specifically to the repaired area before your final paint coat. Gardz by Zinsser is a good pick because it also consolidates and seals soft or damaged plaster surfaces. A quart runs about $18-22 and goes a long way.
+The fix is a primer or sealer applied to the repaired area before your final paint coat. A PVA drywall primer seals fresh compound. Gardz by Zinsser, an acrylic sealer, is a good pick for old plaster because it also seals soft or damaged plaster surfaces. A quart runs about $18-22 and goes a long way.
 
 If you're painting the entire wall (which is the recommended approach), you can prime the whole thing. But at minimum, spot-prime every repair. Let it dry per the label, then paint. The flashing problem will disappear.
 
@@ -128,7 +130,9 @@ Plastering work runs roughly $50-90 per hour for a skilled tradesperson in most 
 
 ## Sources
 
-- [Rust-Oleum: Zinsser GARDZ Problem Surface Sealer Technical Data Sheet](https://www.rustoleum.com/~/media/DigitalEncyclopedia/Documents/RustoleumUSA/TDS/English/CBG/Zinsser/GDZ-01_GARDZ_High_Performance_Sealer_TDS.ashx): Water-based sealer for damaged or porous interior surfaces including plaster.
+- [Lead-safe renovations for DIYers (EPA)](https://www.epa.gov/lead/renovation-repair-and-painting-program-do-it-yourselfers)
+- [Protect your family from exposures to asbestos (EPA)](https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos)
+- [Rust-Oleum: Zinsser GARDZ Problem Surface Sealer Technical Data Sheet](https://www.rustoleum.com/-/media/20879290034B43B58B6563DE2E611CC6.ashx): Water-based sealer for damaged or porous interior surfaces including plaster.
 - [National Park Service, Preservation Brief 21: Repairing Historic Flat Plaster Walls and Ceilings](https://www.nps.gov/tps/how-to-preserve/briefs/21-flat-plaster.htm): Technical guidance on historic plaster repair.
 
 ---

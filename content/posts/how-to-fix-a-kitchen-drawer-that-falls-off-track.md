@@ -69,7 +69,7 @@ This repair usually costs between $5 and $25, depending on whether you need new 
 
 ## Step 1: Remove the Drawer Completely
 
-Photo by [Alex Tyson](https://unsplash.com/@alextyson195?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Alex Tyson](https://unsplash.com/@alextyson195) on [Unsplash](https://unsplash.com/)
 
 Pull the drawer out as far as it goes. Most modern drawers have a small plastic tab or lever on each slide that you press or lift to release it fully. Look on the left and right sides where the drawer meets the cabinet slides.
 
@@ -94,7 +94,7 @@ If the slides are just dirty, cleaning and lubrication might be all you need. If
 
 ## Step 3: Tighten Loose Screws and Repair Stripped Holes
 
-Photo by [Puscas Adryan](https://unsplash.com/@adryan_studio?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Puscas Adryan](https://unsplash.com/@adryan_studio) on [Unsplash](https://unsplash.com/)
 
 Use your Phillips head screwdriver to gently tighten every screw on both the cabinet-side slides and the drawer-side runners. Just snug them, don't overtighten. A loose screw is often the entire reason the drawer fell off track.
 
@@ -117,7 +117,7 @@ Once they look aligned, tighten the screws back down firmly. A level placed on t
 
 ## Step 5: Reattach the Drawer and Test It
 
-Photo by [Aleksandar Andreev](https://unsplash.com/@andreevaleksandar?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Aleksandar Andreev](https://unsplash.com/@andreevaleksandar) on [Unsplash](https://unsplash.com/)
 
 Hold the drawer at a slight upward angle and guide the runners onto the cabinet slides. You should feel or hear a small click when the drawer locks into place properly.
 
@@ -149,4 +149,4 @@ Home repairs like this build confidence and save real money. Every fix you compl
 
 ---
 
-Photo by [Point3D Commercial Imaging Ltd.](https://unsplash.com/@3dottawa?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Point3D Commercial Imaging Ltd.](https://unsplash.com/@3dottawa) on [Unsplash](https://unsplash.com/)

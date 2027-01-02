@@ -47,7 +47,7 @@ A tile square or straightedge helps too, especially if you want to make sure you
 
 ## Step 1: Set Up Your Tile Saw Safely
 
-Photo by [Feelfarbig Magazine](https://unsplash.com/@feelfarbig?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Feelfarbig Magazine](https://unsplash.com/@feelfarbig) on [Unsplash](https://unsplash.com/)
 
 Find a flat, stable surface outdoors or in a well-ventilated space. Wet saws splash water and make noise, and your neighbors won't appreciate either at 7 a.m. Put the saw on a sturdy table or workbench so it doesn't wobble while you're using it.
 
@@ -69,7 +69,7 @@ L-shaped or notched cuts need planning. Sketch the entire shape on the tile surf
 
 ## Step 3: Adjust the Saw and Turn It On
 
-Photo by [James Kovin](https://unsplash.com/@james2k?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [James Kovin](https://unsplash.com/@james2k) on [Unsplash](https://unsplash.com/)
 
 Most tile saws have an adjustable fence or guide that keeps you cutting at consistent widths. Set it to match your desired cut width and lock it in place securely.
 
@@ -92,7 +92,7 @@ Keep a smooth, continuous motion from start to finish. Once the cut is complete,
 
 ## Step 5: Smooth the Edges and Clean Up
 
-Photo by [Rob Dean](https://unsplash.com/@robhdean?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Rob Dean](https://unsplash.com/@robhdean) on [Unsplash](https://unsplash.com/)
 
 Freshly cut tile edges are surprisingly sharp. Use a rubbing stone or tile file to smooth any rough edges before you handle it further or install it.
 
@@ -118,7 +118,7 @@ With some preparation and patience, you'll be making precise, professional-looki
 
 ---
 
-Photo by [Graciela Martin](https://unsplash.com/@gmart?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Graciela Martin](https://unsplash.com/@gmart) on [Unsplash](https://unsplash.com/)
 
 ## Further reading
 

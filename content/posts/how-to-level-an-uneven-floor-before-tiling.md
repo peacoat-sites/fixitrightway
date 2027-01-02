@@ -60,7 +60,7 @@ Self-leveling compound typically comes in 50-pound bags and covers roughly 40-50
 | Cracks and gaps | Any size | Patching compound before leveling |
 | Overall floor variation | More than 3/16 inch over 10 feet | Complete leveling required |
 
-Photo by [Kari Shea](https://unsplash.com/@karishea?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Kari Shea](https://unsplash.com/@karishea) on [Unsplash](https://unsplash.com/)
 
 Start by thoroughly inspecting your floor to understand exactly what you're working with. Use a long straightedge or level and drag it slowly across the entire floor in multiple directions: north to south, east to west, and diagonally.
 
@@ -87,7 +87,7 @@ Begin by removing all furniture, baseboards if possible, and any old flooring ma
 
 ## Step 3: Apply Primer or Bonding Agent
 
-Photo by [Scott Jacobsen](https://unsplash.com/@scottdouglasjacobsen?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Scott Jacobsen](https://unsplash.com/@scottdouglasjacobsen) on [Unsplash](https://unsplash.com/)
 
 Most self-leveling compounds require a primer or bonding agent on the subfloor before pouring. This dramatically improves adhesion and prevents the leveler from drying too quickly, which can cause cracking or weak spots.
 
@@ -113,7 +113,7 @@ If you're leveling a large room, consider having a helper to mix a second batch 
 
 ## Step 5: Allow to Cure and Check Flatness
 
-Photo by [Possessed Photography](https://unsplash.com/@possessedphotography?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Possessed Photography](https://unsplash.com/@possessedphotography) on [Unsplash](https://unsplash.com/)
 
 Once the compound is poured and spread, leave it alone. Resist the urge to walk on it or test it too early. Most products are dry enough to walk on in **4-6 hours**, but you should wait a full **24 hours** before tiling. Always check the manufacturer's recommended cure time.
 
@@ -133,7 +133,7 @@ Take your time, follow each step carefully, and don't rush the drying process. Y
 
 ---
 
-Photo by [Ronnie George](https://unsplash.com/@realestateron?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Ronnie George](https://unsplash.com/@realestateron) on [Unsplash](https://unsplash.com/)
 
 ## Further reading
 

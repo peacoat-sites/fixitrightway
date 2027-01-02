@@ -99,4 +99,4 @@ Start with the easy stuff first. New filter, tightened panels, a little oil. Wor
 
 ---
 
-Photo by [Khanh Do](https://unsplash.com/@donguyenkhanhs?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Khanh Do](https://unsplash.com/@donguyenkhanhs) on [Unsplash](https://unsplash.com/)

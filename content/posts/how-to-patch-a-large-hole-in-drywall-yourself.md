@@ -23,7 +23,7 @@ faqs:
    a: "It is not strictly necessary, but it is recommended anyway. Even a small four-inch hole benefits from a tape base because it reinforces the compound and prevents cracking as the patch settles. It's one extra step that saves rework."
  - q: "What happens if I sand through to the drywall underneath?"
    a: "You'll see the dull paper. Stop sanding, apply another thin coat of compound to cover the exposed paper, let it dry, and sand that. It's a minor setback, not a catastrophe. This is why thin coats matter; you're building a buffer against oversanding."
-lastmod: 2026-12-21T20:00:00Z
+lastmod: 2027-01-01T23:45:00Z
 ---
 
 Say you find a hole in a bedroom wall. Not a tiny nail hole. A proper gouge, maybe eight inches across, surrounded by drywall dust, the kind of damage that happens when furniture gets moved too aggressively or a stray baseball finds its way indoors. Your first thought might be to call a drywall guy. You don't need to. Skip the three hours of video tutorials and start with the size check: if the hole is under about 12 inches and the studs are intact, this is a DIY job. Call a pro only if the hole is the size of a grapefruit or larger in a way that involves framing, or if you're out of patience.
@@ -37,6 +37,8 @@ The threshold is straightforward. Anything up to about 12 inches across? That's 
 For example, suppose a hole about seven inches across has ragged edges. A compound-and-patch repair is usually manageable in a single session, though drying time between coats adds to the total.
 
 Also check what's behind the hole. Knock around it gently. If you hear hollow thumping, it's just air and maybe some studs spaced out. If you hit something solid immediately, you might be up against pipes or electrical conduit. Take a photo and ask an electrician or plumber before you start. Nobody wants to accidentally slice into live wire or water lines.
+
+**⚠️ Older home? Check before you sand or cut.** Homes built before 1978 are [more likely to have lead-based paint](https://www.epa.gov/lead/protect-your-family-sources-lead), and older [patching compounds and textured paint on walls and ceilings](https://www.epa.gov/asbestos/learn-about-asbestos) can contain asbestos. Sanding the edges of a hole puts either one in the air. Test the paint, [have a trained asbestos professional take a sample](https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos) of any material you can't identify, and follow the [EPA's lead-safe steps for DIYers](https://www.epa.gov/lead/renovation-repair-and-painting-program-do-it-yourselfers).
 
 ## The tools you actually need (and the ones you don't)
 
@@ -111,6 +113,8 @@ As of July 2026, you're looking at this for a single large patch: joint compound
 
 ## Sources
 
+- [Lead-safe renovations for DIYers (EPA)](https://www.epa.gov/lead/renovation-repair-and-painting-program-do-it-yourselfers)
+- [Protect your family from exposures to asbestos (EPA)](https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos)
 - [NAHB Residential Construction Performance Guidelines for Professional Builders & Remodelers](https://campbellhomes.com/wp-content/uploads/2018/08/Performance-Guidelines.pdf): Industry guidelines including drywall defect tolerances such as crack width.
 
 ---

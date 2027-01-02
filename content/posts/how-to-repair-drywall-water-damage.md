@@ -23,7 +23,7 @@ faqs:
     a: "The EPA considers areas under 10 square feet manageable by a careful homeowner with proper PPE (N95 respirator minimum, gloves, eye protection) and an EPA-registered disinfectant. That said, caution is warranted: if anyone in the home has asthma, is immunocompromised, or if you can't confirm the mold hasn't spread behind the wall, get a professional assessment first. Disturbing mold you can't fully contain can make air quality significantly worse."
   - q: "What's the difference between paper tape and mesh tape for drywall repairs, and does it matter?"
     a: "It matters more than most tutorials admit. Paper tape is stronger at seams over time because the joint compound bonds directly to the paper. Fiberglass mesh tape is easier to apply (it's self-adhesive) but is more prone to cracking at seams, especially on repairs that see any movement or vibration. Use paper tape for flat seams on patches. Mesh tape is fine for corner bead or areas where you can't easily fold paper tape into position."
-lastmod: 2026-11-16T16:00:00Z
+lastmod: 2027-01-01T23:45:00Z
 ---
 
 Most homeowners assume drywall water damage is a cosmetic problem. It's not. The water you can see is usually the least of your worries.
@@ -61,6 +61,8 @@ Water damage in drywall falls into roughly three categories, and treating them t
 ## The Actual Repair Process
 
 Assuming the source has been confirmed as fixed, the area is dry, and the damage doesn't involve mold, here's how to do this properly.
+
+**Check the age of the wall first.** Homes built before 1978 are [more likely to have lead-based paint](https://www.epa.gov/lead/protect-your-family-sources-lead), and older [patching compounds and textured paint on walls and ceilings](https://www.epa.gov/asbestos/learn-about-asbestos) can contain asbestos. In an older home, test the paint and [have a trained asbestos professional take a sample](https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos) before you cut or sand, and follow the [EPA's lead-safe steps for DIYers](https://www.epa.gov/lead/renovation-repair-and-painting-program-do-it-yourselfers). If water reached an outlet, switch or light, leave it alone, turn off that circuit if you can reach the panel safely, and have an electrician check it. Stay out from under a ceiling that sags.
 
 **Cut back to solid material.** Don't try to save soft drywall by feathering around it. Use a [drywall saw](https://www.amazon.com/s?k=drywall+saw&tag=contentportfo-20) or an oscillating multi-tool to cut a clean opening back to the nearest studs or joists on both sides. Studs are typically 16 inches on center in residential construction, so your patch piece can usually span cleanly between two of them.
 
@@ -100,6 +102,8 @@ The DIY line is clear: small patch, confirmed dry, no mold, visible source that'
 
 ## Sources
 
+- [Lead-safe renovations for DIYers (EPA)](https://www.epa.gov/lead/renovation-repair-and-painting-program-do-it-yourselfers)
+- [Protect your family from exposures to asbestos (EPA)](https://www.epa.gov/asbestos/protect-your-family-exposures-asbestos)
 - [EPA Mold Remediation in Schools and Commercial Buildings Guide](https://www.epa.gov/mold): Official EPA guidance on mold assessment, remediation thresholds, and when professional involvement is warranted.
 - [Gypsum Association GA-216 Application and Finishing of Gypsum Panel Products](https://www.gypsum.org): Industry standard reference for proper drywall installation, repair, and finishing techniques.
 - [IRC (International Residential Code) Chapter 7, Wall Covering](https://codes.iccsafe.org): Building code provisions governing moisture barriers, thickness requirements, and acceptable repair methods.

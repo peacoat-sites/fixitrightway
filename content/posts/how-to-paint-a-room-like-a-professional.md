@@ -52,7 +52,7 @@ Here's where people cheap out and regret it: brushes and rollers. A $3 brush she
 
 ## Step 1: Prepare the Room Properly
 
-Photo by [Steven Ungermann](https://unsplash.com/@steveungermann?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Steven Ungermann](https://unsplash.com/@steveungermann) on [Unsplash](https://unsplash.com/)
 
 Professional painters say prep is 80% of the job, and that wisdom holds up. Rushing the prep work is a common reason DIY jobs end up looking amateurish.
 
@@ -81,7 +81,7 @@ Spread drop cloths across the whole floor and overlap them at the seams. Canvas 
 | Brand-new drywall | Yes | Seals porous surface |
 | Existing paint job refresh | No | Paint and primer in one acceptable |
 
-Photo by [Wes Fischer](https://unsplash.com/@ntwrk_img?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Wes Fischer](https://unsplash.com/@ntwrk_img) on [Unsplash](https://unsplash.com/)
 
 Primer isn't always necessary, but it's often the difference between one coat of paint and three. Prime if you're covering a dark color with a light one, if there are stains or water marks, or if you're painting brand-new drywall.
 
@@ -99,7 +99,7 @@ Don't rush this. Wobbly lines and bleeding color come from hurrying the cut-in. 
 
 ## Step 5: Roll the Walls for Full Coverage
 
-Photo by [Annie Spratt](https://unsplash.com/@anniespratt?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Annie Spratt](https://unsplash.com/@anniespratt) on [Unsplash](https://unsplash.com/)
 
 Pour paint into the tray, roll your cover through it, and roll lightly over the ridged part of the tray to distribute evenly. The roller should be saturated but not dripping.
 
@@ -133,4 +133,4 @@ Do the work one step at a time. Don't skip prep. Remember that every professiona
 
 ---
 
-Photo by [Magic Fan](https://unsplash.com/@magicunsplash?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Magic Fan](https://unsplash.com/@magicunsplash) on [Unsplash](https://unsplash.com/)

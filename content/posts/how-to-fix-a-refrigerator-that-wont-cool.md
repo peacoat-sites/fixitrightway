@@ -55,7 +55,7 @@ Is it plugged in? Seriously. Test the outlet with a lamp. Next, check the temper
 
 ## Step 2: Clean the Condenser Coils
 
-Photo by [Florencia Potter](https://unsplash.com/@florenciapotter?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Florencia Potter](https://unsplash.com/@florenciapotter) on [Unsplash](https://unsplash.com/)
 
 Dirty condenser coils are probably the most common culprit. These coils dump heat from the refrigerant, but when they're buried in dust and pet hair, they can't work.
 
@@ -80,7 +80,7 @@ If the gasket is just grimy, clean it with warm soapy water. Sometimes they boun
 
 ## Step 4: Check and Clear the Evaporator Fan and Vents
 
-Photo by [Franco Debartolo](https://unsplash.com/@francotheshooter?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Franco Debartolo](https://unsplash.com/@francotheshooter) on [Unsplash](https://unsplash.com/)
 
 The evaporator fan circulates cold air through your compartments. Block it or break it, and cold air doesn't reach your food even if everything else works.
 
@@ -107,7 +107,7 @@ Try a manual defrost to confirm and temporarily fix it. Unplug the fridge and le
 
 ## Step 6: Listen to the Compressor
 
-Photo by [Richard Williams](https://unsplash.com/@richardjw?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Richard Williams](https://unsplash.com/@richardjw) on [Unsplash](https://unsplash.com/)
 
 The compressor is the heart of the whole system. It's the large, round, black unit usually at the back bottom. A working compressor hums steadily and cycles on and off.
 
@@ -142,4 +142,4 @@ Start simple, work methodically, call a pro when it's beyond you. You can handle
 
 ---
 
-Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov?utm_source=seniorstrength&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=seniorstrength&utm_medium=referral)
+Photo by [Zac Gudakov](https://unsplash.com/@zacgudakov) on [Unsplash](https://unsplash.com/)
